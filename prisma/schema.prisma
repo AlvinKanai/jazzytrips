@@ -1,0 +1,326 @@
+// Every piece of the site and the admin, in one place.
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------- content ----------
+
+/// Site text, numbers, form options and the home carousel. One row, key "main".
+model Setting {
+  key       String   @id
+  data      Json
+  updatedAt DateTime @updatedAt
+}
+
+model Trip {
+  id        String   @id
+  o         Int      @default(99) @map("position")
+  draft     Boolean  @default(false)
+  featured  Boolean  @default(false)
+  title     String
+  style     String
+  lead      String   @default("")
+  where     String   @default("")
+  dest      String[]
+  days      Int      @default(1)
+  rounds    Int      @default(0)
+  group     String   @default("")
+  pace      String   @default("Easy")
+  season    String   @default("")
+  price     String   @default("")
+  img       String   @default("safari_sunset")
+  gallery   String[]
+  overview  String   @default("")
+  plan      Json     @default("[]")
+  inc       String[]
+  exc       String[]
+  seoTitle  String   @default("")
+  seoText   String   @default("")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([draft, o])
+}
+
+model Destination {
+  id        String   @id
+  o         Int      @default(99) @map("position")
+  draft     Boolean  @default(false)
+  name      String
+  region    String   @default("")
+  /// Id of the country this place sits inside. Empty for a country.
+  within    String   @default("")
+  lead      String   @default("")
+  img       String   @default("rift_valley")
+  gallery   String[]
+  likes     String[]
+  months    Int[]
+  text      String   @default("")
+  know      Json     @default("[]")
+  high      Json     @default("[]")
+  facts     String[]
+  golf      String   @default("")
+  eat       String   @default("")
+  best      String   @default("")
+  get       String   @default("")
+  do        String[]
+  seoTitle  String   @default("")
+  seoText   String   @default("")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([draft, o])
+}
+
+model Course {
+  id        String   @id
+  o         Int      @default(99) @map("position")
+  draft     Boolean  @default(false)
+  name      String
+  country   String   @default("")
+  where     String   @default("")
+  place     String   @default("")
+  holes     String   @default("18")
+  par       String   @default("")
+  note      String   @default("")
+  updatedAt DateTime @updatedAt
+}
+
+model Post {
+  id        String     @id
+  o         Int        @default(99) @map("position")
+  draft     Boolean    @default(false)
+  title     String
+  lead      String     @default("")
+  cat       String     @default("Planning")
+  /// YYYY-MM-DD
+  date      String
+  img       String     @default("safari_sunset")
+  body      String     @default("")
+  seoTitle  String     @default("")
+  seoText   String     @default("")
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+  reads     Read[]
+  reactions Reaction[]
+
+  @@index([draft, date])
+}
+
+model Story {
+  id        String   @id
+  o         Int      @default(99) @map("position")
+  draft     Boolean  @default(false)
+  name      String
+  trip      String   @default("")
+  quote     String   @default("")
+  updatedAt DateTime @updatedAt
+}
+
+/// Photos uploaded in the admin. The starting photos live in public/img.
+model Photo {
+  id        String   @id @default(cuid())
+  mime      String
+  bytes     Bytes
+  createdAt DateTime @default(now())
+}
+
+// ---------- team ----------
+
+model Member {
+  id       String    @id
+  o        Int       @default(99) @map("position")
+  draft    Boolean   @default(false)
+  name     String
+  email    String    @unique
+  sessions Session[]
+}
+
+model LoginCode {
+  email     String   @id
+  hash      String
+  tries     Int      @default(0)
+  expiresAt DateTime
+}
+
+model Session {
+  hash      String   @id
+  memberId  String
+  member    Member   @relation(fields: [memberId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+
+  @@index([memberId])
+}
+
+/// Counts attempts so that forms and sign-in cannot be hammered.
+model RateLimit {
+  key     String   @id
+  count   Int      @default(0)
+  resetAt DateTime
+}
+
+// ---------- visitors and customers ----------
+
+/// A browser. It is linked to a person only if the visitor agreed to that.
+model Visitor {
+  id        String     @id
+  prefs     Boolean    @default(false)
+  stats     Boolean    @default(false)
+  choseAt   DateTime?
+  contactId String?
+  contact   Contact?   @relation(fields: [contactId], references: [id], onDelete: SetNull)
+  createdAt DateTime   @default(now())
+  bookmarks Bookmark[]
+  reads     Read[]
+  reactions Reaction[]
+
+  @@index([contactId])
+}
+
+model Bookmark {
+  visitorId String
+  visitor   Visitor  @relation(fields: [visitorId], references: [id], onDelete: Cascade)
+  /// "trip" or "place"
+  kind      String
+  itemId    String
+  createdAt DateTime @default(now())
+
+  @@id([visitorId, kind, itemId])
+  @@index([kind, itemId])
+}
+
+model Read {
+  visitorId String
+  visitor   Visitor  @relation(fields: [visitorId], references: [id], onDelete: Cascade)
+  postId    String
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@id([visitorId, postId])
+  @@index([postId])
+}
+
+model Reaction {
+  visitorId String
+  visitor   Visitor  @relation(fields: [visitorId], references: [id], onDelete: Cascade)
+  postId    String
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  kind      String
+  createdAt DateTime @default(now())
+
+  @@id([visitorId, postId, kind])
+  @@index([postId])
+}
+
+model Contact {
+  id         String      @id @default(cuid())
+  email      String      @unique
+  name       String      @default("")
+  phone      String      @default("")
+  interests  String[]
+  tags       String[]
+  notes      String      @default("")
+  /// Latest answers from their requests: city, budget, stay and so on
+  lead       Json        @default("{}")
+  source     String      @default("")
+  /// True only after they agreed and, for website sign-ups, confirmed by email
+  subscribed Boolean     @default(false)
+  newsAt     DateTime?
+  newsSrc    String      @default("")
+  /// Set when mail to them bounces for good or they mark it as spam
+  blocked    Boolean     @default(false)
+  createdAt  DateTime    @default(now())
+  lastAt     DateTime    @default(now())
+  requests   Request[]
+  consents   Consent[]
+  visitors   Visitor[]
+  letters    Delivery[]
+
+  @@index([subscribed])
+}
+
+/// The record of who agreed to what, when, where and in which words.
+model Consent {
+  id        String   @id @default(cuid())
+  contactId String
+  contact   Contact  @relation(fields: [contactId], references: [id], onDelete: Cascade)
+  on        Boolean
+  source    String
+  wording   String   @default("")
+  createdAt DateTime @default(now())
+
+  @@index([contactId])
+}
+
+model Request {
+  id        String   @id @default(cuid())
+  contactId String
+  contact   Contact  @relation(fields: [contactId], references: [id], onDelete: Cascade)
+  name      String
+  trip      String   @default("")
+  when      String   @default("")
+  people    String   @default("")
+  note      String   @default("")
+  from      String   @default("Website form")
+  lead      Json     @default("{}")
+  status    String   @default("New")
+  // team only
+  star      Boolean  @default(false)
+  follow    String   @default("")
+  notes     String   @default("")
+  subject   String   @default("")
+  draft     String   @default("")
+  sent      Json     @default("[]")
+  createdAt DateTime @default(now())
+
+  @@index([status, createdAt])
+  @@index([contactId])
+}
+
+// ---------- newsletters ----------
+
+model Letter {
+  id         String     @id
+  o          Int        @default(99) @map("position")
+  draft      Boolean    @default(true)
+  subject    String
+  pre        String     @default("")
+  head       String     @default("")
+  body       String     @default("")
+  img        String     @default("mu_bay")
+  trips      String[]
+  places     String[]
+  reads      String[]
+  btn        String     @default("")
+  link       String     @default("")
+  sign       String     @default("")
+  aud        String[]
+  /// YYYY-MM-DD, Nairobi time
+  sendOn     String     @default("")
+  /// Set when sending starts. The letter cannot be changed after that.
+  sentAt     DateTime?
+  updatedAt  DateTime   @updatedAt
+  deliveries Delivery[]
+
+  @@index([sendOn])
+}
+
+model Delivery {
+  letterId  String
+  letter    Letter    @relation(fields: [letterId], references: [id], onDelete: Cascade)
+  contactId String
+  contact   Contact   @relation(fields: [contactId], references: [id], onDelete: Cascade)
+  /// waiting, sending, sent, delivered, opened, clicked, bounced, complained, skipped or failed
+  status    String    @default("waiting")
+  mailId    String?   @unique
+  batch     String?
+  sentAt    DateTime?
+
+  @@id([letterId, contactId])
+  @@index([status])
+}
