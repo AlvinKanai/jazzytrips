@@ -129,7 +129,7 @@ export function NavLinks() {
   return (
     <>
       <nav aria-label="Main" id="menu" ref={box} onMouseLeave={rest}><span className="blob" style={at} />
-        {LINKS.map(([h, t, i]) => <Link key={h} href={h} className={ping === h ? "ping" : ""} aria-current={path === h || path.startsWith(`${h}/`) ? "page" : undefined} onMouseEnter={(e) => setAt({ opacity: 1, left: e.currentTarget.offsetLeft, width: e.currentTarget.offsetWidth })} onClick={() => { setPing(h); setTimeout(() => setPing(""), 650); }}><Icon n={i} />{t}</Link>)}
+        {LINKS.map(([h, t, i]) => <Link key={h} href={h} prefetch={false} className={ping === h ? "ping" : ""} aria-current={path === h || path.startsWith(`${h}/`) ? "page" : undefined} onMouseEnter={(e) => setAt({ opacity: 1, left: e.currentTarget.offsetLeft, width: e.currentTarget.offsetWidth })} onClick={() => { setPing(h); setTimeout(() => setPing(""), 650); }}><Icon n={i} />{t}</Link>)}
       </nav>
       <button className="round burger" type="button" aria-label="Menu" aria-expanded={open} aria-controls="menu" style={{ order: 9 }} onClick={() => setOpen(!open)}><Icon n="menu" /></button>
     </>

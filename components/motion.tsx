@@ -36,35 +36,45 @@ function reveal(root: ParentNode) {
   return () => o.disconnect();
 }
 
-const zone = (e: HTMLElement, a: number, b: number) => {
-  const r = e.getBoundingClientRect(), h = innerHeight;
+const zone = (r: DOMRect, h: number, a: number, b: number) => {
   return Math.max(0, Math.min(1, (h * a - r.top) / (r.height + h * (a - b))));
 };
 function scrolled() {
-  const h = innerHeight, still = calm();
-  document.getElementById("nav")?.classList.toggle("tight", scrollY > 90);
-  document.body.classList.toggle("deep", scrollY > 90);
-  if (!still) $$("[data-par]").forEach((e) => {
+  const h = innerHeight, y = scrollY, still = calm();
+  const parallax = !still ? $$("[data-par]").map((e) => {
     const r = e.parentElement!.getBoundingClientRect();
-    if (r.bottom > -80 && r.top < h + 80) e.style.transform = `translate3d(0,${(((r.top + r.height / 2 - h / 2) / (h / 2 + r.height / 2)) * -10).toFixed(2)}%,0)`;
-  });
-  $$(".fill").forEach((e) => {
-    const k = zone(e, 0.82, 0.4), s = e.children;
-    for (let i = 0; i < s.length; i++) (s[i] as HTMLElement).style.opacity = String(Math.max(0.17, Math.min(1, k * (s.length + 3) - i)));
-  });
-  $$("[data-line]").forEach((e) => {
-    const k = zone(e, 0.68, 0.5), u = e.querySelector("u")!;
-    u.style.transform = `scaleY(${k})`;
-    const end = u.getBoundingClientRect().bottom;
-    $$("li", e).forEach((l) => l.classList.toggle("lit", k > 0 && l.getBoundingClientRect().top <= end + 4));
+    return r.bottom > -80 && r.top < h + 80
+      ? { e, value: `translate3d(0,${(((r.top + r.height / 2 - h / 2) / (h / 2 + r.height / 2)) * -10).toFixed(2)}%,0)` }
+      : null;
+  }).filter((x): x is { e: HTMLElement; value: string } => !!x) : [];
+  const fills = $$(".fill").map((e) => {
+    const r = e.getBoundingClientRect(), k = zone(r, h, 0.82, 0.4), spans = [...e.children] as HTMLElement[];
+    return spans.map((span, i) => ({ span, value: String(Math.max(0.17, Math.min(1, k * (spans.length + 3) - i))) }));
+  }).flat();
+  const lines = $$("[data-line]").map((e) => {
+    const k = zone(e.getBoundingClientRect(), h, 0.68, 0.5), u = e.querySelector<HTMLElement>("u")!;
+    const end = u.getBoundingClientRect().top + u.offsetHeight * k;
+    return { u, value: `scaleY(${k})`, items: $$("li", e).map((l) => ({ l, lit: k > 0 && l.getBoundingClientRect().top <= end + 4 })) };
   });
   const hero = document.querySelector<HTMLElement>(".hbody");
-  if (hero && !still && scrollY < h && innerWidth > 1020) {
-    hero.style.transform = scrollY ? `translateY(${scrollY * 0.18}px)` : "";
-    hero.style.opacity = String(1 - (scrollY / h) * 1.25);
-  }
+  const moveHero = !!hero && !still && y < h && innerWidth > 1020;
   const bar = document.querySelector<HTMLElement>(".readbar"), art = document.querySelector<HTMLElement>("article.page");
-  if (bar && art) bar.style.transform = `scaleX(${Math.min(1, scrollY / Math.max(1, art.offsetHeight - h))})`;
+  const barScale = bar && art ? `scaleX(${Math.min(1, y / Math.max(1, art.offsetHeight - h))})` : "";
+
+  document.getElementById("nav")?.classList.toggle("tight", y > 90);
+  document.body.classList.toggle("deep", y > 90);
+  parallax.forEach(({ e, value }) => { if (e.style.transform !== value) e.style.transform = value; });
+  fills.forEach(({ span, value }) => { if (span.style.opacity !== value) span.style.opacity = value; });
+  lines.forEach(({ u, value, items }) => {
+    if (u.style.transform !== value) u.style.transform = value;
+    items.forEach(({ l, lit }) => l.classList.toggle("lit", lit));
+  });
+  if (moveHero) {
+    const transform = y ? `translateY(${y * 0.18}px)` : "";
+    if (hero!.style.transform !== transform) hero!.style.transform = transform;
+    hero!.style.opacity = String(1 - (y / h) * 1.25);
+  }
+  if (bar && barScale && bar.style.transform !== barScale) bar.style.transform = barScale;
 }
 
 /** Destination cards glide until someone takes over. */
@@ -74,26 +84,30 @@ function glide() {
   const c = new AbortController(), o = { signal: c.signal, passive: true };
   let hold = calm(), seen = false, x = 0, last = 0, down = false, sx = 0, sl = 0, id = 0;
   const loop = () => (r.scrollWidth - parseFloat(getComputedStyle(r).paddingLeft) * 2 + 18) / 2;
-  const io = new IntersectionObserver((e) => (seen = e[0].isIntersecting));
-  io.observe(r);
+  const stop = () => { if (id) cancelAnimationFrame(id); id = 0; };
   const step = (t: number) => {
+    id = 0;
+    if (hold || !seen || document.hidden) return;
     const dt = Math.min(50, t - last);
     last = t;
-    if (!hold && seen) {
-      x += dt * 0.035;
-      if (x >= 1) (r.scrollLeft += Math.floor(x)), (x %= 1);
-      if (r.scrollLeft >= loop()) r.scrollLeft -= loop();
-    }
+    x += dt * 0.035;
+    if (x >= 1) (r.scrollLeft += Math.floor(x)), (x %= 1);
+    if (r.scrollLeft >= loop()) r.scrollLeft -= loop();
     id = requestAnimationFrame(step);
   };
-  id = requestAnimationFrame(step);
-  ["pointerenter", "focusin", "touchstart"].forEach((e) => r.addEventListener(e, () => (hold = true), o));
-  ["pointerleave", "focusout"].forEach((e) => r.addEventListener(e, () => (hold = calm()), o));
+  const start = () => { if (!id && !hold && seen && !document.hidden) { last = 0; id = requestAnimationFrame(step); } };
+  const pause = () => { hold = true; stop(); };
+  const resume = () => { hold = calm(); start(); };
+  const io = new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; if (seen) start(); else stop(); });
+  io.observe(r);
+  ["pointerenter", "focusin", "touchstart"].forEach((e) => r.addEventListener(e, pause, o));
+  ["pointerleave", "focusout"].forEach((e) => r.addEventListener(e, resume, o));
+  document.addEventListener("visibilitychange", () => document.hidden ? stop() : start(), { signal: c.signal });
   r.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse") (down = true), (sx = e.clientX), (sl = r.scrollLeft); }, o);
   addEventListener("pointermove", (e) => { if (!down) return; if (Math.abs(e.clientX - sx) > 6) r.classList.add("drag"); r.scrollLeft = sl - (e.clientX - sx); }, o);
   addEventListener("pointerup", () => { down = false; setTimeout(() => r.classList.remove("drag"), 30); }, o);
   r.addEventListener("keydown", (e) => { if (e.target === r && /^Arrow(Left|Right)$/.test(e.key)) r.scrollBy({ left: e.key === "ArrowLeft" ? -340 : 340, behavior: "smooth" }); }, o);
-  return () => { cancelAnimationFrame(id); io.disconnect(); c.abort(); };
+  return () => { stop(); io.disconnect(); c.abort(); };
 }
 
 function way(a: HTMLElement) {
@@ -111,8 +125,10 @@ function tap(e: MouseEvent) {
     const q = t.closest(".qa")!, o = !q.classList.contains("open");
     $$(".qa.open").forEach((x) => { x.classList.remove("open"); x.querySelector("button")!.setAttribute("aria-expanded", "false"); });
     if (o) { q.classList.add("open"); t.setAttribute("aria-expanded", "true"); }
-  } else if ("love" in t.dataset) { t.classList.remove("beat"); void t.offsetWidth; t.classList.add("beat"); }
-  else if (t.dataset.slide) { const s = document.getElementById("reel")!; s.scrollBy({ left: +t.dataset.slide * ((s.firstElementChild as HTMLElement).offsetWidth + 18) * 2, behavior: calm() ? "auto" : "smooth" }); }
+  } else if ("love" in t.dataset) {
+    t.classList.remove("beat");
+    requestAnimationFrame(() => { if (t.isConnected) t.classList.add("beat"); });
+  } else if (t.dataset.slide) { const s = document.getElementById("reel")!; s.scrollBy({ left: +t.dataset.slide * ((s.firstElementChild as HTMLElement).offsetWidth + 18) * 2, behavior: calm() ? "auto" : "smooth" }); }
   else if (t.dataset.jump) $$(".article h2")[+t.dataset.jump]?.scrollIntoView({ behavior: calm() ? "auto" : "smooth", block: "start" });
   else if ("deck" in t.dataset) { const d = document.querySelector(".deck")!, c = d.firstElementChild!; c.classList.add("off"); setTimeout(() => { d.append(c); c.classList.remove("off"); }, calm() ? 0 : 380); }
 }
