@@ -8,7 +8,7 @@ import { plural, slug } from "@/lib/format";
 import { agency, Facts, meta, trail } from "@/lib/seo";
 import { clean } from "@/lib/text";
 
-export const metadata: Metadata = meta({ title: "Travel company in Nairobi, Kenya", text: "Meet Jazzy Trips N’ Tours, a Nairobi travel company planning tailor-made holidays, Kenya safaris and international golf tours. Founded by Jane Mwangi after 17 years with Delta Air Lines.", path: "/about", img: "nairobi_city" });
+export const metadata: Metadata = meta({ title: "Travel company in Nairobi, Kenya", text: "Meet Jazzy Trips N’ Tours, a Nairobi travel company planning tailor-made holidays, Kenya safaris and international golf tours. Founded by Jane Mwangi after 17 years with Delta Air Lines.", path: "/about", img: "nairobi_city", keywords: ["Jazzy Trips N Tours", "travel company in Nairobi", "travel agency Kenya", "Kenya tour operator", "Nairobi travel planners", "tailor-made travel Kenya", "Kenya safari specialists", "golf tour planning Kenya", "international holiday planning", "custom trips from Nairobi"] });
 const V_ICON = ["heart", "shield", "hand", "plane", "msg", "users"], A_ICON = ["flag", "heart", "users", "briefcase", "hand", "camera"];
 
 export default async function About() {

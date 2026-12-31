@@ -38,6 +38,8 @@ Google Analytics and Tag Manager are optional. The site loads configured Google 
 
 Google chooses sitelinks automatically; there is no supported setting that guarantees them. Clear page titles, crawlable navigation, internal links and the submitted sitemap help Google understand the site.
 
+Public pages also emit curated, page-specific `keywords` metadata for compatibility with consumers that read it. Google Search does not use the keywords meta tag for ranking, so the primary SEO work remains the page titles, descriptions, structured data and useful visible content; avoid treating these lists as a ranking shortcut.
+
 ## Run it on your computer
 
 Needs Node 22 or newer and a Postgres database (a separate Neon branch, not the live one).

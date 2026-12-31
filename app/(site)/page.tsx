@@ -11,7 +11,7 @@ import { tripFilters, tripItems } from "@/lib/items";
 import { agency, AGENCY, Facts, meta } from "@/lib/seo";
 import { clean, minutes, plain } from "@/lib/text";
 
-export const metadata: Metadata = { ...meta({ title: "Golf tours and tailor-made trips from Nairobi", text: "Jazzy Trips N’ Tours plans golf tours and tailor-made trips from Nairobi to Vietnam, South Africa, Greece, Morocco, Mauritius, Rwanda, Sri Lanka and underrated Kenya.", path: "/" }), title: { absolute: "Golf tours and tailor-made trips from Nairobi | Jazzy Trips N’ Tours" } };
+export const metadata: Metadata = { ...meta({ title: "Golf tours and tailor-made trips from Nairobi", text: "Jazzy Trips N’ Tours plans golf tours and tailor-made trips from Nairobi to Vietnam, South Africa, Greece, Morocco, Mauritius, Rwanda, Sri Lanka and underrated Kenya.", path: "/", keywords: ["Jazzy Trips N Tours", "Jazzy Trips and Tours", "travel company Nairobi", "travel agency Nairobi", "Kenya tour operator", "Kenya safari tours", "Kenya safari holidays", "tailor-made holidays from Kenya", "custom travel itineraries", "golf tours from Nairobi", "international golf holidays", "luxury travel Kenya", "Africa tours from Nairobi", "Mauritius holidays", "South Africa tours", "Vietnam tours", "Greece holidays", "Morocco tours", "Rwanda tours", "Sri Lanka holidays"] }), title: { absolute: "Golf tours and tailor-made trips from Nairobi | Jazzy Trips N’ Tours" } };
 
 const OTHER = [...STYLES.slice(1), "Travel management"];
 const Marquee = ({ l, back }: { l: Course[]; back?: boolean }) => <div className={`mq ${back ? "rev" : ""}`}><div>{l.map((c) => <CourseRow key={c.id} c={c} />)}</div><div aria-hidden="true">{l.map((c) => <CourseRow key={c.id} c={c} />)}</div></div>;

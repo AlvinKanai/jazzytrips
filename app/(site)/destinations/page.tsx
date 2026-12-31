@@ -5,7 +5,7 @@ import { getPlaces, getSite } from "@/lib/content";
 import { placeFilters, placeItems } from "@/lib/items";
 import { Facts, listing, meta, trail } from "@/lib/seo";
 
-export const metadata: Metadata = meta({ title: "Travel destinations and Kenya safaris from Nairobi", text: "Explore Kenya safari destinations and travel guides for golf, culture, food and beaches in Kenya and beyond. Find the best time to go and plan your trip with our Nairobi team.", path: "/destinations", img: "vn_karst" });
+export const metadata: Metadata = meta({ title: "Travel destinations and Kenya safaris from Nairobi", text: "Explore Kenya safari destinations and travel guides for golf, culture, food and beaches in Kenya and beyond. Find the best time to go and plan your trip with our Nairobi team.", path: "/destinations", img: "vn_karst", keywords: ["Kenya travel destinations", "Kenya safari destinations", "Kenya safari guide", "African safari holidays", "East Africa travel", "travel destinations from Nairobi", "international holidays from Kenya", "golf travel destinations", "beach holidays in Kenya", "cultural tours in Africa", "travel guides Kenya", "best time to visit Kenya"] });
 
 export default async function Destinations() {
   const [places, s] = await Promise.all([getPlaces(), getSite()]);

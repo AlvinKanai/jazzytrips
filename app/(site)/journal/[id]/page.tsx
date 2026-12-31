@@ -14,7 +14,7 @@ export const generateStaticParams = async () => (await getPosts()).map((p) => ({
 const find = async (p: P["params"]) => { const { id } = await p; return (await getPosts()).find((x) => x.id === id); };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const p = await find(params);
-  return p ? meta({ title: p.seoTitle || p.title, text: p.seoText || p.lead || plain(p.body), path: `/journal/${p.id}`, img: p.img, type: "article", date: p.date, updated: p.updatedAt }) : {};
+  return p ? meta({ title: p.seoTitle || p.title, text: p.seoText || p.lead || plain(p.body), path: `/journal/${p.id}`, img: p.img, type: "article", date: p.date, updated: p.updatedAt, keywords: [p.title, p.cat, "Kenya travel advice", "Kenya safari planning", "travel tips from Nairobi", "Africa travel guide"] }) : {};
 }
 export default async function PostPage({ params }: P) {
   const p = await find(params);

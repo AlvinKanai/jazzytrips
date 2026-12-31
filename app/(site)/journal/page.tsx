@@ -7,7 +7,7 @@ import { postItems } from "@/lib/items";
 import { Facts, listing, meta, trail } from "@/lib/seo";
 import { minutes } from "@/lib/text";
 
-export const metadata: Metadata = { ...meta({ title: "Kenya travel journal: golf, safaris and holidays", text: "Travel advice from Nairobi: Kenya safari planning, golf course guides, packing tips, visa notes and destination ideas for tailor-made trips.", path: "/journal", img: "vn_street" }) };
+export const metadata: Metadata = { ...meta({ title: "Kenya travel journal: golf, safaris and holidays", text: "Travel advice from Nairobi: Kenya safari planning, golf course guides, packing tips, visa notes and destination ideas for tailor-made trips.", path: "/journal", img: "vn_street", keywords: ["Kenya travel advice", "Kenya safari tips", "Nairobi travel journal", "Kenya travel blog", "golf travel guides", "Kenya packing list", "travel visa guidance Kenya", "East Africa travel tips", "Africa destination guides", "travel planning from Nairobi", "Kenya holiday ideas"] }) };
 
 export default async function Journal() {
   const posts = await getPosts(), a = posts[0];

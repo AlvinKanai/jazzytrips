@@ -5,7 +5,7 @@ import { getSite } from "@/lib/content";
 import { meta } from "@/lib/seo";
 import { clean } from "@/lib/text";
 
-export const metadata: Metadata = meta({ title: "Privacy and cookie choices", text: "How Jazzy Trips N’ Tours handles your details, optional analytics and cookie choices, and how to change your consent.", path: "/privacy" });
+export const metadata: Metadata = meta({ title: "Privacy and cookie choices", text: "How Jazzy Trips N’ Tours handles your details, optional analytics and cookie choices, and how to change your consent.", path: "/privacy", keywords: ["Jazzy Trips privacy policy", "privacy notice", "cookie choices", "analytics consent", "data privacy"] });
 export default async function Privacy() {
   const s = await getSite();
   return (

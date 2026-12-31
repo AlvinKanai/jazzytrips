@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const d = await find(params);
   if (!d) return {};
   const golf = d.golf ? "golf, food and best months" : "highlights, food and best months";
-  return meta({ title: d.seoTitle || `${d.name}${d.within === "kenya" ? ", Kenya" : ""} travel guide: ${golf}`, text: d.seoText || `${d.lead} ${plain(d.text)}`, path: `/destinations/${d.id}`, img: d.img });
+  return meta({ title: d.seoTitle || `${d.name}${d.within === "kenya" ? ", Kenya" : ""} travel guide: ${golf}`, text: d.seoText || `${d.lead} ${plain(d.text)}`, path: `/destinations/${d.id}`, img: d.img, keywords: [d.name, `${d.name} travel guide`, `${d.name} holidays`, `travel to ${d.name}`, `best time to visit ${d.name}`, `${d.name} itinerary`, `${d.name} tours`, `${d.name} food and culture`, ...(d.within === "kenya" ? ["Kenya travel", "Kenya safari", "Kenya holiday"] : ["international holidays from Nairobi"]), ...(d.golf ? [`golf in ${d.name}`, `${d.name} golf holidays`] : [])] });
 }
 const KNOW_ICON: [RegExp, string][] = [[/length/i, "clock"], [/language/i, "msg"], [/currency/i, "wallet"], [/time/i, "sun"], [/passport|visitor/i, "passport"], [/nairobi|airport|mombasa|transport/i, "plane"], [/height|mountain|view/i, "mountain"], [/best for/i, "heart"], [/pairs/i, "route"], [/round/i, "flag"], [/sea|river|bird/i, "waves"]];
 const WORDS = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen"];

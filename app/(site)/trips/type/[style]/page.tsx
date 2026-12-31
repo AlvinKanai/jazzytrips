@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const s = find((await params).style);
   if (!s) return {};
   const l = (await getTrips()).filter((t) => t.style === s);
-  return meta({ title: `${s}: tailor-made trips from Nairobi`, text: `${WAYS[s][1]} ${l.length ? `Start from ${l.slice(0, 3).map((t) => t.title).join(", ")}, and make it yours.` : ""}`, path: `/trips/type/${slug(s)}`, img: WAYS[s][0], hide: !l.length });
+  return meta({ title: `${s}: tailor-made trips from Nairobi`, text: `${WAYS[s][1]} ${l.length ? `Start from ${l.slice(0, 3).map((t) => t.title).join(", ")}, and make it yours.` : ""}`, path: `/trips/type/${slug(s)}`, img: WAYS[s][0], hide: !l.length, keywords: [s, `${s} holidays`, `${s} tours from Nairobi`, `tailor-made ${s.toLowerCase()}`, `custom ${s.toLowerCase()} trips`, `${s} travel from Kenya`, "tailor-made holidays Kenya", "custom travel planning Nairobi"] });
 }
 export default async function TripType({ params }: P) {
   const s = find((await params).style);

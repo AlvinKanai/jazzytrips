@@ -7,11 +7,12 @@ import { brief } from "./text";
 export const ogImage = (photo: string) => `/og/${encodeURIComponent(photo)}`;
 
 /** Title, description, address and share picture for one page. */
-export function meta(d: { title: string; text: string; path: string; img?: string; type?: "website" | "article"; date?: string; updated?: Date; hide?: boolean }): Metadata {
+export function meta(d: { title: string; text: string; path: string; img?: string; type?: "website" | "article"; date?: string; updated?: Date; hide?: boolean; keywords?: string[] }): Metadata {
   const description = brief(d.text), images = [{ url: ogImage(d.img ?? "golf_hero"), width: 1200, height: 630, alt: d.title }];
   return {
     title: d.title,
     description,
+    ...(d.keywords?.length ? { keywords: d.keywords } : {}),
     alternates: { canonical: d.path },
     openGraph: { title: d.title, description, url: d.path, siteName: "Jazzy Trips N’ Tours", locale: "en_KE", images, type: d.type ?? "website", ...(d.type === "article" ? { publishedTime: d.date, modifiedTime: d.updated?.toISOString() } : {}) },
     twitter: { card: "summary_large_image", title: d.title, description, images: [{ url: images[0].url, alt: d.title }] },
