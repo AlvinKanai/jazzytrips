@@ -1,0 +1,3759 @@
+{
+ "site": {
+  "heroScript": "Golf tours and tailor-made trips",
+  "heroSpeed": 8,
+  "slides": [
+   {
+    "label": "Golf",
+    "icon": "flag",
+    "img": "golf_hero",
+    "title": "Take your swing somewhere new.",
+    "text": "Jazzy plans golf tours in Vietnam, South Africa, Greece and beyond, right down to the tee times, the caddies and the clubs in the hold.",
+    "btn": "Explore golf tours",
+    "link": "/golf",
+    "trip": "vietnam-golf-coast",
+    "facts": [
+     "25 courses on our list",
+     "Tee times and caddies arranged",
+     "A real plan for non-golfers"
+    ]
+   },
+   {
+    "label": "Cape",
+    "icon": "waves",
+    "img": "za_sunset",
+    "title": "Clifftops, vineyards and big skies.",
+    "text": "Start under Table Mountain, eat very well in Franschhoek, then follow the Garden Route east with Jazzy looking after every transfer.",
+    "btn": "See South Africa",
+    "link": "/destinations/southafrica",
+    "trip": "garden-route-golf",
+    "facts": [
+     "Best from October to April",
+     "Four rounds of clifftop golf",
+     "A long lunch in the vineyards"
+    ]
+   },
+   {
+    "label": "Vietnam",
+    "icon": "mountain",
+    "img": "vn_karst",
+    "title": "Limestone, lanterns and links golf.",
+    "text": "Drift between the karsts, eat your way through Hoi An and play the dunes at Da Nang. Jazzy strings it together so that you can just look up.",
+    "btn": "See Vietnam",
+    "link": "/destinations/vietnam",
+    "trip": "hoi-an-table",
+    "facts": [
+     "Dune courses near Da Nang",
+     "Street food with someone who knows",
+     "Calm bays and slow boats"
+    ]
+   },
+   {
+    "label": "Kenya",
+    "icon": "paw",
+    "img": "nairobi_giraffe",
+    "title": "The Kenya most visitors miss.",
+    "text": "This is home. Jazzy will show you a rainforest, a lost Swahili city and a giraffe with a skyline, and still get you to the Mara if you insist.",
+    "btn": "See Kenya",
+    "link": "/destinations/kenya",
+    "trip": "kenya-less-travelled",
+    "facts": [
+     "Thirteen places we know well",
+     "Home of the Jazzy team",
+     "Old Nairobi clubs, new friends"
+    ]
+   }
+  ],
+  "privacyText": "<p>This page explains what Jazzy Trips N’ Tours collects, why, and how to change your mind. It is short on purpose.</p><h2>What you give us</h2><ul><li><strong>When you ask about a trip:</strong> your name, email, phone number if you add one, and what you tell us about the trip.</li><li><strong>When you join our letter:</strong> your email, your name if you add it, and the topics you pick.</li><li><strong>When you chat with Ask Jazzy:</strong> your messages and photos are sent to an AI service so that it can answer. We only keep the conversation if you send it to the team.</li></ul><h2>What the site remembers</h2><ul><li><strong>Needed for the site to work:</strong> a half-finished form, your cookie choice and your saved list, kept in your own browser.</li><li><strong>Counting readers, if you agree:</strong> which stories you read, so that we know what to write more of.</li><li><strong>Remembering your likes, if you agree:</strong> your bookmarks and reactions are shared with our team. If you also send us a request, we can connect them to your name and suggest better trips.</li></ul><h2>What we use it for</h2><p>To plan your trip, to answer you, and to send the letter if you asked for it. We do not sell your details.</p><h2>Who helps us</h2><p>Companies that host this site, send our email and book parts of your trip may handle your details for us. Some of them are outside Kenya.</p><h2>Your choices</h2><ul><li>Change your cookie choice at any time from the link at the bottom of every page.</li><li>Leave the letter, or change your topics, on the <a href=\"/preferences\">email preferences</a> page.</li><li>Ask us for a copy of your details, or ask us to correct or delete them. Write to us at the address below.</li><li>If you are not happy with our answer, you can complain to the Office of the Data Protection Commissioner in Kenya.</li></ul>",
+  "newsAsk": "Send me the monthly letter with new trips and ideas",
+  "optOccasion": [
+   "Just because",
+   "Honeymoon",
+   "Anniversary",
+   "Birthday",
+   "Family reunion",
+   "Golf society or club trip",
+   "Company trip",
+   "Church or mission group"
+  ],
+  "optBudget": [
+   "Still working it out",
+   "Under $1,500 each",
+   "$1,500 to $3,000 each",
+   "$3,000 to $5,000 each",
+   "Over $5,000 each"
+  ],
+  "optStay": [
+   "Simple and good",
+   "Boutique",
+   "Full luxury"
+  ],
+  "optFrom": [
+   "Nairobi",
+   "Mombasa",
+   "Kisumu",
+   "Eldoret",
+   "Kampala",
+   "Kigali",
+   "Dar es Salaam",
+   "Addis Ababa",
+   "Johannesburg",
+   "Lagos",
+   "Dubai",
+   "London",
+   "New York",
+   "Somewhere else"
+  ],
+  "optTweak": [
+   "Add a beach day",
+   "Slow it down",
+   "More golf",
+   "No golf, please",
+   "Less driving",
+   "More food stops",
+   "Add time in the city",
+   "Make it longer",
+   "Make it shorter"
+  ],
+  "optHeard": [
+   "A friend",
+   "Instagram",
+   "Google",
+   "A golf club",
+   "I travelled with you before",
+   "Somewhere else"
+  ],
+  "promise": "Tell us who is coming, what you love and how long you have. We design the whole journey around it, from the visa form to the last sunset.",
+  "stats": [
+   {
+    "n": "8",
+    "l": "Countries we plan for"
+   },
+   {
+    "n": "25",
+    "l": "Golf courses on our list"
+   },
+   {
+    "n": "17",
+    "l": "Years of airline know-how"
+   },
+   {
+    "n": "8",
+    "l": "Kinds of journey"
+   },
+   {
+    "n": "12",
+    "l": "Guests in a typical golf group"
+   }
+  ],
+  "sampleNote": false,
+  "belief": "Travel should stir the soul, not just fill a passport.",
+  "whyTitle": "Global perspective, local soul.",
+  "whyText": "<p>We are East African, and we have seen a lot of departure lounges. That mix is the point. You get Kenyan warmth, airline discipline, and one person who knows your name from the first call to the last transfer.</p>",
+  "aboutTitle": "Founded by someone who knows how journeys really work",
+  "aboutText": "<p>Jazzy Trips N’ Tours connects people to the world and helps them explore it with curiosity, humility and a sense of wonder. We are based in Westlands, Nairobi, and we plan golf tours, holidays and purposeful group travel across eight countries and counting.</p>",
+  "aboutStory": "<p>Jazzy was born from nearly two decades of working inside the travel industry. Our founder, Jane Mwangi, spent 17 years with Delta Air Lines, where she mastered travel logistics, premium customer service and the behind-the-scenes details that make a trip unforgettable.</p><p>That career took her from bustling airports to very quiet places. With every destination she collected stories, contacts and a clear idea of what most itineraries were missing. They moved people around efficiently. They did not always move them.</p><p>So she started something different. A company that treats the airline side with precision and the human side with soul. Whether it is a milestone birthday, a golf tour with old friends or a church group crossing a border for the first time, every itinerary is written from a blank page.</p>",
+  "values": [
+   {
+    "t": "Tailored for you",
+    "x": "From milestone celebrations to niche adventures, each trip is shaped by your purpose, your passions and your pace. If you hate early mornings, we will know."
+   },
+   {
+    "t": "Seamless service",
+    "x": "Visas, flights, transfers, hotels and excursions sit with one team. You deal with one person, and that person picks up the phone."
+   },
+   {
+    "t": "Impactful travel",
+    "x": "We choose community-run visits, local guides and places that look after their land. Hosts are asked first and paid fairly."
+   },
+   {
+    "t": "Seasoned expertise",
+    "x": "Seventeen years at a major airline teaches you what goes wrong, and how to fix it before the client notices."
+   },
+   {
+    "t": "Honest advice",
+    "x": "If April is the wrong month, we will say so. If a famous place is not worth your two days, we will say that too."
+   },
+   {
+    "t": "Golfers and everyone else",
+    "x": "Every golf day comes with an equally good plan for the people who do not play. Nobody is left by a pool with a magazine, unless they asked for it."
+   }
+  ],
+  "audience": [
+   {
+    "t": "Golf groups",
+    "x": "Friends, societies and club captains who want tee times, caddies and someone else to collect the money."
+   },
+   {
+    "t": "Couples and celebrations",
+    "x": "Honeymoons, big birthdays and anniversaries that deserve more than a cake."
+   },
+   {
+    "t": "Families",
+    "x": "Three generations, four opinions, one itinerary that somehow works."
+   },
+   {
+    "t": "Companies",
+    "x": "Incentive trips, retreats and everyday business travel within your travel policy."
+   },
+   {
+    "t": "Churches and missions",
+    "x": "Outreach teams who need the logistics handled with care so that they can focus on people."
+   },
+   {
+    "t": "Creators and crews",
+    "x": "Photographers and film teams who need light, access and permits."
+   }
+  ],
+  "vision": "<p>To elevate travel into a personal journey of connection, culture and purpose, with experiences that celebrate authenticity and leave a lasting impact on both traveller and destination.</p>",
+  "mission": "<p>We design immersive, story-driven travel for discerning explorers, blending luxury with meaning, logistics with soul, and curated themes with community insight. Each journey is crafted to inspire transformation, foster local engagement and become a life chapter worth telling.</p>",
+  "phone": "+254 721 682135",
+  "email": "reservations@jazzytripsntours.com",
+  "address": "Royal Promenade, Block C, 4th Floor, Rhapta Road, Westlands, Nairobi",
+  "instagram": "",
+  "facebook": "",
+  "linkedin": "",
+  "faqs": [
+   {
+    "q": "Do you only do trips in Kenya?",
+    "a": "<p>No. Most of our trips go abroad: Vietnam, South Africa, Greece, Morocco, Mauritius, Rwanda and Sri Lanka, with more on the way. Kenya is our home ground, and we love showing the quieter side of it.</p>"
+   },
+   {
+    "q": "Can you plan somewhere that is not on this site?",
+    "a": "<p>Usually, yes. Tell Jazzy or the team where you are dreaming of and we will sketch it. If we think another operator would do it better, we will be honest about that.</p>"
+   },
+   {
+    "q": "Can I just book one of these trips as it is?",
+    "a": "<p>Yes, or treat it as a starting point. Every itinerary can be made longer, shorter, or combined with another. Nothing runs on fixed departure dates.</p>"
+   },
+   {
+    "q": "Why are there no prices?",
+    "a": "<p>Price depends on your dates, group size, flights and where you stay, so we quote each trip properly. Send a request and we reply with a plan and one clear price. There is nothing to pay to ask.</p>"
+   },
+   {
+    "q": "Does everyone in my group need to play golf?",
+    "a": "<p>Not at all. While the golfers are out, others can take a cooking class, snorkel, visit a market or do nothing by the pool. You meet again for lunch.</p>"
+   },
+   {
+    "q": "Can you help with visas?",
+    "a": "<p>Yes, in both directions. We guide Kenyan travellers through e-visas, Schengen applications and travel authorisations, and we help visitors with the Kenya eTA at <a href=\"https://etakenya.go.ke\">etakenya.go.ke</a>. Rules change, so we check the official source for your passport before you book.</p>"
+   },
+   {
+    "q": "What about flights and our golf bags?",
+    "a": "<p>We book economy, business and charter, and we know which airlines treat clubs kindly. We add the bags to your booking, check the weight limits on small aircraft and move clubs by road where that is smarter.</p>"
+   },
+   {
+    "q": "How far ahead should we plan?",
+    "a": "<p>Three to six months is comfortable for trips abroad. Gorilla permits, famous tee times and school holidays need longer. We have also put together a very good weekend in four days.</p>"
+   }
+  ],
+  "chatOn": true,
+  "chatGreeting": "Habari! I’m Jazzy. Tell me where you’re dreaming of, who’s coming and for how long, and I’ll sketch a trip. It doesn’t have to be on this website. Photos and short videos welcome.",
+  "chatPrompts": [
+   "Plan a golf trip to Vietnam",
+   "Where can we go without a visa?",
+   "Surprise me with underrated Kenya",
+   "Sketch 8 days in Japan for four"
+  ],
+  "chatKnowledge": "Reply times: one working day. Office is closed on Sundays (sample detail, please confirm)."
+ },
+ "trips": [
+  {
+   "id": "vietnam-golf-coast",
+   "o": 1,
+   "featured": true,
+   "title": "The Vietnam Golf Coast",
+   "style": "Golf safaris",
+   "lead": "Four seaside rounds, one tailor, and the best noodles of your life.",
+   "where": "Da Nang, Hoi An and Lang Co",
+   "dest": [
+    "vietnam"
+   ],
+   "group": "4 to 12 guests",
+   "pace": "Moderate",
+   "season": "February to August",
+   "price": "",
+   "img": "vn_club",
+   "gallery": [
+    "vn_bridge",
+    "vn_street",
+    "golf_green",
+    "vn_karst"
+   ],
+   "inc": [
+    "Seven hotel nights, all with breakfast",
+    "Four rounds with caddies and shared buggies",
+    "Private vehicle and guide throughout",
+    "Cooking morning and river boat in Hoi An",
+    "A full programme for non-golfers",
+    "E-visa support for every guest"
+   ],
+   "exc": [
+    "International flights, quoted separately",
+    "Travel insurance",
+    "Visa and entry fees",
+    "Club hire, drinks and tips"
+   ],
+   "days": 9,
+   "rounds": 4,
+   "overview": "<p>This is the trip for a golf group that has done the usual places. Everything happens on one stretch of coast, so you unpack twice in nine days and spend your mornings on courses by Greg Norman, Robert Trent Jones Jr. and Luke Donald.</p><p>Afternoons belong to the beach and to Hoi An, where the evenings are lit by lanterns. Anyone not playing has a full plan too: a cooking school, a herb village, a spa with a sea view.</p>",
+   "plan": [
+    {
+     "t": "Fly from Nairobi",
+     "x": "<p>Meet the group at the airport. We check in the clubs, choose the seats and see you through.</p>",
+     "s": "On board"
+    },
+    {
+     "t": "Land in Da Nang",
+     "x": "<p>Private transfer to the beach. Swim, sleep, and a gentle seafood dinner.</p>",
+     "s": "Beach resort, Da Nang"
+    },
+    {
+     "t": "BRG Da Nang, Norman course",
+     "x": "<p>Firm, sandy and out towards the Marble Mountains. Non-golfers climb those mountains by lift and stairs. Massage for everybody afterwards.</p>",
+     "s": "Beach resort, Da Nang"
+    },
+    {
+     "t": "Ba Na Hills",
+     "x": "<p>Luke Donald’s first design, in the cool of the foothills. Early dinner at a night market.</p>",
+     "s": "Beach resort, Da Nang"
+    },
+    {
+     "t": "South to Hoi An",
+     "x": "<p>A free morning, then half an hour down the coast. Tailor fittings, a lantern workshop and a boat on the river after dark.</p>",
+     "s": "Boutique hotel, Hoi An"
+    },
+    {
+     "t": "Hoiana Shores",
+     "x": "<p>The big one. Dunes, sea wind and views to the Cham Islands. Long lunch at the clubhouse.</p>",
+     "s": "Boutique hotel, Hoi An"
+    },
+    {
+     "t": "Market, kitchen, bicycle",
+     "x": "<p>Shop with a cook, make your own lunch, then ride through the rice fields to the beach. Collect your suit.</p>",
+     "s": "Boutique hotel, Hoi An"
+    },
+    {
+     "t": "Laguna Lang Co and Hue",
+     "x": "<p>Over the Hai Van Pass for a last round between jungle, paddies and sea. Farewell dinner of imperial Hue dishes.</p>",
+     "s": "Resort, Lang Co"
+    },
+    {
+     "t": "Home",
+     "x": "<p>Transfer to Da Nang airport. Bags heavier, handicaps unchanged.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "garden-route-golf",
+   "o": 2,
+   "featured": true,
+   "title": "Clifftops, Vines and Lions",
+   "style": "Golf safaris",
+   "lead": "South Africa’s great golf road, with wine at one end and lions at the other.",
+   "where": "Cape Town, the Garden Route and Kruger",
+   "dest": [
+    "southafrica"
+   ],
+   "group": "4 to 12 guests",
+   "pace": "Moderate",
+   "season": "October to April",
+   "price": "",
+   "img": "za_knysna",
+   "gallery": [
+    "za_cape",
+    "za_sunset",
+    "golf_hero",
+    "za_penguins"
+   ],
+   "inc": [
+    "Ten nights’ accommodation with breakfast",
+    "Four rounds, with caddies where offered",
+    "Private vehicle and driver-guide",
+    "Wine tasting and cable car tickets",
+    "Domestic flights",
+    "All meals and drives at the safari lodge"
+   ],
+   "exc": [
+    "International flights, quoted separately",
+    "Travel insurance",
+    "Other lunches and dinners",
+    "Club hire, drinks and tips"
+   ],
+   "days": 11,
+   "rounds": 4,
+   "overview": "<p>Four rounds that golfers talk about for years, joined by one of the world’s good drives. You begin under Table Mountain, sip your way through the Winelands, then follow the coast through Mossel Bay to George and Knysna.</p><p>The last two nights are in the bush, because it seems rude to come this far and not say hello to the lions.</p>",
+   "plan": [
+    {
+     "t": "Arrive in Cape Town",
+     "x": "<p>Airport welcome and a sunset drink above Camps Bay.</p>",
+     "s": "Boutique hotel, Cape Town"
+    },
+    {
+     "t": "Mountain and penguins",
+     "x": "<p>Cable car early, then round the peninsula to Boulders Beach and lunch in Kalk Bay.</p>",
+     "s": "Boutique hotel, Cape Town"
+    },
+    {
+     "t": "Pearl Valley",
+     "x": "<p>Jack Nicklaus’s course among the vineyards. Non-golfers ride the wine tram in Franschhoek. You all meet for lunch.</p>",
+     "s": "Wine estate, Franschhoek"
+    },
+    {
+     "t": "Slow road east",
+     "x": "<p>Over the passes and through orchard country to the sea.</p>",
+     "s": "Clifftop lodge, Mossel Bay"
+    },
+    {
+     "t": "Pinnacle Point",
+     "x": "<p>Holes that play over the ocean. Pack extra balls and take the photo on the 13th.</p>",
+     "s": "Fancourt, George"
+    },
+    {
+     "t": "The Links at Fancourt",
+     "x": "<p>Gary Player’s masterpiece, with a caddie, as it should be. Spa for the wounded.</p>",
+     "s": "Fancourt, George"
+    },
+    {
+     "t": "Knysna",
+     "x": "<p>Oysters, forest and a boat to the Heads.</p>",
+     "s": "Lagoon hotel, Knysna"
+    },
+    {
+     "t": "One more round",
+     "x": "<p>Montagu or Outeniqua at Fancourt, or whales and beach walks in Plettenberg Bay.</p>",
+     "s": "Lagoon hotel, Knysna"
+    },
+    {
+     "t": "Fly to the bush",
+     "x": "<p>George to Kruger by way of Johannesburg. First game drive at dusk.</p>",
+     "s": "Safari lodge near Kruger"
+    },
+    {
+     "t": "A full day out there",
+     "x": "<p>Dawn and evening drives with a tracker, and a long siesta in between.</p>",
+     "s": "Safari lodge near Kruger"
+    },
+    {
+     "t": "Home to Nairobi",
+     "x": "<p>Last drive, late breakfast, flight home.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "messinia-golf",
+   "o": 3,
+   "featured": true,
+   "title": "Greece, but With Golf",
+   "style": "Golf safaris",
+   "lead": "Three rounds above a blue bay, then stone towers and grilled fish.",
+   "where": "Messinia and the Mani",
+   "dest": [
+    "greece"
+   ],
+   "group": "2 to 12 guests",
+   "pace": "Easy",
+   "season": "April to June, September and October",
+   "price": "",
+   "img": "gr_mani",
+   "gallery": [
+    "gr_tables",
+    "golf_aerial",
+    "gr_chapel",
+    "gr_village"
+   ],
+   "inc": [
+    "Seven nights’ accommodation with breakfast",
+    "Three rounds with buggies",
+    "Private vehicle and driver",
+    "Guided visit to Olympia",
+    "Olive oil tasting and boat trip",
+    "Schengen visa support"
+   ],
+   "exc": [
+    "International flights, quoted separately",
+    "Travel insurance",
+    "Visa and entry fees",
+    "Club hire, drinks and tips"
+   ],
+   "days": 8,
+   "rounds": 3,
+   "overview": "<p>Messinia is where Greeks go on holiday. It has olive groves, a perfect curved beach and four signature courses that are only minutes apart. We play three and leave you wanting the fourth.</p><p>For the last two nights we drive south to the Mani, sleep in a restored tower house and slow right down.</p>",
+   "plan": [
+    {
+     "t": "Fly to Athens",
+     "x": "<p>Overnight or day flight with one stop, and a hotel beneath the Acropolis.</p>",
+     "s": "City hotel, Athens"
+    },
+    {
+     "t": "Down to the Peloponnese",
+     "x": "<p>Stop at the Corinth Canal and for lunch in Nafplio. Reach the bay by evening.</p>",
+     "s": "Resort, Navarino"
+    },
+    {
+     "t": "The Dunes Course",
+     "x": "<p>Bernhard Langer’s layout along the Ionian Sea. Afternoon at Voidokilia beach.</p>",
+     "s": "Resort, Navarino"
+    },
+    {
+     "t": "Olympia",
+     "x": "<p>Walk through the arch into the original stadium. Racing is encouraged.</p>",
+     "s": "Resort, Navarino"
+    },
+    {
+     "t": "The Bay Course",
+     "x": "<p>Shorter, prettier, trickier. Olive oil tasting at a family press.</p>",
+     "s": "Resort, Navarino"
+    },
+    {
+     "t": "The Olympic Academy Course",
+     "x": "<p>High on the hill, with the whole Bay of Navarino below. Drive on to the Mani.</p>",
+     "s": "Tower house, Limeni"
+    },
+    {
+     "t": "The Mani",
+     "x": "<p>Boat trip, cave visit and a table right by the water.</p>",
+     "s": "Tower house, Limeni"
+    },
+    {
+     "t": "Home",
+     "x": "<p>Fly from Kalamata or Athens.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "gorillas-and-greens",
+   "o": 4,
+   "featured": true,
+   "title": "Gorillas and Greens",
+   "style": "Golf safaris",
+   "lead": "Meet a silverback on Wednesday. Play Gary Player on Friday.",
+   "where": "Kigali, Volcanoes and Akagera",
+   "dest": [
+    "rwanda"
+   ],
+   "group": "2 to 8 guests",
+   "pace": "Moderate",
+   "season": "June to September, December to February",
+   "price": "",
+   "img": "rw_gorilla",
+   "gallery": [
+    "rw_fields",
+    "rw_dawn",
+    "rw_kigali"
+   ],
+   "inc": [
+    "Five nights’ accommodation with breakfast",
+    "One gorilla permit per guest",
+    "Private vehicle and driver-guide",
+    "Akagera park fees and boat ride",
+    "One round with caddie",
+    "All meals outside Kigali"
+   ],
+   "exc": [
+    "Flights, quoted separately",
+    "Travel insurance",
+    "Porters and tips",
+    "Drinks and club hire"
+   ],
+   "days": 6,
+   "rounds": 1,
+   "overview": "<p>Rwanda is only an hour and a half from Nairobi, which makes this the most powerful short trip we know. You trek to a mountain gorilla family, look for the Big Five in Akagera and finish with a round in the middle of Kigali.</p><p>Gorilla permits are limited and sell out for the best months. We ask for passport details early and book those first.</p>",
+   "plan": [
+    {
+     "t": "Kigali",
+     "x": "<p>Short flight, coffee, and a thoughtful afternoon at the genocide memorial. Quiet dinner.</p>",
+     "s": "Boutique hotel, Kigali"
+    },
+    {
+     "t": "Up to the volcanoes",
+     "x": "<p>A beautiful drive into the hills. Village walk and an early night.</p>",
+     "s": "Lodge near Volcanoes National Park"
+    },
+    {
+     "t": "The gorillas",
+     "x": "<p>Briefing at seven, then the walk. It may take one hour or five. You have a full hour with the family once you find them.</p>",
+     "s": "Lodge near Volcanoes National Park"
+    },
+    {
+     "t": "Across to Akagera",
+     "x": "<p>Long, scenic transfer to the savannah side. Boat ride on Lake Ihema at sunset.</p>",
+     "s": "Tented lodge, Akagera"
+    },
+    {
+     "t": "Game drive, then golf country",
+     "x": "<p>Out at dawn for lion and rhino, back to Kigali by late afternoon.</p>",
+     "s": "Boutique hotel, Kigali"
+    },
+    {
+     "t": "Kigali Golf Resort",
+     "x": "<p>Eighteen holes in the city, lunch, and the evening flight home.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "ceylon-slow-train",
+   "o": 5,
+   "featured": true,
+   "title": "The Slow Train to Tea Country",
+   "style": "Culture and heritage",
+   "lead": "Rock fortresses, blue trains and a golf club from 1889.",
+   "where": "Colombo, Sigiriya, the hills and Galle",
+   "dest": [
+    "srilanka"
+   ],
+   "group": "2 to 10 guests",
+   "pace": "Easy",
+   "season": "December to April",
+   "price": "",
+   "img": "lk_train",
+   "gallery": [
+    "lk_sigiriya",
+    "lk_tea",
+    "lk_stilts"
+   ],
+   "inc": [
+    "Nine nights with breakfast",
+    "Private vehicle and national guide",
+    "Reserved train seats",
+    "Entrance fees at every site",
+    "Two rounds with caddies",
+    "ETA support"
+   ],
+   "exc": [
+    "International flights, quoted separately",
+    "Travel insurance",
+    "Visa and entry fees",
+    "Club hire, drinks and tips"
+   ],
+   "days": 10,
+   "rounds": 2,
+   "overview": "<p>Sri Lanka rewards people who do not rush. This route climbs from the ancient cities to the tea hills by rail, then rolls down to the southern beaches.</p><p>There are two rounds for those who want them, both on clubs with more than 130 years of stories. Leave them out and you gain two spa mornings.</p>",
+   "plan": [
+    {
+     "t": "Arrive in Colombo",
+     "x": "<p>Airport welcome and a walk along Galle Face Green.</p>",
+     "s": "Colonial hotel, Colombo"
+    },
+    {
+     "t": "Royal Colombo",
+     "x": "<p>Morning round at the 1879 club, trains and all. Non-golfers explore Pettah market.</p>",
+     "s": "Colonial hotel, Colombo"
+    },
+    {
+     "t": "To the ancient cities",
+     "x": "<p>Drive north, stopping at the painted caves of Dambulla.</p>",
+     "s": "Jungle lodge, Sigiriya"
+    },
+    {
+     "t": "The rock",
+     "x": "<p>Climb Sigiriya at dawn, then look for elephants at Minneriya.</p>",
+     "s": "Jungle lodge, Sigiriya"
+    },
+    {
+     "t": "Kandy",
+     "x": "<p>Spice garden, lakeside walk and the evening ceremony at the Temple of the Tooth.</p>",
+     "s": "Hill hotel, Kandy"
+    },
+    {
+     "t": "The blue train",
+     "x": "<p>Reserved seats up to Nuwara Eliya. Bring a jumper.</p>",
+     "s": "Tea planter’s bungalow"
+    },
+    {
+     "t": "Golf or tea, or both",
+     "x": "<p>Morning at Nuwara Eliya Golf Club. Afternoon in a working factory with a tasting.</p>",
+     "s": "Tea planter’s bungalow"
+    },
+    {
+     "t": "Down to the sea",
+     "x": "<p>By rail over the Nine Arches Bridge to Ella, then by road to the coast.</p>",
+     "s": "Villa hotel, Galle"
+    },
+    {
+     "t": "Galle Fort",
+     "x": "<p>Walk the walls, browse the galleries and swim at Unawatuna.</p>",
+     "s": "Villa hotel, Galle"
+    },
+    {
+     "t": "Home",
+     "x": "<p>Expressway to the airport.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "mauritius-island-greens",
+   "o": 6,
+   "featured": true,
+   "title": "A Course With Its Own Island",
+   "style": "Beach holidays",
+   "lead": "Take the boat to the first tee. Take the afternoon off.",
+   "where": "Belle Mare, Le Morne and Bel Ombre",
+   "dest": [
+    "mauritius"
+   ],
+   "group": "2 to 12 guests",
+   "pace": "Easy",
+   "season": "May to December",
+   "price": "",
+   "img": "mu_bay",
+   "gallery": [
+    "mu_morne",
+    "mu_church",
+    "beach_bandas"
+   ],
+   "inc": [
+    "Six nights with breakfast and dinner",
+    "Two rounds with buggies",
+    "Island boat transfers",
+    "Food walk and rum tasting",
+    "Private airport transfers"
+   ],
+   "exc": [
+    "Flights, quoted separately",
+    "Travel insurance",
+    "Lunches and drinks",
+    "Club hire and tips"
+   ],
+   "days": 7,
+   "rounds": 2,
+   "overview": "<p>This is a beach holiday that happens to include two remarkable rounds. Half the group can ignore the golf completely and still have the better tan.</p><p>We split the stay between the calm east coast and the wilder south-west, so you see two different islands. It suits couples, families and small celebrations.</p>",
+   "plan": [
+    {
+     "t": "Arrive",
+     "x": "<p>About four hours from Nairobi, then straight to the beach.</p>",
+     "s": "Beach resort, east coast"
+    },
+    {
+     "t": "Nothing on purpose",
+     "x": "<p>Lagoon, lunch, lagoon.</p>",
+     "s": "Beach resort, east coast"
+    },
+    {
+     "t": "Ile aux Cerfs",
+     "x": "<p>Boat to the island for eighteen holes by Bernhard Langer. Everyone else snorkels and joins you for a beach barbecue.</p>",
+     "s": "Beach resort, east coast"
+    },
+    {
+     "t": "Port Louis by plate",
+     "x": "<p>A guided walk through the market, eating as you go. Late swim.</p>",
+     "s": "Beach resort, east coast"
+    },
+    {
+     "t": "Across the island",
+     "x": "<p>Tea at Bois Chéri, the seven-coloured earth and a rum tasting at Chamarel.</p>",
+     "s": "Heritage resort, Bel Ombre"
+    },
+    {
+     "t": "La Réserve or Le Morne",
+     "x": "<p>Links golf with ocean views, or a guided dawn hike up the mountain. Farewell dinner on the sand.</p>",
+     "s": "Heritage resort, Bel Ombre"
+    },
+    {
+     "t": "Home",
+     "x": "<p>Last swim, late flight.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "kenya-less-travelled",
+   "o": 7,
+   "featured": true,
+   "title": "The Kenya You Haven’t Met",
+   "style": "Culture and heritage",
+   "lead": "Rainforest, lava caves and a lost city. No traffic jam of vans.",
+   "where": "Kakamega, Chyulu Hills and Watamu",
+   "dest": [
+    "kakamega",
+    "chyulu",
+    "watamu"
+   ],
+   "group": "2 to 8 guests",
+   "pace": "Moderate",
+   "season": "June to September, December to February",
+   "price": "",
+   "img": "forest_walk",
+   "gallery": [
+    "green_hills",
+    "watamu_boat",
+    "mangrove",
+    "monkey"
+   ],
+   "inc": [
+    "Eight nights’ accommodation",
+    "All flights within Kenya",
+    "Local guides at every stop",
+    "Park, forest and museum fees",
+    "Breakfast daily, full board in Chyulu"
+   ],
+   "exc": [
+    "International flights",
+    "Travel insurance",
+    "Other meals and drinks",
+    "Tips"
+   ],
+   "days": 9,
+   "rounds": 0,
+   "overview": "<p>We built this for Kenyans who think they have seen Kenya, and for visitors coming back a second time. Three places, each completely different, and all of them quiet.</p><p>You wake up with turacos in a rainforest, ride horses under Kilimanjaro, and end with your mask on over a coral garden.</p>",
+   "plan": [
+    {
+     "t": "Fly to Kisumu",
+     "x": "<p>Fish by the lake, then on to the forest before dark.</p>",
+     "s": "Forest retreat, Kakamega"
+    },
+    {
+     "t": "Lirhanda Hill",
+     "x": "<p>Up in the dark, sunrise over the canopy, breakfast at nine. Birding in the afternoon.</p>",
+     "s": "Forest retreat, Kakamega"
+    },
+    {
+     "t": "Tea and home",
+     "x": "<p>Visit a tea grower in the Nandi hills, then fly back to Nairobi.</p>",
+     "s": "Boutique hotel, Nairobi"
+    },
+    {
+     "t": "Down to Chyulu",
+     "x": "<p>Light aircraft to the hills. Ridge walk and a sundowner.</p>",
+     "s": "Lodge, Chyulu Hills"
+    },
+    {
+     "t": "Underground and on horseback",
+     "x": "<p>A lava tube in the morning, giraffes from the saddle later.</p>",
+     "s": "Lodge, Chyulu Hills"
+    },
+    {
+     "t": "To the coast",
+     "x": "<p>Fly by way of Nairobi to Malindi.</p>",
+     "s": "Beach house, Watamu"
+    },
+    {
+     "t": "Gedi",
+     "x": "<p>The ruined city at opening time, then turtles and lunch.</p>",
+     "s": "Beach house, Watamu"
+    },
+    {
+     "t": "Reef and creek",
+     "x": "<p>Snorkel in the marine park. Mida Creek by kayak at sunset.</p>",
+     "s": "Beach house, Watamu"
+    },
+    {
+     "t": "Home",
+     "x": "<p>Swim, breakfast, flight.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "atlas-fairways",
+   "o": 8,
+   "featured": false,
+   "title": "Tees, Tagines and the Atlas",
+   "style": "Golf safaris",
+   "lead": "Golf with snow on the skyline and a courtyard to come home to.",
+   "where": "Marrakech, the High Atlas and Agafay",
+   "dest": [
+    "morocco"
+   ],
+   "group": "2 to 10 guests",
+   "pace": "Easy",
+   "season": "March to May, September to November",
+   "price": "",
+   "img": "ma_koutoubia",
+   "gallery": [
+    "ma_medersa",
+    "ma_souk",
+    "ma_dunes",
+    "golf_cart"
+   ],
+   "inc": [
+    "Six nights with breakfast",
+    "Two rounds with buggies",
+    "Private driver and city guide",
+    "Cooking class and hammam",
+    "Dinner at the desert camp",
+    "Visa support"
+   ],
+   "exc": [
+    "International flights, quoted separately",
+    "Travel insurance",
+    "Visa and entry fees",
+    "Club hire, drinks and tips"
+   ],
+   "days": 7,
+   "rounds": 2,
+   "overview": "<p>Two rounds, both facing the mountains, and five days of everything Marrakech does well. You stay in a riad inside the old city, so the call to prayer and the smell of bread are your alarm clock.</p><p>One night is spent under canvas in the stone desert at Agafay, less than an hour away. If you want the big Sahara dunes, we add three days.</p>",
+   "plan": [
+    {
+     "t": "Arrive in Marrakech",
+     "x": "<p>Met at the airport and walked through the lanes to your riad. Mint tea happens immediately.</p>",
+     "s": "Riad, Marrakech medina"
+    },
+    {
+     "t": "The old city",
+     "x": "<p>Ben Youssef Medersa at opening time, the souks with a local guide, and dinner above the square.</p>",
+     "s": "Riad, Marrakech medina"
+    },
+    {
+     "t": "Royal Golf Marrakech",
+     "x": "<p>A classic round between olives and cypress. Hammam in the afternoon.</p>",
+     "s": "Riad, Marrakech medina"
+    },
+    {
+     "t": "Cooking with a dada",
+     "x": "<p>Market, spices, and your own tagine. Free evening.</p>",
+     "s": "Riad, Marrakech medina"
+    },
+    {
+     "t": "Assoufid",
+     "x": "<p>Desert golf with the full Atlas behind every green. Then on to camp for sunset.</p>",
+     "s": "Luxury camp, Agafay"
+    },
+    {
+     "t": "Into the mountains",
+     "x": "<p>Berber villages, a waterfall walk and lunch on a terrace in the Ourika valley.</p>",
+     "s": "Riad, Marrakech medina"
+    },
+    {
+     "t": "Home",
+     "x": "<p>One last pastry, then the airport.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "fairways-and-big-cats",
+   "o": 9,
+   "featured": true,
+   "title": "Fairways and Big Cats",
+   "style": "Golf safaris",
+   "lead": "Two full rounds, a farewell nine, and two nights among the lions.",
+   "where": "Nairobi, Naivasha and the Mara",
+   "dest": [
+    "nairobi",
+    "naivasha",
+    "mara"
+   ],
+   "group": "2 to 12 guests",
+   "pace": "Moderate",
+   "season": "June to October, January and February",
+   "price": "",
+   "img": "golf_hero",
+   "gallery": [
+    "mara_balloon",
+    "suite",
+    "fever_trees",
+    "bush_bath"
+   ],
+   "inc": [
+    "Six nights’ accommodation",
+    "Green fees and caddies for each planned round",
+    "Game drives with a professional guide",
+    "Airport pickups and all transfers",
+    "Flight from the Mara to Nairobi",
+    "Breakfast daily, full board in the Mara"
+   ],
+   "exc": [
+    "International flights",
+    "Travel insurance and eTA",
+    "Balloon flight",
+    "Club hire and tips"
+   ],
+   "days": 7,
+   "rounds": 2,
+   "overview": "<p>The trip we would send a golfing friend on first. You start among the old trees of Karen, climb into the Rift Valley for a round above Lake Naivasha, then swap clubs for binoculars in the Maasai Mara.</p><p>We move the clubs by road while you fly, so the small aircraft stays light. Non-golfers get a full plan of their own on every golf day.</p>",
+   "plan": [
+    {
+     "t": "Arrive in Nairobi",
+     "x": "<p>Met at the airport and driven to your hotel in Karen. Early dinner and clubs checked for the morning.</p>",
+     "s": "Boutique hotel, Karen"
+    },
+    {
+     "t": "Karen Country Club",
+     "x": "<p>Morning tee time at Karen, founded in 1937. Lunch on the terrace. Non-golfers visit the Giraffe Centre and Nairobi National Park.</p>",
+     "s": "Boutique hotel, Karen"
+    },
+    {
+     "t": "Down into the Rift Valley",
+     "x": "<p>Drive a little over two hours to Naivasha, with a stop at the viewpoint. Afternoon boat ride among the hippos.</p>",
+     "s": "Great Rift Valley Lodge or similar"
+    },
+    {
+     "t": "Eighteen above the lake",
+     "x": "<p>A full round at Great Rift Valley, including the long par-5 17th. Massage or a swim to follow.</p>",
+     "s": "Great Rift Valley Lodge or similar"
+    },
+    {
+     "t": "Into the Maasai Mara",
+     "x": "<p>Travel to the Mara for lunch, then your first game drive until sunset.</p>",
+     "s": "Tented camp, Maasai Mara"
+    },
+    {
+     "t": "A full day on the plains",
+     "x": "<p>Out at first light with a picnic breakfast. Optional balloon flight. Sundowners before dinner around the fire.</p>",
+     "s": "Tented camp, Maasai Mara"
+    },
+    {
+     "t": "Fly back, one more nine",
+     "x": "<p>Late-morning flight to Nairobi. Time for a farewell nine holes at Windsor before your flight home.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "cape-light",
+   "o": 10,
+   "featured": false,
+   "title": "Cape Light",
+   "style": "Filming and photography",
+   "lead": "City, sea and semi-desert in one memory card. Or four.",
+   "where": "Cape Town, the coast and the Karoo",
+   "dest": [
+    "southafrica"
+   ],
+   "group": "2 to 6 guests",
+   "pace": "Moderate",
+   "season": "October to April",
+   "price": "",
+   "img": "za_sunset",
+   "gallery": [
+    "za_penguins",
+    "za_karoo",
+    "za_cape",
+    "za_knysna"
+   ],
+   "inc": [
+    "Seven nights with breakfast",
+    "Private vehicle with space for kit",
+    "Local photographer guide",
+    "Location and portrait fees",
+    "Daily image review"
+   ],
+   "exc": [
+    "Flights, quoted separately",
+    "Commercial filming permits",
+    "Camera insurance",
+    "Lunches and dinners"
+   ],
+   "days": 8,
+   "rounds": 0,
+   "overview": "<p>The Western Cape gives photographers absurd variety. In one week you can shoot a skyline, a penguin colony, a storm-lit coast and a Karoo sky with no light pollution at all.</p><p>The days are built around the good hours, with time for editing and sleep when the sun is high. Film crews can ask us about permits, drones and local fixers.</p>",
+   "plan": [
+    {
+     "t": "Cape Town",
+     "x": "<p>Arrive, check kit and catch blue hour from Signal Hill.</p>",
+     "s": "Loft hotel, Cape Town"
+    },
+    {
+     "t": "Peninsula",
+     "x": "<p>Dawn at Boulders, midday edit, last light at Cape Point.</p>",
+     "s": "Loft hotel, Cape Town"
+    },
+    {
+     "t": "People and colour",
+     "x": "<p>Portrait walk in Bo-Kaap with a resident who introduces you properly.</p>",
+     "s": "Loft hotel, Cape Town"
+    },
+    {
+     "t": "The whale coast",
+     "x": "<p>Drive to Hermanus. Seascapes and, from June to November, whales.</p>",
+     "s": "Guesthouse, Hermanus"
+    },
+    {
+     "t": "Over the Swartberg",
+     "x": "<p>Mountain passes into the Karoo. Milky Way session after dinner.</p>",
+     "s": "Karoo farm"
+    },
+    {
+     "t": "Farm life",
+     "x": "<p>Shepherds, windmills and wide empty roads.</p>",
+     "s": "Karoo farm"
+    },
+    {
+     "t": "Knysna",
+     "x": "<p>Forest in the morning, the Heads at sunset. Group review over oysters.</p>",
+     "s": "Lagoon hotel, Knysna"
+    },
+    {
+     "t": "Fly home",
+     "x": "<p>From George by way of Johannesburg.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "hoi-an-table",
+   "o": 11,
+   "featured": false,
+   "title": "A Seat at the Table, Vietnam",
+   "style": "Agritourism",
+   "lead": "From the paddy to the pan, with the people who do both.",
+   "where": "Hanoi, Ninh Binh and Hoi An",
+   "dest": [
+    "vietnam"
+   ],
+   "group": "2 to 10 guests",
+   "pace": "Easy",
+   "season": "February to August",
+   "price": "",
+   "img": "vn_rice",
+   "gallery": [
+    "vn_street",
+    "vn_karst",
+    "vn_bridge"
+   ],
+   "inc": [
+    "Seven hotel nights with breakfast",
+    "Every cooking class and tasting",
+    "Private guides in each region",
+    "Domestic flight",
+    "E-visa support"
+   ],
+   "exc": [
+    "International flights, quoted separately",
+    "Travel insurance",
+    "Some dinners",
+    "Drinks and tips"
+   ],
+   "days": 9,
+   "rounds": 0,
+   "overview": "<p>This trip follows the food back to where it starts. You eat with street cooks in Hanoi, row through rice country in Ninh Binh and plant herbs with a farming family outside Hoi An.</p><p>There is no fine dining, unless you ask. There is a lot of laughing at how you hold a hoe.</p>",
+   "plan": [
+    {
+     "t": "Fly from Nairobi",
+     "x": "<p>One stop, and we have asked for the good meal.</p>",
+     "s": "On board"
+    },
+    {
+     "t": "Hanoi",
+     "x": "<p>Egg coffee, a slow walk through the Old Quarter, and an early night.</p>",
+     "s": "Boutique hotel, Hanoi"
+    },
+    {
+     "t": "Street food school",
+     "x": "<p>A cook leads you from stall to stall, then teaches three dishes at home.</p>",
+     "s": "Boutique hotel, Hanoi"
+    },
+    {
+     "t": "Ninh Binh",
+     "x": "<p>Rowing between limestone cliffs. Duck and rice at a farm.</p>",
+     "s": "Eco-lodge, Ninh Binh"
+    },
+    {
+     "t": "Bicycle day",
+     "x": "<p>Paddies, pagodas and a goat farm. Yes, you will meet the goats.</p>",
+     "s": "Eco-lodge, Ninh Binh"
+    },
+    {
+     "t": "Fly to Hoi An",
+     "x": "<p>Lanterns, river, and white rose dumplings where they are made.</p>",
+     "s": "Riverside hotel, Hoi An"
+    },
+    {
+     "t": "The herb village",
+     "x": "<p>Dig, water and cook with a family in Tra Que.</p>",
+     "s": "Riverside hotel, Hoi An"
+    },
+    {
+     "t": "Fishers and coffee",
+     "x": "<p>Sunrise at the fish market, then a tasting with a small roaster.</p>",
+     "s": "Riverside hotel, Hoi An"
+    },
+    {
+     "t": "Home",
+     "x": "<p>From Da Nang, with a spice box.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "sail-away",
+   "o": 12,
+   "featured": false,
+   "title": "The Aegean, Unpacked Once",
+   "style": "Cruise holidays",
+   "lead": "Five islands, one suitcase, and nobody carrying it but us.",
+   "where": "Athens and the Greek islands",
+   "dest": [
+    "greece"
+   ],
+   "group": "2 to 20 guests",
+   "pace": "Easy",
+   "season": "April to October",
+   "price": "",
+   "img": "cruise",
+   "gallery": [
+    "gr_chapel",
+    "gr_village",
+    "gr_tables"
+   ],
+   "inc": [
+    "Cruise cabin of your choice, with meals on board",
+    "One hotel night in Athens",
+    "Port and airport transfers",
+    "Guided evening at the Acropolis",
+    "Schengen visa support"
+   ],
+   "exc": [
+    "Flights, quoted separately",
+    "Travel insurance",
+    "Shore excursions",
+    "On-board spending"
+   ],
+   "days": 9,
+   "rounds": 0,
+   "overview": "<p>A cruise is the easiest way to see several Greek islands without packing every morning. The ship is the simple part. We handle everything around it: flights from Nairobi, Schengen visas, the right cabin, and a night in Athens beforehand, because that is where cruise trips usually go wrong.</p><p>You choose how to spend the sea days. A book by the pool, the spa, the shops, or a deck chair and no opinion about anything.</p>",
+   "plan": [
+    {
+     "t": "Fly from Nairobi",
+     "x": "<p>Airport assistance, and seats chosen for you.</p>",
+     "s": "On board"
+    },
+    {
+     "t": "Athens",
+     "x": "<p>The Acropolis in the cool of the evening, dinner in Plaka, and a proper sleep.</p>",
+     "s": "Hotel in Athens"
+    },
+    {
+     "t": "Board at Piraeus",
+     "x": "<p>Late breakfast, transfer to the port, first evening on deck.</p>",
+     "s": "On board"
+    },
+    {
+     "t": "The islands",
+     "x": "<p>A typical route calls at places such as Mykonos, Rhodes, Crete and Santorini, with one full day at sea. We choose shore days to suit you and avoid the crowded ones.</p>",
+     "s": "On board",
+     "span": 5
+    },
+    {
+     "t": "Disembark and fly home",
+     "x": "<p>Private transfer to the airport.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "coast-to-coast-golf",
+   "o": 13,
+   "featured": false,
+   "title": "The Ocean Swing",
+   "style": "Golf safaris",
+   "lead": "Three coastal courses with a swim after every one.",
+   "where": "Vipingo, Mombasa and Diani",
+   "dest": [
+    "vipingo",
+    "diani"
+   ],
+   "group": "2 to 12 guests",
+   "pace": "Easy",
+   "season": "December to March, July to October",
+   "price": "",
+   "img": "golf_swing",
+   "gallery": [
+    "beach_sunrise",
+    "golf_ball",
+    "beach_bandas"
+   ],
+   "inc": [
+    "Five nights’ accommodation",
+    "Three rounds with caddies",
+    "Sunset sail on Kilifi Creek",
+    "All transfers by private vehicle",
+    "Breakfast daily and two dinners"
+   ],
+   "exc": [
+    "Flights to Mombasa and from Ukunda",
+    "Travel insurance",
+    "Club hire and buggies",
+    "Drinks and tips"
+   ],
+   "days": 6,
+   "rounds": 3,
+   "overview": "<p>All the golf is by the sea on this one. Play the PGA Baobab Course on its ridge, a classic round at Nyali, and a shaded eighteen at Diani.</p><p>Tee times are early, so the heat of the day is for lunch and the pool. It is an easy add-on to a safari, and a very good reason for a long weekend if you live in Nairobi.</p>",
+   "plan": [
+    {
+     "t": "Land in Mombasa",
+     "x": "<p>Met at the airport and driven north to Vipingo. Settle in, then dinner with a view of the 18th.</p>",
+     "s": "Vipingo Ridge or similar"
+    },
+    {
+     "t": "PGA Baobab Course",
+     "x": "<p>A full round on Africa’s only PGA-accredited course. Afternoon at the beach club.</p>",
+     "s": "Vipingo Ridge or similar"
+    },
+    {
+     "t": "Kilifi Creek",
+     "x": "<p>A free morning for the range or the spa, then an afternoon sail on the creek and seafood in Kilifi.</p>",
+     "s": "Vipingo Ridge or similar"
+    },
+    {
+     "t": "Nyali, then south",
+     "x": "<p>Morning round at Nyali Golf and Country Club. Travel on to Diani for a late swim.</p>",
+     "s": "Beach resort, Diani"
+    },
+    {
+     "t": "Leisure Lodge",
+     "x": "<p>Eighteen holes under indigenous trees, then nothing at all until dinner.</p>",
+     "s": "Beach resort, Diani"
+    },
+    {
+     "t": "Fly home",
+     "x": "<p>Breakfast by the sea and a short flight from Ukunda to Nairobi.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "golden-hour-amboseli",
+   "o": 14,
+   "featured": false,
+   "title": "Golden Hour in Amboseli",
+   "style": "Filming and photography",
+   "lead": "Elephants, Kilimanjaro and the best light of the day.",
+   "where": "Amboseli and Nairobi",
+   "dest": [
+    "amboseli",
+    "nairobi"
+   ],
+   "group": "2 to 6 guests",
+   "pace": "Moderate",
+   "season": "June to October, January and February",
+   "price": "",
+   "img": "kilimanjaro",
+   "gallery": [
+    "elephants",
+    "guide_elephant",
+    "acacia_sunset",
+    "terrace"
+   ],
+   "inc": [
+    "Four nights’ accommodation",
+    "Private photographic vehicle",
+    "Specialist guide",
+    "Park fees",
+    "Full board in Amboseli"
+   ],
+   "exc": [
+    "Flights",
+    "Commercial filming permits",
+    "Camera hire and insurance",
+    "Tips"
+   ],
+   "days": 5,
+   "rounds": 0,
+   "overview": "<p>A trip planned around light. Small group, open sides, and a guide who understands why you want to wait another twenty minutes.</p><p>Kilimanjaro is most often clear just after dawn, so that is when you are out there. Film crews can ask us about permits, vehicles and local fixers.</p>",
+   "plan": [
+    {
+     "t": "Nairobi",
+     "x": "<p>Arrive, check kit and talk through the shot list over dinner.</p>",
+     "s": "Hotel in Nairobi"
+    },
+    {
+     "t": "To Amboseli",
+     "x": "<p>Four hours by road. Late-afternoon drive for silhouettes.</p>",
+     "s": "Lodge near Amboseli"
+    },
+    {
+     "t": "First light on the mountain",
+     "x": "<p>Out before dawn, when Kilimanjaro is most often clear. Midday editing, evening with the herds.</p>",
+     "s": "Lodge near Amboseli"
+    },
+    {
+     "t": "Swamps and portraits",
+     "x": "<p>Elephants in the marsh, then a respectful portrait session arranged with a Maasai community.</p>",
+     "s": "Lodge near Amboseli"
+    },
+    {
+     "t": "Return",
+     "x": "<p>One last dawn, then back to Nairobi for your flight.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "samburu-stories",
+   "o": 15,
+   "featured": false,
+   "title": "Songs of Samburu",
+   "style": "Culture and heritage",
+   "lead": "Time with people, not just past them.",
+   "where": "Samburu and Nanyuki",
+   "dest": [
+    "samburu",
+    "mountkenya"
+   ],
+   "group": "2 to 10 guests",
+   "pace": "Moderate",
+   "season": "June to October, January and February",
+   "price": "",
+   "img": "samburu_women",
+   "gallery": [
+    "maasai_women",
+    "bush_bath",
+    "leopard",
+    "mount_kenya"
+   ],
+   "inc": [
+    "Five nights’ accommodation",
+    "Community visits and host fees",
+    "Local guides throughout",
+    "Flights within Kenya",
+    "Full board in Samburu"
+   ],
+   "exc": [
+    "International flights",
+    "Travel insurance and eTA",
+    "Crafts you fall in love with",
+    "Tips"
+   ],
+   "days": 6,
+   "rounds": 0,
+   "overview": "<p>This one is about conversation. You spend unhurried days with Samburu hosts, learn what the beadwork means, and hear how the north is changing.</p><p>Visits are arranged with communities in advance and paid for fairly. You will be a guest, which is quite different from being an audience.</p>",
+   "plan": [
+    {
+     "t": "Fly to Nanyuki",
+     "x": "<p>Lunch below Mount Kenya and a visit to a weaving workshop.</p>",
+     "s": "Lodge near Nanyuki"
+    },
+    {
+     "t": "North",
+     "x": "<p>Drive to Samburu as the land turns red. Evening by the river.</p>",
+     "s": "Riverside camp, Samburu"
+    },
+    {
+     "t": "A morning with the makers",
+     "x": "<p>Beadwork with a women’s group, then lunch together.</p>",
+     "s": "Riverside camp, Samburu"
+    },
+    {
+     "t": "Tracks and stories",
+     "x": "<p>Bush walk with a Samburu guide. Songs around the fire.</p>",
+     "s": "Riverside camp, Samburu"
+    },
+    {
+     "t": "Along the Ewaso Ng’iro",
+     "x": "<p>Game drives for leopard and reticulated giraffe.</p>",
+     "s": "Riverside camp, Samburu"
+    },
+    {
+     "t": "Fly to Nairobi",
+     "x": "<p>Morning flight back.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "leaf-to-cup",
+   "o": 16,
+   "featured": false,
+   "title": "From Leaf to Cup",
+   "style": "Agritourism",
+   "lead": "Meet the growers, taste the harvest, eat extremely well.",
+   "where": "Naivasha and Kericho",
+   "dest": [
+    "kericho",
+    "naivasha"
+   ],
+   "group": "2 to 12 guests",
+   "pace": "Easy",
+   "season": "All year",
+   "price": "",
+   "img": "tea_hills",
+   "gallery": [
+    "rift_valley",
+    "naivasha",
+    "lodge_night"
+   ],
+   "inc": [
+    "Four nights’ accommodation",
+    "Farm visits and tastings",
+    "Factory tour",
+    "Private vehicle and driver",
+    "Breakfast and lunch daily"
+   ],
+   "exc": [
+    "Flights",
+    "Travel insurance",
+    "Dinners and drinks",
+    "Tips"
+   ],
+   "days": 5,
+   "rounds": 0,
+   "overview": "<p>A food trip that starts in the soil. Pick tea with the people who do it daily, visit an organic farm near Naivasha, and sit down to meals made from what you saw that morning.</p><p>It works well for families, food businesses and anyone who would like their children to know that tea does not come from a box.</p>",
+   "plan": [
+    {
+     "t": "To Naivasha",
+     "x": "<p>Rift Valley viewpoint, then lunch from a farm garden.</p>",
+     "s": "Farm stay, Naivasha"
+    },
+    {
+     "t": "Growers’ morning",
+     "x": "<p>Walk an organic farm, meet local producers and make cheese.</p>",
+     "s": "Farm stay, Naivasha"
+    },
+    {
+     "t": "West to Kericho",
+     "x": "<p>A scenic drive through the highlands.</p>",
+     "s": "Tea country guesthouse"
+    },
+    {
+     "t": "Leaf to cup",
+     "x": "<p>Pick, follow the leaf through a factory, and taste the result.</p>",
+     "s": "Tea country guesthouse"
+    },
+    {
+     "t": "Back to Nairobi",
+     "x": "<p>Market stop for coffee, honey and gifts.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "sunrise-and-stillness",
+   "o": 17,
+   "featured": false,
+   "title": "Sunrise and Stillness",
+   "style": "Sports and wellness",
+   "lead": "Yoga by the sea, forest walks and real rest.",
+   "where": "Diani and Shimba Hills",
+   "dest": [
+    "diani"
+   ],
+   "group": "2 to 10 guests",
+   "pace": "Easy",
+   "season": "December to March, July to October",
+   "price": "",
+   "img": "beach_yoga",
+   "gallery": [
+    "beach_bandas",
+    "beach_sunrise",
+    "lodge_night"
+   ],
+   "inc": [
+    "Four nights in a beach villa",
+    "Daily yoga session",
+    "One massage per guest",
+    "Shimba Hills day with ranger",
+    "Breakfast and dinner daily"
+   ],
+   "exc": [
+    "Flights to Ukunda",
+    "Travel insurance",
+    "Extra treatments",
+    "Drinks"
+   ],
+   "days": 5,
+   "rounds": 0,
+   "overview": "<p>Five slow days on the south coast. Movement in the morning, quiet in the afternoon, and food that is good for you without being joyless.</p><p>Come alone, with a friend, or bring a team that needs it. We can plan the same week around a tennis coach, a running group or a retreat leader of your own.</p>",
+   "plan": [
+    {
+     "t": "Arrive in Diani",
+     "x": "<p>Fly to Ukunda, barefoot by lunchtime. Gentle stretch at sunset.</p>",
+     "s": "Beach villa, Diani"
+    },
+    {
+     "t": "Breathe and swim",
+     "x": "<p>Sunrise yoga, a guided reef swim and a massage.</p>",
+     "s": "Beach villa, Diani"
+    },
+    {
+     "t": "Into the forest",
+     "x": "<p>Hike to Sheldrick Falls in Shimba Hills with a ranger.</p>",
+     "s": "Beach villa, Diani"
+    },
+    {
+     "t": "Your own pace",
+     "x": "<p>Paddle, read, nap. Shared dinner on the sand.</p>",
+     "s": "Beach villa, Diani"
+    },
+    {
+     "t": "One last sunrise",
+     "x": "<p>Final session, breakfast and your flight.</p>",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "id": "hands-and-hearts",
+   "o": 18,
+   "featured": false,
+   "title": "Hands and Hearts",
+   "style": "Missionary travel",
+   "lead": "You bring the purpose. We take care of the logistics.",
+   "where": "Nairobi and the Rift Valley, or your partner’s community",
+   "dest": [
+    "nairobi",
+    "naivasha"
+   ],
+   "group": "6 to 20 guests",
+   "pace": "Moderate",
+   "season": "All year",
+   "price": "",
+   "img": "rift_valley",
+   "gallery": [
+    "maasai_women",
+    "nairobi_city",
+    "naivasha"
+   ],
+   "inc": [
+    "Seven nights’ accommodation",
+    "Private coach and driver",
+    "All breakfasts and dinners",
+    "Coordination with host partner",
+    "Travel document support"
+   ],
+   "exc": [
+    "International flights",
+    "Travel insurance",
+    "Project donations",
+    "Personal spending"
+   ],
+   "days": 8,
+   "rounds": 0,
+   "overview": "<p>For church groups and faith-based teams. We arrange rooms, vehicles, meals and paperwork, and work with your host partner so that the visit serves the community and not the schedule.</p><p>Projects are always led by local hosts. We have planned this version in Kenya, and the same care applies if your partners are in Rwanda, Uganda or further away.</p>",
+   "plan": [
+    {
+     "t": "Arrive together",
+     "x": "<p>Group welcome at the airport and orientation over dinner.</p>",
+     "s": "Guesthouse, Nairobi"
+    },
+    {
+     "t": "Meet your hosts",
+     "x": "<p>Worship and lunch with your partner congregation.</p>",
+     "s": "Guesthouse, Nairobi"
+    },
+    {
+     "t": "To the Rift Valley",
+     "x": "<p>Travel to your host community and settle in.</p>",
+     "s": "Retreat centre, Naivasha"
+    },
+    {
+     "t": "Serving alongside",
+     "x": "<p>First project day, planned and led by local partners.</p>",
+     "s": "Retreat centre, Naivasha"
+    },
+    {
+     "t": "Serving alongside",
+     "x": "<p>Second project day and a shared evening meal.</p>",
+     "s": "Retreat centre, Naivasha"
+    },
+    {
+     "t": "Rest and reflect",
+     "x": "<p>Boat ride on the lake and group time.</p>",
+     "s": "Retreat centre, Naivasha"
+    },
+    {
+     "t": "Back to the city",
+     "x": "<p>Morning game drive in Nairobi National Park and a thanksgiving dinner.</p>",
+     "s": "Guesthouse, Nairobi"
+    },
+    {
+     "t": "Home",
+     "x": "<p>Airport transfers.</p>",
+     "s": ""
+    }
+   ]
+  }
+ ],
+ "destinations": [
+  {
+   "id": "vietnam",
+   "o": 1,
+   "name": "Vietnam",
+   "region": "Southeast Asia",
+   "within": "",
+   "lead": "Seaside golf by day, lantern light and noodles by night.",
+   "img": "vn_street",
+   "gallery": [
+    "vn_bridge",
+    "vn_karst",
+    "vn_rice",
+    "vn_club"
+   ],
+   "likes": [
+    "Golf",
+    "Beach",
+    "Culture",
+    "Food"
+   ],
+   "months": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "8 to 11 days"
+    },
+    {
+     "k": "Language",
+     "v": "Vietnamese"
+    },
+    {
+     "k": "Currency",
+     "v": "Vietnamese dong"
+    },
+    {
+     "k": "Time",
+     "v": "4 hours ahead of Nairobi"
+    },
+    {
+     "k": "Kenyan passport",
+     "v": "E-visa needed"
+    }
+   ],
+   "facts": [
+    "Hoi An’s Japanese Covered Bridge is more than 400 years old and appears on the 20,000 dong note.",
+    "Vietnam is the world’s second-largest coffee producer. In Hanoi you can order yours topped with whipped egg.",
+    "Hang Son Doong, in central Vietnam, is widely described as the largest cave passage in the world. It has its own river and its own jungle.",
+    "Ba Na Hills was the first course that former world number one Luke Donald designed."
+   ],
+   "best": "February to August on the central coast. The heaviest rain there usually falls from October to December.",
+   "get": "One stop from Nairobi, usually through the Gulf. Allow most of a day, then a short domestic flight to Da Nang.",
+   "do": [
+    "Play Hoiana Shores at sunrise",
+    "Cycle to a herb village",
+    "Have a suit made in Hoi An",
+    "Row through Ninh Binh",
+    "Drink egg coffee in Hanoi",
+    "Walk the Marble Mountains"
+   ],
+   "text": "<p>Vietnam is the trip our golfers come home talking about. The central coast between Hue, Da Nang and Hoi An packs several serious courses into about an hour and a half of road, with a long beach on one side and green mountains on the other.</p><p>Then the clubs go in the van and the other Vietnam starts. Hoi An’s old merchant houses glow under silk lanterns. Breakfast is a bowl of noodles on a plastic stool, and it is better than most dinners. Add a few days in the north for limestone peaks and rice terraces and you have a holiday that nobody else in the office has taken.</p>",
+   "golf": "<p>Hoiana Shores, by Robert Trent Jones Jr., opened in 2019 and runs through real dunes beside the sea. Ba Na Hills climbs into the foothills, and the Norman course at Da Nang plays firm and sandy towards the Marble Mountains. At Laguna Lang Co, water buffalo help tend the rice paddies in the middle of the course.</p><p>Caddies are part of the round, and most of them read greens better than you do.</p>",
+   "eat": "<p>Order cao lau in Hoi An, a noodle dish you will struggle to find done properly anywhere else. Try banh mi from a street cart, white rose dumplings, and grilled fish on An Bang beach. We book a cooking morning that starts at the market.</p>",
+   "high": [
+    {
+     "t": "Hoi An after dark",
+     "x": "<p>The old trading port has been a UNESCO World Heritage Site since 1999. Cars stay out, lanterns come on, and small boats drift along the river. Have a jacket made by a tailor on day one and collect it on day three.</p>",
+     "i": "vn_bridge"
+    },
+    {
+     "t": "Four courses, one coast",
+     "x": "<p>Hoiana Shores, Ba Na Hills, the Norman course at Da Nang and Laguna Lang Co can all be played from one or two hotels. No early packing, no long transfers.</p>",
+     "i": "vn_club"
+    },
+    {
+     "t": "Limestone and still water",
+     "x": "<p>Around Ninh Binh, south of Hanoi, sheer grey peaks rise straight out of flooded fields. You are rowed between them, and for once everyone in the group goes quiet.</p>",
+     "i": "vn_karst"
+    },
+    {
+     "t": "The rice terraces",
+     "x": "<p>In the far north, farmers have carved whole hillsides into steps. Go in September for gold, or early summer when the paddies fill with water and turn into mirrors.</p>",
+     "i": "vn_rice"
+    }
+   ]
+  },
+  {
+   "id": "southafrica",
+   "o": 2,
+   "name": "South Africa",
+   "region": "Southern Africa",
+   "within": "",
+   "lead": "A clifftop golf road, wine for lunch and penguins on the beach.",
+   "img": "za_sunset",
+   "gallery": [
+    "za_cape",
+    "za_knysna",
+    "za_penguins",
+    "za_karoo"
+   ],
+   "likes": [
+    "Golf",
+    "Wildlife",
+    "Beach",
+    "Food",
+    "Mountains"
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "8 to 12 days"
+    },
+    {
+     "k": "Languages",
+     "v": "12 official, English everywhere"
+    },
+    {
+     "k": "Currency",
+     "v": "South African rand"
+    },
+    {
+     "k": "Time",
+     "v": "1 hour behind Nairobi"
+    },
+    {
+     "k": "Kenyan passport",
+     "v": "Visa-free, up to 90 days a year"
+    }
+   ],
+   "facts": [
+    "The Cape Floral Region is one of the richest places for plants on Earth. Most of its roughly 9,000 species grow nowhere else.",
+    "Boulders Beach had no penguin colony until a few pairs settled there in the early 1980s.",
+    "South African Sign Language became the country’s 12th official language in 2023.",
+    "The bridge at Bloukrans has one of the highest commercial bungee jumps in the world, at 216 metres. We will hold your bag."
+   ],
+   "best": "October to April for the Cape and Garden Route. May to September is best for wildlife near Kruger.",
+   "get": "About 4 hours by air from Nairobi to Johannesburg, a little longer to Cape Town.",
+   "do": [
+    "Play The Links at Fancourt",
+    "Ride up Table Mountain",
+    "Taste wine in Franschhoek",
+    "See the penguins at Boulders",
+    "Eat oysters in Knysna",
+    "Add two nights near Kruger"
+   ],
+   "text": "<p>Few countries make it this easy to please everyone. The golfer gets the Garden Route, a run of fine courses strung along the southern coast. The food lover gets the Winelands. The children get penguins. Whoever organised it gets thanked for years.</p><p>Start in Cape Town, where a flat-topped mountain stands in the middle of the city, then drive east through Mossel Bay, George and Knysna. Finish in the bush near Kruger if you want lions as well. The roads are good, the distances are honest and the lunches are long.</p>",
+   "golf": "<p>The Links at Fancourt, designed by Gary Player and opened in 2000, was flat land until earthmovers built the dunes. It regularly tops South African rankings. Pinnacle Point hangs over the ocean near Mossel Bay, where a windy day will cost you golf balls. Pearl Valley, by Jack Nicklaus, sits among the vineyards.</p><p>Up north, the Gary Player Country Club at Sun City has hosted the Nedbank Golf Challenge since 1981.</p>",
+   "eat": "<p>Braai is not a barbecue, and you will be told so. Try snoek with apricot jam, Cape Malay curry in Bo-Kaap, Knysna oysters, and a tasting menu in Franschhoek with a wine for every plate.</p>",
+   "high": [
+    {
+     "t": "Cape Town from above",
+     "x": "<p>Take the cable car up Table Mountain early, before the cloud settles on top like a tablecloth. In the evening, watch the light go orange over Camps Bay.</p>",
+     "i": "za_cape"
+    },
+    {
+     "t": "The Knysna Heads",
+     "x": "<p>Two sandstone cliffs guard the mouth of a lagoon full of oysters. This is the prettiest stop on the Garden Route and the right place for a day without golf.</p>",
+     "i": "za_knysna"
+    },
+    {
+     "t": "Penguins at Boulders",
+     "x": "<p>African penguins waddle between granite boulders a short drive from the city. Walk the boardwalk, keep your distance, and try not to take four hundred photographs.</p>",
+     "i": "za_penguins"
+    },
+    {
+     "t": "Over the mountains",
+     "x": "<p>Cross the Outeniqua range and the green coast turns into the dry, wide Karoo. Stay a night on a farm. The stars alone are worth the detour.</p>",
+     "i": "za_karoo"
+    }
+   ]
+  },
+  {
+   "id": "greece",
+   "o": 3,
+   "name": "Greece",
+   "region": "The Mediterranean",
+   "within": "",
+   "lead": "Skip the queue in Santorini. The best of Greece is on the mainland.",
+   "img": "gr_mani",
+   "gallery": [
+    "gr_tables",
+    "gr_chapel",
+    "gr_village"
+   ],
+   "likes": [
+    "Golf",
+    "Beach",
+    "Culture",
+    "Food"
+   ],
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "7 to 10 days"
+    },
+    {
+     "k": "Language",
+     "v": "Greek"
+    },
+    {
+     "k": "Currency",
+     "v": "Euro"
+    },
+    {
+     "k": "Time",
+     "v": "1 hour behind Nairobi, level in summer"
+    },
+    {
+     "k": "Kenyan passport",
+     "v": "Schengen visa needed"
+    }
+   ],
+   "facts": [
+    "Greece has thousands of islands and islets, but only a little over 200 are lived on.",
+    "Kalamata olives take their name from the main city of Messinia, less than an hour from the first tee.",
+    "The ancient Olympic Games were held at Olympia, an easy day trip from the Navarino coast.",
+    "The International Olympic Academy Golf Course, opened in 2022, was the first course to carry that name."
+   ],
+   "best": "April to June, September and October. July and August are hot and busy.",
+   "get": "One stop from Nairobi to Athens, then about 3 to 4 hours by road to Messinia, or fly to Kalamata.",
+   "do": [
+    "Play the Dunes Course",
+    "Swim at Voidokilia",
+    "Taste oil at a family press",
+    "Drive the Mani coast",
+    "Walk the stadium at Olympia",
+    "Sail out of Pylos"
+   ],
+   "text": "<p>Everyone knows the white and blue postcard. We would rather send you to Messinia, in the far south-west, where olive groves run down to empty bays and four golf courses sit within 13 kilometres of each other.</p><p>From there the road south reaches the Mani, a wild finger of land with stone tower villages and water so clear that the boats seem to float in air. You can still have an island. Just let us choose one where the taverna owner sits down with you.</p>",
+   "golf": "<p>Costa Navarino has four 18-hole courses. Bernhard Langer’s Dunes Course opened in 2010 as the first signature course in the country. Robert Trent Jones Jr. drew the Bay Course, and José María Olazábal designed two more in the hills, both opened in 2022, with long views over the Bay of Navarino.</p><p>Play in the morning, swim at Voidokilia in the afternoon. The beach is shaped like the letter omega and looks drawn with a compass.</p>",
+   "eat": "<p>Olive oil so green that it glows, slow-cooked lamb, sfela cheese, and tomatoes that taste the way you remember. In the Mani, order smoked pork with orange. Ask for the house wine. It comes in a jug, and it is fine.</p>",
+   "high": [
+    {
+     "t": "Limeni and the Mani",
+     "x": "<p>Fishing boats, stone towers and a swim before lunch. Village families once fought each other from these towers. Today the fiercest argument is about the grilled octopus.</p>",
+     "i": "gr_mani"
+    },
+    {
+     "t": "A table by the water",
+     "x": "<p>Dinner starts late, lasts for hours and usually ends with something you did not order. We keep a list of places with plastic tablecloths and perfect fish.</p>",
+     "i": "gr_tables"
+    },
+    {
+     "t": "Lindos and Rhodes",
+     "x": "<p>A whitewashed village below an ancient acropolis, with a bay on either side. Go up at opening time and you will share the view with a few cats.</p>",
+     "i": "gr_chapel"
+    },
+    {
+     "t": "Villages that kept their shape",
+     "x": "<p>On Karpathos, the mountain village of Olympos still bakes in wood-fired ovens. Reaching it takes effort, which is exactly why it is still like this.</p>",
+     "i": "gr_village"
+    }
+   ]
+  },
+  {
+   "id": "kenya",
+   "o": 4,
+   "name": "Kenya",
+   "region": "East Africa",
+   "within": "",
+   "lead": "Our own back garden, including the corners most visitors miss.",
+   "img": "safari_sunset",
+   "gallery": [
+    "kilimanjaro",
+    "lamu_dhow",
+    "mara_balloon",
+    "nairobi_giraffe"
+   ],
+   "likes": [
+    "Golf",
+    "Wildlife",
+    "Beach",
+    "Culture",
+    "Food",
+    "Mountains"
+   ],
+   "months": [],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "4 to 12 days"
+    },
+    {
+     "k": "Languages",
+     "v": "Swahili and English"
+    },
+    {
+     "k": "Currency",
+     "v": "Kenyan shilling"
+    },
+    {
+     "k": "Time",
+     "v": "GMT +3"
+    },
+    {
+     "k": "Visitors",
+     "v": "Most need an eTA before flying"
+    }
+   ],
+   "facts": [
+    "Nairobi is the only capital city with a national park full of lions at its edge.",
+    "Kenya has eight UNESCO World Heritage Sites. The newest, the old town of Gedi, joined the list in 2024.",
+    "Kenya is the world’s biggest exporter of black tea. There is a fair chance it is in your cup already.",
+    "Swahili has loaned the world a few words. Safari simply means journey."
+   ],
+   "best": "All year. June to October and January to February are driest.",
+   "get": "Direct flights reach Nairobi from Africa, Europe, the Gulf, Asia and North America.",
+   "do": [
+    "See the Mara from a balloon",
+    "Play Karen and Vipingo",
+    "Walk Gedi at opening time",
+    "Hear the forest wake in Kakamega",
+    "Sail from Lamu",
+    "Pick tea in Kericho"
+   ],
+   "text": "<p>This is home, so we are allowed to be opinionated. Yes, see the Mara. But Kenya also has a rainforest, a ruined Swahili city, a lava cave that takes hours to explore, and golf courses from sea level to 7,000 feet.</p><p>We use Kenya in three ways. It is a whole holiday on its own. It is the wild half of a longer trip that ends on an island. And for Kenyans, it is the long weekend you keep postponing. Below are the places we send people we like.</p>",
+   "golf": "<p>Kenyan golf is old, green and friendly. Muthaiga opened in 1913 and Karen in 1937. Great Rift Valley Lodge plays at about 7,000 feet above Lake Naivasha, and the PGA Baobab Course at Vipingo Ridge looks out to the Indian Ocean.</p>",
+   "eat": "<p>Nyama choma with kachumbari, eaten with your hands and your loudest friends. Coconut fish curry on the coast, tilapia by the lake, and chai with everything.</p>",
+   "high": [
+    {
+     "t": "The savannah",
+     "x": "<p>Big cats, big herds and a balloon at sunrise. The Maasai Mara earns its fame, and a private conservancy next door earns you some space.</p>",
+     "i": "mara_balloon"
+    },
+    {
+     "t": "Under Kilimanjaro",
+     "x": "<p>The mountain stands in Tanzania. The best view of it is from our side, with elephants walking through the foreground.</p>",
+     "i": "kilimanjaro"
+    },
+    {
+     "t": "The Swahili coast",
+     "x": "<p>Coral-stone towns, dhows under sail and water that never needs a second thought. Lamu for quiet, Watamu for reefs, Diani for long white sand.</p>",
+     "i": "lamu_dhow"
+    },
+    {
+     "t": "Golf at altitude",
+     "x": "<p>Nairobi’s old clubs sit more than a mile up, so the ball flies further than you expect. Enjoy it. Vipingo will give the metres back.</p>",
+     "i": "golf_green"
+    }
+   ]
+  },
+  {
+   "id": "morocco",
+   "o": 5,
+   "name": "Morocco",
+   "region": "North Africa",
+   "within": "",
+   "lead": "Fairways with snow on the horizon and mint tea at the turn.",
+   "img": "ma_koutoubia",
+   "gallery": [
+    "ma_souk",
+    "ma_medersa",
+    "ma_dunes"
+   ],
+   "likes": [
+    "Golf",
+    "Culture",
+    "Food",
+    "Mountains"
+   ],
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "6 to 9 days"
+    },
+    {
+     "k": "Languages",
+     "v": "Arabic, Tamazight, French"
+    },
+    {
+     "k": "Currency",
+     "v": "Moroccan dirham"
+    },
+    {
+     "k": "Time",
+     "v": "2 to 3 hours behind Nairobi"
+    },
+    {
+     "k": "Kenyan passport",
+     "v": "Visa needed"
+    }
+   ],
+   "facts": [
+    "Al-Qarawiyyin in Fes began in 859 and is often called the oldest university still running. A woman, Fatima al-Fihri, is credited with founding it.",
+    "Mount Toubkal, at 4,167 metres, is the highest peak in North Africa.",
+    "The walls of Marrakech really are that colour. They were built from the red earth around the city.",
+    "Mint tea is poured from a height to make a little foam. A good host never fills only one glass."
+   ],
+   "best": "March to May and September to November. Winter is good for golf, but nights are cold.",
+   "get": "Usually one stop from Nairobi to Casablanca or Marrakech.",
+   "do": [
+    "Play Assoufid in the morning",
+    "Stay in a riad",
+    "Cook with a dada, a home cook",
+    "Cross the Tizi n’Tichka pass",
+    "Sleep in the dunes",
+    "Sweat in a proper hammam"
+   ],
+   "text": "<p>Marrakech is a city for the senses. You smell cedar, orange blossom and leather before you have found your hotel, which will be behind a plain door in a narrow lane, with a courtyard inside that makes you laugh out loud.</p><p>Around the city, more than a dozen golf courses look towards the Atlas Mountains. In winter and spring you can play in shirtsleeves with snow on the peaks. Go over those mountains and the land falls away towards kasbahs, palm valleys and the edge of the Sahara.</p>",
+   "golf": "<p>Royal Golf Marrakech is the old lady of the city, created for the Pasha of Marrakech between the wars and shaded by olives, cypress and eucalyptus. Assoufid, opened in 2014, rolls through natural desert with the Atlas filling the view.</p><p>Al Maaden, by Kyle Phillips, has square water hazards inspired by Moroccan gardens. They collect golf balls beautifully.</p>",
+   "eat": "<p>Lamb tagine with prunes, chicken with preserved lemon, and couscous on a Friday. In Marrakech ask for tangia, meat slow-cooked in a clay jar in the ashes of the bathhouse fire. Finish with oranges and cinnamon.</p>",
+   "high": [
+    {
+     "t": "Getting lost in the souks",
+     "x": "<p>Copper, carpets, slippers, spice. We send you in with a guide who grew up there, then leave you an afternoon to bargain badly on your own.</p>",
+     "i": "ma_souk"
+    },
+    {
+     "t": "Ben Youssef Medersa",
+     "x": "<p>A former Quranic college with carved cedar, stucco like lace and a still green pool. Arrive when it opens and it is almost silent.</p>",
+     "i": "ma_medersa"
+    },
+    {
+     "t": "A night in the dunes",
+     "x": "<p>Cross the High Atlas, follow the valleys south and arrive at the sand in time for sunset. Dinner is by lantern, and the drumming is live.</p>",
+     "i": "ma_dunes"
+    },
+    {
+     "t": "The red city and the white peaks",
+     "x": "<p>The Koutoubia minaret has guided travellers in for more than 800 years. On a clear winter morning the mountains behind it look close enough to touch.</p>",
+     "i": "ma_koutoubia"
+    }
+   ]
+  },
+  {
+   "id": "mauritius",
+   "o": 6,
+   "name": "Mauritius",
+   "region": "The Indian Ocean",
+   "within": "",
+   "lead": "An island small enough to know, with golf good enough to return for.",
+   "img": "mu_morne",
+   "gallery": [
+    "mu_bay",
+    "mu_church",
+    "beach_bandas"
+   ],
+   "likes": [
+    "Golf",
+    "Beach",
+    "Food",
+    "Mountains"
+   ],
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "6 to 8 days"
+    },
+    {
+     "k": "Languages",
+     "v": "Creole, French, English"
+    },
+    {
+     "k": "Currency",
+     "v": "Mauritian rupee"
+    },
+    {
+     "k": "Time",
+     "v": "1 hour ahead of Nairobi"
+    },
+    {
+     "k": "Kenyan passport",
+     "v": "Visa-free, up to 90 days"
+    }
+   ],
+   "facts": [
+    "The dodo lived only on Mauritius. It was gone within about a century of sailors arriving.",
+    "From the air there seems to be a waterfall under the sea off Le Morne. It is sand and silt sliding down a slope, and it fools everyone.",
+    "Mauritius drives on the left, like Kenya, so hiring a car feels easy.",
+    "Louis Oosthuizen won the Mauritius Open in December 2023 on La Réserve, a course he helped design."
+   ],
+   "best": "May to December is cooler and drier. January to March is hot, with a chance of cyclones.",
+   "get": "About 4 hours by air from Nairobi.",
+   "do": [
+    "Take the golf boat to Ile aux Cerfs",
+    "Hike Le Morne at dawn",
+    "Drive the south coast",
+    "Taste rum at Chamarel",
+    "Snorkel at Blue Bay",
+    "Eat your way through Port Louis"
+   ],
+   "text": "<p>Mauritius is the honeymoon island that golfers quietly stole. One course has a private island to itself and you arrive by boat with your clubs. Another, opened in December 2023, brings proper links golf to the tropics.</p><p>Between rounds there is a mountain with a hard history, a church with a bright red roof, a rum distillery or three, and food that is Indian, Chinese, Creole and French in a single street.</p>",
+   "golf": "<p>Ile aux Cerfs, by Bernhard Langer, opened in 2003 on its own island. Water is in play almost everywhere and nobody complains. La Réserve Golf Links, by Peter Matkovich and Louis Oosthuizen, sits high above Bel Ombre with ocean views from fast, open fairways. It is kept for guests of the neighbouring Heritage resorts, so we plan the stay around it.</p><p>Between them lies Anahita, by Ernie Els, for a gentler day.</p>",
+   "eat": "<p>Dholl puri from a roadside cart, folded around beans and chilli. Palm heart salad, octopus curry, and mine frite after midnight. The rum is excellent and the tasting is educational, or so we tell the group.</p>",
+   "high": [
+    {
+     "t": "Le Morne",
+     "x": "<p>This great block of basalt sheltered people who had escaped slavery. UNESCO listed it in 2008 for that story of resistance. Hike it at dawn with a guide who can tell it well.</p>",
+     "i": "mu_morne"
+    },
+    {
+     "t": "The south coast road",
+     "x": "<p>Hills, sugar cane, then a sudden turn around Maconde with turquoise on both sides. Bring someone else to drive so that you can look.</p>",
+     "i": "mu_bay"
+    },
+    {
+     "t": "Cap Malheureux",
+     "x": "<p>A tiny red-roofed church, fishing boats, and the island of Coin de Mire on the horizon. Come early, before the wedding parties.</p>",
+     "i": "mu_church"
+    },
+    {
+     "t": "Doing very little",
+     "x": "<p>A shaded lounger, a warm lagoon and a book you have already started twice. This counts as an activity and we schedule it.</p>",
+     "i": "beach_bandas"
+    }
+   ]
+  },
+  {
+   "id": "rwanda",
+   "o": 7,
+   "name": "Rwanda",
+   "region": "East Africa",
+   "within": "",
+   "lead": "One hour with a gorilla family will rearrange your head.",
+   "img": "rw_gorilla",
+   "gallery": [
+    "rw_fields",
+    "rw_kigali",
+    "rw_dawn"
+   ],
+   "likes": [
+    "Golf",
+    "Wildlife",
+    "Culture",
+    "Mountains"
+   ],
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "4 to 6 days"
+    },
+    {
+     "k": "Languages",
+     "v": "Kinyarwanda, English, French, Swahili"
+    },
+    {
+     "k": "Currency",
+     "v": "Rwandan franc"
+    },
+    {
+     "k": "Time",
+     "v": "1 hour behind Nairobi"
+    },
+    {
+     "k": "Kenyan passport",
+     "v": "No visa needed"
+    }
+   ],
+   "facts": [
+    "On the last Saturday of the month, the country stops for Umuganda, a morning of community work.",
+    "Rwanda banned plastic bags in 2008. Yours will be taken at the airport.",
+    "Every year Rwanda names its newborn gorillas in a public ceremony called Kwita Izina.",
+    "Only three countries have mountain gorillas: Rwanda, Uganda and the Democratic Republic of the Congo."
+   ],
+   "best": "June to September and December to February, when the trails are drier.",
+   "get": "About 1 hour 30 minutes by air from Nairobi to Kigali.",
+   "do": [
+    "Trek to a gorilla family",
+    "Play Kigali Golf Resort",
+    "Visit the genocide memorial",
+    "Track golden monkeys",
+    "Drive Akagera",
+    "Taste coffee at a washing station"
+   ],
+   "text": "<p>Rwanda is close, calm and extraordinary. In about an hour and a half you go from Nairobi to a capital so tidy that visitors photograph the pavements. Two to three hours further on, volcanoes rise out of the farmland and mountain gorillas live on their slopes.</p><p>It is also one of the few places where you can play a Gary Player course on Monday and meet a silverback on Wednesday. We take the genocide memorial in Kigali seriously too, and we plan the days so that there is time to be quiet afterwards.</p>",
+   "golf": "<p>Kigali Golf Resort is Rwanda’s first 18-hole course. It was designed by Gary Player, opened in 2021 and runs through the middle of the capital, around water and up a few honest hills. It is an easy first or last day on any gorilla trip.</p>",
+   "eat": "<p>Brochettes with grilled banana, isombe made from cassava leaves, and sambaza, small fried fish from Lake Kivu. The coffee is some of the best in Africa, and you can meet the people who grew it.</p>",
+   "high": [
+    {
+     "t": "Trekking to the gorillas",
+     "x": "<p>You walk with trackers through bamboo and nettles until somebody stops and points. Then you have one hour. Nobody checks their phone.</p>",
+     "i": "rw_gorilla"
+    },
+    {
+     "t": "Kigali",
+     "x": "<p>Hills, coffee bars, art studios and motorbike taxis with spare helmets. Visit the memorial in the morning and leave the rest of the day light.</p>",
+     "i": "rw_kigali"
+    },
+    {
+     "t": "The farmed hills",
+     "x": "<p>Every slope is terraced and planted. Walk a village path with a local guide, taste banana beer, and learn how to carry something on your head. Badly.</p>",
+     "i": "rw_fields"
+    },
+    {
+     "t": "Akagera at first light",
+     "x": "<p>In the east, the hills relax into savannah. Lions and rhinos have both been brought back, and Akagera is a Big Five park again.</p>",
+     "i": "rw_dawn"
+    }
+   ]
+  },
+  {
+   "id": "srilanka",
+   "o": 8,
+   "name": "Sri Lanka",
+   "region": "South Asia",
+   "within": "",
+   "lead": "Slow trains, high tea and golf that dates back to 1879.",
+   "img": "lk_train",
+   "gallery": [
+    "lk_tea",
+    "lk_sigiriya",
+    "lk_stilts"
+   ],
+   "likes": [
+    "Golf",
+    "Culture",
+    "Food",
+    "Beach",
+    "Mountains"
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "8 to 11 days"
+    },
+    {
+     "k": "Languages",
+     "v": "Sinhala, Tamil, English"
+    },
+    {
+     "k": "Currency",
+     "v": "Sri Lankan rupee"
+    },
+    {
+     "k": "Time",
+     "v": "2 hours 30 minutes ahead of Nairobi"
+    },
+    {
+     "k": "Kenyan passport",
+     "v": "ETA needed"
+    }
+   ],
+   "facts": [
+    "Nine Arches Bridge was built of stone, brick and cement, without steel. It opened in 1921.",
+    "The Kelani Valley railway runs beside the 6th fairway at Royal Colombo. Trains sometimes wave you through.",
+    "James Taylor, a Scot, planted the island’s first commercial tea in 1867.",
+    "In 1960 Sri Lanka elected Sirimavo Bandaranaike, the world’s first woman prime minister."
+   ],
+   "best": "December to April for the west, the south and the hills.",
+   "get": "One stop from Nairobi, usually through the Gulf.",
+   "do": [
+    "Ride the train to Ella",
+    "Play Nuwara Eliya in a jumper",
+    "Climb Sigiriya at dawn",
+    "Pick tea on an estate",
+    "Walk the walls of Galle Fort",
+    "See elephants at Minneriya"
+   ],
+   "text": "<p>If you love Kericho, you will feel at home in the Sri Lankan hills, then keep noticing small differences. The tea is on steeper slopes. The train is bright blue and people lean out of the doors. The golf club has been there since 1889 and still expects you to dress for dinner.</p><p>The island is about a ninth of the size of Kenya, so you can climb a rock fortress, ride through tea country and finish on a palm beach without once taking a domestic flight.</p>",
+   "golf": "<p>Royal Colombo Golf Club was founded in 1879 and is one of the oldest clubs outside Britain. During the Second World War its clubhouse was used by naval codebreakers. Nuwara Eliya, built by a Scottish soldier in 1889, winds through a hill town at about 6,000 feet, cool enough for a jumper.</p><p>Victoria, near Kandy, has the best scenery of the three, beside a reservoir with mountains all around.</p>",
+   "eat": "<p>Hoppers, the bowl-shaped pancakes, with an egg in the middle. Kottu roti, chopped to a rhythm you can hear from the next street. Rice with six or seven curries, eaten with your right hand, and very sweet tea.</p>",
+   "high": [
+    {
+     "t": "The blue train",
+     "x": "<p>The stretch between Kandy, Nuwara Eliya and Ella passes tea estates, tunnels and the Nine Arches Bridge. We book seats on the pretty side.</p>",
+     "i": "lk_train"
+    },
+    {
+     "t": "Sigiriya",
+     "x": "<p>A king built his palace on top of a 180-metre rock in the 5th century. You climb it by stairs, past painted ladies and a pair of giant lion paws.</p>",
+     "i": "lk_sigiriya"
+    },
+    {
+     "t": "Tea country",
+     "x": "<p>Walk the rows with a picker, tour a factory, then compare it with home. We have opinions about which country wins. You may keep yours.</p>",
+     "i": "lk_tea"
+    },
+    {
+     "t": "The south coast",
+     "x": "<p>Stilt fishermen, surf, a Dutch fort at Galle, and grilled prawns with your feet in the sand.</p>",
+     "i": "lk_stilts"
+    }
+   ]
+  },
+  {
+   "id": "mara",
+   "o": 11,
+   "name": "Maasai Mara",
+   "region": "The savannah",
+   "within": "kenya",
+   "lead": "Big skies, big cats and the great migration.",
+   "img": "mara_balloon",
+   "gallery": [
+    "wildebeest",
+    "maasai_women",
+    "suite",
+    "bush_bath"
+   ],
+   "likes": [
+    "Wildlife",
+    "Culture"
+   ],
+   "months": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    10
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "3 to 4 days"
+    },
+    {
+     "k": "Height",
+     "v": "About 1,600 metres"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "45 minutes by air"
+    },
+    {
+     "k": "Best for",
+     "v": "Big cats and big groups"
+    }
+   ],
+   "facts": [
+    "The Mara and the Serengeti are one ecosystem. The animals have never noticed the border.",
+    "A lion’s roar can carry about 8 kilometres on a still night. It sounds closer from a tent.",
+    "The reserve is known for its large number of lions, and for cheetahs that sometimes use a parked vehicle as a lookout."
+   ],
+   "best": "July to October for the migration. January and February for clear skies.",
+   "get": "About 45 minutes to an hour by light aircraft from Wilson Airport, or 5 to 6 hours by road.",
+   "do": [
+    "Sunrise balloon flight",
+    "Full-day drive with a picnic",
+    "Walk in a conservancy",
+    "Visit a Maasai community"
+   ],
+   "text": "<p>The Mara is the Kenya people dream about: wide grassland, lion prides on termite mounds, and a sky that takes up most of the picture. In most years, from around July to October, more than a million wildebeest pour in from the Serengeti.</p><p>Our advice is to stay in a private conservancy on the edge of the reserve. Fewer vehicles are allowed, you can drive off the track and walk with a guide, and rent goes to the Maasai families who own the land.</p>",
+   "golf": "",
+   "eat": "<p>Bush breakfast on a folding table, sundowners on an escarpment, and dinner around a fire with someone who knows the stars.</p>",
+   "high": [
+    {
+     "t": "River crossings",
+     "x": "<p>Thousands of animals gather, hesitate, and then one jumps. It can take five minutes or five hours. Bring patience and a flask.</p>",
+     "i": "wildebeest"
+    },
+    {
+     "t": "Balloon at dawn",
+     "x": "<p>Up in the dark, breakfast on the plains by eight. You will see more in an hour than most people see in a day.</p>",
+     "i": "mara_balloon"
+    },
+    {
+     "t": "Time with Maasai hosts",
+     "x": "<p>Visits are arranged with families in advance and paid for fairly. You will probably be asked to jump.</p>",
+     "i": "maasai_women"
+    }
+   ]
+  },
+  {
+   "id": "naivasha",
+   "o": 12,
+   "name": "Naivasha and the Rift Valley",
+   "region": "The Rift Valley",
+   "within": "kenya",
+   "lead": "A championship course above a lake full of hippos.",
+   "img": "naivasha",
+   "gallery": [
+    "fever_trees",
+    "rift_valley",
+    "golf_aerial"
+   ],
+   "likes": [
+    "Golf",
+    "Wildlife"
+   ],
+   "months": [],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "2 to 3 days"
+    },
+    {
+     "k": "Height",
+     "v": "Lake at 1,884 metres"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "Just over 2 hours by road"
+    },
+    {
+     "k": "Best for",
+     "v": "Weekends that include golf"
+    }
+   ],
+   "facts": [
+    "Naivasha is the highest of Kenya’s Rift Valley lakes, and its water is fresh.",
+    "The gorge at Hell’s Gate helped inspire scenery in Disney’s The Lion King.",
+    "Many of the roses sold in Europe began their journey on farms around this lake."
+   ],
+   "best": "All year. June to October is driest.",
+   "get": "Just over 2 hours by road from Nairobi.",
+   "do": [
+    "Eighteen holes at 7,000 feet",
+    "Boat ride among the hippos",
+    "Walk with giraffe on Crescent Island",
+    "Cycle through Hell’s Gate"
+   ],
+   "text": "<p>The road drops off the edge of the Rift Valley and the whole view opens at once. Down on the floor, Lake Naivasha is ringed with yellow fever trees and home to several hundred kinds of birds and a great many hippos.</p><p>Up on the Eburru escarpment, Great Rift Valley Lodge has an 18-hole course where zebra sometimes wait on the fairway. It is close enough to Nairobi for a weekend and good enough for a week.</p>",
+   "golf": "<p>Great Rift Valley Lodge is the round to plan around. Morning air is cool and still, and the wind usually wakes up after eleven.</p>",
+   "eat": "<p>Farm salads, lake fish and strong Rift Valley coffee. Several flower and dairy farms now run very good lunch tables.</p>",
+   "high": [
+    {
+     "t": "Under the fever trees",
+     "x": "<p>Drive or cycle beneath tall yellow-barked acacias with the lake shining behind them. Colobus monkeys watch from the top.</p>",
+     "i": "fever_trees"
+    },
+    {
+     "t": "Cycling with zebra",
+     "x": "<p>Hell’s Gate is one of the few parks where you can leave the car behind. Ride between red cliffs, then walk the gorge.</p>",
+     "i": "rift_valley"
+    },
+    {
+     "t": "Golf with altitude",
+     "x": "<p>Greens at about 7,000 feet, thin air, and a famously long par-5 17th. Take one less club and one more photo.</p>",
+     "i": "golf_aerial"
+    }
+   ]
+  },
+  {
+   "id": "nairobi",
+   "o": 13,
+   "name": "Nairobi",
+   "region": "The capital",
+   "within": "kenya",
+   "lead": "Giraffes on the skyline, old golf clubs and very good dinners.",
+   "img": "nairobi_giraffe",
+   "gallery": [
+    "nairobi_city",
+    "golf_green",
+    "clubhouse"
+   ],
+   "likes": [
+    "Golf",
+    "Wildlife",
+    "Food"
+   ],
+   "months": [],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "2 days"
+    },
+    {
+     "k": "Height",
+     "v": "About 1,800 metres"
+    },
+    {
+     "k": "From the airport",
+     "v": "45 minutes to Karen in light traffic"
+    },
+    {
+     "k": "Best for",
+     "v": "Golf, food and a soft landing"
+    }
+   ],
+   "facts": [
+    "The name comes from a Maasai phrase meaning cool water.",
+    "Nairobi National Park opened in 1946, the first in Kenya.",
+    "Karura Forest, inside the city, has a waterfall, caves and more than 50 kilometres of trails."
+   ],
+   "best": "All year. January, February and June to September are driest.",
+   "get": "Fly to Jomo Kenyatta International Airport.",
+   "do": [
+    "Play Karen, Muthaiga or Windsor",
+    "Morning game drive in the park",
+    "Meet the giraffes at the Giraffe Centre",
+    "Walk Karura Forest",
+    "Dinner in Westlands"
+   ],
+   "text": "<p>Most people rush through Nairobi on the way to somewhere else. Give it two days. Watch lions with tower blocks behind them, play among hundred-year-old trees at Karen or Muthaiga, and eat your way around Westlands, which is where you will find our office.</p><p>The city sits at about 1,800 metres, so mornings are cool, evenings need a jacket, and your golf ball flies further than it does at home.</p>",
+   "golf": "<p>Karen and Muthaiga are the classics, Windsor has a hotel beside the first tee, and Limuru plays through the tea hills to the north-west. We book tee times around the traffic, which matters more than you would think.</p>",
+   "eat": "<p>Nyama choma, Swahili seafood, Ethiopian platters, and some of the best Indian food outside India.</p>",
+   "high": [
+    {
+     "t": "A national park next door",
+     "x": "<p>Lions, rhino and buffalo, with the skyline behind them. Be at the gate at six and back for brunch.</p>",
+     "i": "nairobi_giraffe"
+    },
+    {
+     "t": "The old clubs",
+     "x": "<p>Muthaiga opened in 1913, Karen in 1937. Caddies have been reading these greens for longer than most of us have been alive.</p>",
+     "i": "golf_green"
+    },
+    {
+     "t": "The city after five",
+     "x": "<p>Rooftops, galleries, live bands and a food scene that runs from Ethiopian to Japanese within one street.</p>",
+     "i": "nairobi_city"
+    }
+   ]
+  },
+  {
+   "id": "watamu",
+   "o": 14,
+   "name": "Watamu and Gedi",
+   "region": "The north coast, underrated",
+   "within": "kenya",
+   "lead": "Turtles, a reef and a lost Swahili city in the forest.",
+   "img": "watamu_boat",
+   "gallery": [
+    "mangrove",
+    "dhow_bow",
+    "beach_sunrise"
+   ],
+   "likes": [
+    "Beach",
+    "Culture",
+    "Wildlife",
+    "Food"
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "3 to 5 days"
+    },
+    {
+     "k": "From Mombasa",
+     "v": "About 120 km by road"
+    },
+    {
+     "k": "Nearest airport",
+     "v": "Malindi"
+    },
+    {
+     "k": "Best for",
+     "v": "Snorkellers and the curious"
+    }
+   ],
+   "facts": [
+    "Chinese porcelain has been dug up at Gedi, proof of how far its trade reached.",
+    "Watamu’s marine park has been protected since the 1960s, among the first in Africa.",
+    "Watamu is often said to mean “sweet people”, a comment on either the residents or the halwa."
+   ],
+   "best": "July to March. Seas are clearest from about October to March.",
+   "get": "Fly to Malindi, then about 30 to 40 minutes by road.",
+   "do": [
+    "Walk Gedi with a guide",
+    "Snorkel the marine park",
+    "Visit the turtle rescue centre",
+    "Kayak Mida Creek",
+    "Look for elephant shrews in Arabuko Sokoke Forest"
+   ],
+   "text": "<p>Watamu is what people hope the Kenyan coast will be. A string of white coves, a marine park with coral gardens and green turtles, and a fishing village that has not been polished into a resort.</p><p>Ten minutes inland, the walls of Gedi stand among giant trees. It was a wealthy Swahili town from about the 10th to the 17th century, trading across the Indian Ocean, and then it was abandoned. Nobody is certain why. In 2024 it became Kenya’s eighth UNESCO World Heritage Site, and most days you can still have it almost to yourself.</p>",
+   "golf": "<p>No course in the village itself. Vipingo Ridge is a comfortable drive south and makes an easy golf day.</p>",
+   "eat": "<p>Watamu has a long friendship with Italy, so expect proper gelato and handmade pasta next to coconut crab and grilled octopus.</p>",
+   "high": [
+    {
+     "t": "Gedi at opening time",
+     "x": "<p>A palace, a great mosque and streets of coral-stone houses, all held in the roots of the forest. Blue monkeys act as caretakers.</p>",
+     "i": "monkey"
+    },
+    {
+     "t": "Mida Creek",
+     "x": "<p>Paddle through mangroves at high tide, then eat at a boardwalk restaurant run by the local community while the sun goes down.</p>",
+     "i": "mangrove"
+    },
+    {
+     "t": "Out on the reef",
+     "x": "<p>Local skippers know where the dolphins feed and which coral heads the turtles like. Go early, while the water is flat.</p>",
+     "i": "watamu_boat"
+    }
+   ]
+  },
+  {
+   "id": "chyulu",
+   "o": 15,
+   "name": "Chyulu Hills",
+   "region": "Below Kilimanjaro, underrated",
+   "within": "kenya",
+   "lead": "Soft green volcanoes, a giant lava cave and nobody else.",
+   "img": "green_hills",
+   "gallery": [
+    "acacia_sunset",
+    "kilimanjaro",
+    "terrace"
+   ],
+   "likes": [
+    "Wildlife",
+    "Mountains"
+   ],
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "2 to 3 days"
+    },
+    {
+     "k": "Best view",
+     "v": "Kilimanjaro at dawn"
+    },
+    {
+     "k": "Pairs with",
+     "v": "Amboseli or Tsavo"
+    },
+    {
+     "k": "Best for",
+     "v": "Walkers and second-timers"
+    }
+   ],
+   "facts": [
+    "These hills are often linked with the title of Ernest Hemingway’s Green Hills of Africa.",
+    "Water that falls as rain here helps to supply the city of Mombasa through Mzima Springs.",
+    "There are no permanent rivers on the hills. The rock drinks everything."
+   ],
+   "best": "June to October, January and February.",
+   "get": "Light aircraft from Wilson Airport, or about 4 to 5 hours by road.",
+   "do": [
+    "Walk the ridge at sunrise",
+    "Explore a lava tube",
+    "Ride with giraffe",
+    "Swim after a dusty drive",
+    "Combine with Amboseli"
+   ],
+   "text": "<p>Between Amboseli and Tsavo lies a range of hills so green and smooth that they look upholstered. They are volcanoes, and young ones. Rain sinks straight through the rock and comes out many kilometres away as the clear pools of Mzima Springs.</p><p>Come here after a busier park. You ride horses past giraffe, walk the ridge with Kilimanjaro in front of you, and sleep somewhere with more stars than guests.</p>",
+   "golf": "",
+   "eat": "<p>Camp cooking at its best: bread from a coal oven, vegetables from a kitchen garden, and coffee on the ridge.</p>",
+   "high": [
+    {
+     "t": "The ridge walk",
+     "x": "<p>Cloud forest in the folds, open grass on top, and the highest mountain in Africa across the plain.</p>",
+     "i": "green_hills"
+    },
+    {
+     "t": "Leviathan",
+     "x": "<p>A lava tube more than 11 kilometres long, believed to be among the longest in Africa. You go in with a specialist, a helmet and a sense of humour.</p>",
+     "i": "acacia_sunset"
+    },
+    {
+     "t": "Horses and giraffes",
+     "x": "<p>From the saddle, wildlife lets you come much closer. Beginners are welcome on the gentler rides.</p>",
+     "i": "kilimanjaro"
+    }
+   ]
+  },
+  {
+   "id": "kakamega",
+   "o": 16,
+   "name": "Kakamega Forest",
+   "region": "Western Kenya, underrated",
+   "within": "kenya",
+   "lead": "Kenya’s only tropical rainforest, loudest at dawn.",
+   "img": "forest_walk",
+   "gallery": [
+    "monkey",
+    "tea_hills",
+    "lodge_night"
+   ],
+   "likes": [
+    "Wildlife",
+    "Mountains"
+   ],
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "2 to 3 days"
+    },
+    {
+     "k": "Birds",
+     "v": "More than 300 species"
+    },
+    {
+     "k": "Pairs with",
+     "v": "Kisumu, Kericho and tea country"
+    },
+    {
+     "k": "Best for",
+     "v": "Birders, walkers and children who ask why"
+    }
+   ],
+   "facts": [
+    "Several species found here live nowhere else in Kenya, because their nearest relatives are in the Congo Basin.",
+    "Forest guides can name dozens of trees that local healers still use.",
+    "Around 400 kinds of butterfly have been recorded in the forest."
+   ],
+   "best": "December to February and June to August are easier underfoot. It is a rainforest, so bring a jacket.",
+   "get": "Fly to Kisumu in under an hour, then drive for about 1 to 2 hours.",
+   "do": [
+    "Dawn walk to Lirhanda Hill",
+    "Bird with a local guide",
+    "Look for pottos at night",
+    "Swim below a waterfall",
+    "Combine with Kericho tea"
+   ],
+   "text": "<p>Once, rainforest ran unbroken from the Congo to western Kenya. Kakamega is the last piece on our side, and stepping into it feels like leaving the country. The light goes green, the air goes soft, and something very large and very blue flaps overhead.</p><p>That would be the great blue turaco, the forest’s celebrity. More than 300 other kinds of birds share the canopy, along with several species of monkey and hundreds of butterflies. Hardly anybody comes, which we find baffling.</p>",
+   "golf": "<p>Kisumu has a small lakeside course for a relaxed nine or eighteen on the way in or out.</p>",
+   "eat": "<p>Ingokho, the proud local chicken, with brown ugali and greens. Tilapia by Lake Victoria on the way home.</p>",
+   "high": [
+    {
+     "t": "Sunrise on Lirhanda Hill",
+     "x": "<p>Leave in the dark with a guide, climb for the view, and watch mist lift off the treetops while the forest starts shouting.</p>",
+     "i": "forest_walk"
+    },
+    {
+     "t": "Monkeys at eye level",
+     "x": "<p>Black-and-white colobus, blue monkeys and red-tailed monkeys all live here. On the hill you look straight across at them.</p>",
+     "i": "monkey"
+    },
+    {
+     "t": "The night walk",
+     "x": "<p>With a torch and a ranger you may find a potto, a slow, wide-eyed primate that looks permanently surprised.</p>",
+     "i": "lodge_night"
+    }
+   ]
+  },
+  {
+   "id": "vipingo",
+   "o": 17,
+   "name": "Vipingo and Kilifi",
+   "region": "The north coast",
+   "within": "kenya",
+   "lead": "Ocean-view golf, then your feet in the sand.",
+   "img": "beach_sunrise",
+   "gallery": [
+    "golf_swing",
+    "golf_ball",
+    "lamu_dhow"
+   ],
+   "likes": [
+    "Golf",
+    "Beach",
+    "Food"
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "3 to 4 days"
+    },
+    {
+     "k": "From Mombasa",
+     "v": "Under an hour by road"
+    },
+    {
+     "k": "Rounds",
+     "v": "Two or three"
+    },
+    {
+     "k": "Best for",
+     "v": "Golfers with a beach person"
+    }
+   ],
+   "facts": [
+    "Baobabs can live for well over a thousand years and store water in their trunks.",
+    "Kilifi Creek glows on dark nights because of tiny plankton that light up when disturbed.",
+    "The coast plays at sea level, so the distance you gained in Nairobi quietly disappears."
+   ],
+   "best": "December to March and July to October.",
+   "get": "Fly Nairobi to Mombasa in about an hour, then drive north.",
+   "do": [
+    "Play the PGA Baobab Course",
+    "Sunset sail on Kilifi Creek",
+    "Snorkel in the marine sanctuary",
+    "Long lunch by the sea"
+   ],
+   "text": "<p>North of Mombasa, the PGA Baobab Course runs along a ridge with the Indian Ocean below. Wind off the sea makes it a different course every afternoon, and old baobabs stand around like retired caddies.</p><p>Afterwards there is a beach club, a deep blue creek to sail on, and Kilifi, a small town with a creative streak, good coffee and better seafood.</p>",
+   "golf": "<p>Play Baobab twice. The first round is for the view. Nyali, an established course nearer Mombasa, makes a good third.</p>",
+   "eat": "<p>Whole snapper in coconut, lobster in season, and Kilifi’s famous cashew nuts.</p>",
+   "high": [
+    {
+     "t": "PGA Baobab",
+     "x": "<p>Africa’s only PGA-accredited course. Aim for the first tee time, before the wind has had its coffee.</p>",
+     "i": "golf_swing"
+    },
+    {
+     "t": "Kilifi Creek at dusk",
+     "x": "<p>Sail out on a dhow, swim if you like, and wait for the bioluminescence after dark. The water sparkles when you move.</p>",
+     "i": "lamu_dhow"
+    },
+    {
+     "t": "Beach mornings",
+     "x": "<p>Sunrise is on this side. For once it is worth the alarm.</p>",
+     "i": "beach_sunrise"
+    }
+   ]
+  },
+  {
+   "id": "diani",
+   "o": 18,
+   "name": "Diani Beach",
+   "region": "The south coast",
+   "within": "kenya",
+   "lead": "White sand, warm water and a course under the trees.",
+   "img": "beach_bandas",
+   "gallery": [
+    "beach_yoga",
+    "beach_sunrise",
+    "monkey"
+   ],
+   "likes": [
+    "Golf",
+    "Beach"
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "4 to 6 days"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "About an hour by air"
+    },
+    {
+     "k": "Sea",
+     "v": "Calm inside the reef"
+    },
+    {
+     "k": "Best for",
+     "v": "Rest, families, kitesurfers"
+    }
+   ],
+   "facts": [
+    "Angolan colobus monkeys in Kenya live mainly in the coastal forests around Diani.",
+    "The beach runs for roughly 17 kilometres, so you can always find an empty stretch.",
+    "From about December to March the wind draws kitesurfers from all over the world."
+   ],
+   "best": "December to March and July to October.",
+   "get": "About an hour by air from Nairobi to Ukunda airstrip.",
+   "do": [
+    "Beach mornings",
+    "Golf at Leisure Lodge",
+    "Kitesurf when the wind is up",
+    "Forest walk at Shimba Hills",
+    "Dolphins at Kisite"
+   ],
+   "text": "<p>Diani is long, white and easy to love. The reef keeps the water calm for swimming, colobus monkeys cross the road on rope bridges, and Leisure Lodge has an 18-hole course a short walk from the beach.</p><p>It is our favourite place for people who need to stop. Mornings are for yoga or golf, afternoons are for nothing, and dinner arrives with sand on your feet.</p>",
+   "golf": "<p>Leisure Lodge is a proper 18 holes in the shade of indigenous trees. Go early, because the back nine gets warm.</p>",
+   "eat": "<p>Prawns grilled on coconut husks, Swahili pilau, and a cave restaurant that is exactly what it sounds like.</p>",
+   "high": [
+    {
+     "t": "Yoga by the sea",
+     "x": "<p>Sunrise practice on the sand, then breakfast. Our wellness trips are built around this hour.</p>",
+     "i": "beach_yoga"
+    },
+    {
+     "t": "Life under palm thatch",
+     "x": "<p>The hardest choice of the day is which shade. We have scheduled very little and we stand by it.</p>",
+     "i": "beach_bandas"
+    },
+    {
+     "t": "The colobridges",
+     "x": "<p>Rope ladders strung over the road by local conservationists let the monkeys cross safely. They use them all day.</p>",
+     "i": "monkey"
+    }
+   ]
+  },
+  {
+   "id": "lamu",
+   "o": 19,
+   "name": "Lamu",
+   "region": "The archipelago",
+   "within": "kenya",
+   "lead": "An island of dhows, donkeys and carved doors.",
+   "img": "lamu_dhow",
+   "gallery": [
+    "lamu_street",
+    "dhow_bow",
+    "mangrove"
+   ],
+   "likes": [
+    "Beach",
+    "Culture",
+    "Food"
+   ],
+   "months": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    11,
+    12
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "4 to 5 days"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "Under 2 hours by air"
+    },
+    {
+     "k": "Transport",
+     "v": "Boats and donkeys"
+    },
+    {
+     "k": "Best for",
+     "v": "Slow travellers"
+    }
+   ],
+   "facts": [
+    "Lamu has thousands of donkeys, and a sanctuary that treats them for free.",
+    "The Old Town has been lived in for more than 700 years.",
+    "The Maulidi festival brings dhow races, donkey races and a great deal of cheering."
+   ],
+   "best": "November to March and July to September. Check current travel advice with us before you book.",
+   "get": "Scheduled flights from Nairobi to Manda Island, then a short boat ride.",
+   "do": [
+    "Walk the Old Town with a local historian",
+    "Sail at sunset on a dhow",
+    "Swahili cooking lesson",
+    "Swim at Shela beach"
+   ],
+   "text": "<p>Lamu Old Town is the oldest and best-preserved Swahili settlement in East Africa, a UNESCO World Heritage Site, and still very much lived in. The streets are too narrow for cars, so everything moves by foot, donkey or boat.</p><p>Come for the architecture and stay for the quiet. We put people in restored Swahili houses with a rooftop, a cook, and no reason to look at a clock.</p>",
+   "golf": "",
+   "eat": "<p>Coconut fish curry, mkate wa mofa flatbread, tamarind juice, and mango with chilli salt.</p>",
+   "high": [
+    {
+     "t": "The Old Town",
+     "x": "<p>Coral walls, cool courtyards and doors that took a carver months. Walk with someone who grew up behind one of them.</p>",
+     "i": "lamu_street"
+    },
+    {
+     "t": "A day under sail",
+     "x": "<p>Snorkel, fish, and grill lunch on a sandbank while the captain sings. Come home on the evening wind.</p>",
+     "i": "lamu_dhow"
+    },
+    {
+     "t": "The boat builders",
+     "x": "<p>On Manda and in Matondoni, dhows are still built by eye, without drawings.</p>",
+     "i": "dhow_bow"
+    }
+   ]
+  },
+  {
+   "id": "amboseli",
+   "o": 20,
+   "name": "Amboseli",
+   "region": "Below Kilimanjaro",
+   "within": "kenya",
+   "lead": "Elephant families with Kilimanjaro behind them.",
+   "img": "elephants",
+   "gallery": [
+    "kilimanjaro",
+    "guide_elephant",
+    "acacia_sunset",
+    "terrace"
+   ],
+   "likes": [
+    "Wildlife",
+    "Mountains"
+   ],
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "2 to 3 days"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "About 4 hours by road"
+    },
+    {
+     "k": "Mountain",
+     "v": "5,895 metres"
+    },
+    {
+     "k": "Best for",
+     "v": "Photographers and elephant people"
+    }
+   ],
+   "facts": [
+    "Snowmelt from Kilimanjaro travels underground and feeds Amboseli’s swamps, even in the driest months.",
+    "The Amboseli elephant study is one of the longest-running wildlife research projects in the world.",
+    "On hot days the dry lake bed shimmers with mirages. Photographers love it. Drivers do not."
+   ],
+   "best": "June to October, January and February.",
+   "get": "About 4 hours by road from Nairobi, or a short flight from Wilson Airport.",
+   "do": [
+    "Dawn drive for clear mountain views",
+    "Watch elephants in the swamps",
+    "Birding around the lakes",
+    "Bush breakfast"
+   ],
+   "text": "<p>Kilimanjaro stands in Tanzania, but some of the best views of it are from here. Large elephant herds walk between the swamps and the dry plains, often right across the track in front of you.</p><p>For photographers it is hard to beat. The mountain is usually clearest just after dawn, so we get you out early, and we build the day around the light and not around lunch.</p>",
+   "golf": "",
+   "eat": "<p>Packed breakfasts by the swamp, with hippos for company.</p>",
+   "high": [
+    {
+     "t": "The mountain at first light",
+     "x": "<p>For an hour or so, before the cloud gathers, Kilimanjaro turns pink and then gold.</p>",
+     "i": "kilimanjaro"
+    },
+    {
+     "t": "Elephant families",
+     "x": "<p>Researchers have followed these herds since the 1970s, so your guide may know the matriarchs by name.</p>",
+     "i": "elephants"
+    },
+    {
+     "t": "Sundowners",
+     "x": "<p>Hills are rare here. The view from Observation Hill, or from a good terrace, takes in the whole park.</p>",
+     "i": "terrace"
+    }
+   ]
+  },
+  {
+   "id": "mountkenya",
+   "o": 21,
+   "name": "Mount Kenya and Nanyuki",
+   "region": "The equator",
+   "within": "kenya",
+   "lead": "Cool air, a jagged peak and golf on the equator.",
+   "img": "mount_kenya",
+   "gallery": [
+    "golf_green",
+    "lodge_night",
+    "leopard"
+   ],
+   "likes": [
+    "Golf",
+    "Wildlife",
+    "Mountains"
+   ],
+   "months": [
+    1,
+    2,
+    7,
+    8,
+    9
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "3 to 4 days"
+    },
+    {
+     "k": "Mountain",
+     "v": "5,199 metres, second in Africa"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "Under an hour by air"
+    },
+    {
+     "k": "Best for",
+     "v": "Couples where one plays golf"
+    }
+   ],
+   "facts": [
+    "Mount Kenya is an extinct volcano that was once much taller than it is now.",
+    "You can stand with one foot in each hemisphere in Nanyuki. Somebody will offer you a certificate.",
+    "The mountain and its forests became a UNESCO World Heritage Site in 1997."
+   ],
+   "best": "January, February and July to September.",
+   "get": "Scheduled flights from Nairobi take under an hour, or drive in 3 to 4 hours.",
+   "do": [
+    "Nine holes with a mountain view",
+    "Rhino tracking in a conservancy",
+    "Forest hike to a waterfall",
+    "Horse riding"
+   ],
+   "text": "<p>Nanyuki sits almost exactly on the equator with Mount Kenya filling the horizon. The country is named after this mountain, and on a clear morning you understand why.</p><p>The Fairmont Mount Kenya Safari Club has a gentle nine-hole, par-3 course with a mountain view on nearly every shot. Add a day tracking rhino on a conservancy, or a hike in the bamboo.</p>",
+   "golf": "<p>The nine at the Safari Club suits every level. Nanyuki Sports Club has another friendly nine in town.</p>",
+   "eat": "<p>Trout from mountain streams, farm cheese, and stew by the fire.</p>",
+   "high": [
+    {
+     "t": "Nine on the equator",
+     "x": "<p>Relaxed, short and very pretty. Loser buys the hot chocolate.</p>",
+     "i": "golf_green"
+    },
+    {
+     "t": "Rhino country",
+     "x": "<p>The Laikipia conservancies near here protect some of the most important rhino populations in East Africa.</p>",
+     "i": "leopard"
+    },
+    {
+     "t": "Fires at night",
+     "x": "<p>It is cold up here after dark. Lodges light the fire in your room while you are at dinner.</p>",
+     "i": "lodge_night"
+    }
+   ]
+  },
+  {
+   "id": "samburu",
+   "o": 22,
+   "name": "Samburu",
+   "region": "The north",
+   "within": "kenya",
+   "lead": "Dry, red, beautiful, and home to rare species.",
+   "img": "samburu_women",
+   "gallery": [
+    "leopard",
+    "acacia_sunset",
+    "bush_bath"
+   ],
+   "likes": [
+    "Wildlife",
+    "Culture"
+   ],
+   "months": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "3 days"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "About an hour by air"
+    },
+    {
+     "k": "River",
+     "v": "Ewaso Ng’iro"
+    },
+    {
+     "k": "Best for",
+     "v": "Second safaris"
+    }
+   ],
+   "facts": [
+    "The gerenuk stands on its hind legs to eat, and hardly ever needs to drink.",
+    "Grevy’s zebra is the largest wild zebra and has much thinner stripes. Most of those left live in northern Kenya.",
+    "Samburu and Maasai people speak closely related languages."
+   ],
+   "best": "June to October, January and February.",
+   "get": "About an hour to an hour and a half by air from Nairobi, or 5 to 6 hours by road.",
+   "do": [
+    "Game drives along the river",
+    "Look for the northern species",
+    "Beadwork with a women’s group",
+    "Night under very bright stars"
+   ],
+   "text": "<p>North of Mount Kenya the land turns red and the air turns dry. Along the Ewaso Ng’iro river, leopards sleep in the doum palms and elephants cross in the evening.</p><p>It is also the place to spend unhurried time with Samburu communities. The beadwork tells you about a person’s age, family and marriage, if you sit long enough to learn how to read it.</p>",
+   "golf": "",
+   "eat": "<p>River fish, camp bread, and tea made the Samburu way, with plenty of milk.</p>",
+   "high": [
+    {
+     "t": "The Samburu Five",
+     "x": "<p>Grevy’s zebra, reticulated giraffe, Beisa oryx, gerenuk and Somali ostrich. You will not find this group in the Mara.</p>",
+     "i": "leopard"
+    },
+    {
+     "t": "A morning with the makers",
+     "x": "<p>Sit with a women’s group, choose your beads, and discover how long a simple bracelet really takes.</p>",
+     "i": "samburu_women"
+    },
+    {
+     "t": "Nights in the north",
+     "x": "<p>Very little rain, very little light, and more stars than seems reasonable.</p>",
+     "i": "acacia_sunset"
+    }
+   ]
+  },
+  {
+   "id": "kericho",
+   "o": 23,
+   "name": "Kericho highlands",
+   "region": "Tea country",
+   "within": "kenya",
+   "lead": "Green hills, tea pickers and a proper cup at the end.",
+   "img": "tea_hills",
+   "gallery": [
+    "rift_valley",
+    "forest_walk",
+    "lodge_night"
+   ],
+   "likes": [
+    "Food",
+    "Mountains"
+   ],
+   "months": [],
+   "know": [
+    {
+     "k": "Good length",
+     "v": "2 days"
+    },
+    {
+     "k": "Height",
+     "v": "About 2,000 metres"
+    },
+    {
+     "k": "From Nairobi",
+     "v": "About 5 hours by road"
+    },
+    {
+     "k": "Best for",
+     "v": "Food lovers and slow mornings"
+    }
+   ],
+   "facts": [
+    "Kenya exports more black tea than any other country.",
+    "Rain falls here on most afternoons, which is exactly how the tea likes it.",
+    "Purple tea, a Kenyan variety, turns pink when you add lemon."
+   ],
+   "best": "All year. Showers are common, so pack a light raincoat.",
+   "get": "About 5 hours by road from Nairobi, or fly to Kisumu and drive.",
+   "do": [
+    "Walk a tea farm with a grower",
+    "Factory tour and tasting",
+    "Lunch in a farm kitchen",
+    "Market morning in town"
+   ],
+   "text": "<p>Kericho is tea country, and the hills look combed. Walk a working farm, follow the leaf through a factory, and taste the difference between grades that all looked the same an hour ago.</p><p>It pairs well with a stop in the Rift Valley on the way, or with Kakamega Forest a little further west.</p>",
+   "golf": "<p>Kericho has a small, sociable course among the tea estates. Ask us about visitor days.</p>",
+   "eat": "<p>Fresh milk tea, roast maize, garden vegetables and mursik if you are brave.</p>",
+   "high": [
+    {
+     "t": "Two leaves and a bud",
+     "x": "<p>That is what the pickers take, thousands of times a day. You will manage a small handful and gain a lot of respect.</p>",
+     "i": "tea_hills"
+    },
+    {
+     "t": "Inside the factory",
+     "x": "<p>Withering, cutting, oxidising, drying. The smell changes at every step.</p>",
+     "i": "rift_valley"
+    },
+    {
+     "t": "Farm kitchens",
+     "x": "<p>Lunch with a grower’s family, usually with more food than anyone can finish.</p>",
+     "i": "lodge_night"
+    }
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "id": "hoiana",
+   "o": 1,
+   "name": "Hoiana Shores",
+   "country": "Vietnam",
+   "where": "Hoi An",
+   "place": "vietnam",
+   "note": "Robert Trent Jones Jr. among real dunes, with the Cham Islands on the horizon",
+   "holes": "18",
+   "par": "71"
+  },
+  {
+   "id": "banahills",
+   "o": 2,
+   "name": "Ba Na Hills",
+   "country": "Vietnam",
+   "where": "Da Nang",
+   "place": "vietnam",
+   "note": "Luke Donald’s first design, cool and green in the foothills",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "danang",
+   "o": 3,
+   "name": "BRG Da Nang, Norman course",
+   "country": "Vietnam",
+   "where": "Da Nang",
+   "place": "vietnam",
+   "note": "Sandy, firm and fast, with a tenth hole that aims at the Marble Mountains",
+   "holes": "18",
+   "par": ""
+  },
+  {
+   "id": "langco",
+   "o": 4,
+   "name": "Laguna Lang Co",
+   "country": "Vietnam",
+   "where": "Lang Co",
+   "place": "vietnam",
+   "note": "Jungle, rice paddies and ocean in one round, plus a family of water buffalo",
+   "holes": "18",
+   "par": ""
+  },
+  {
+   "id": "fancourt",
+   "o": 5,
+   "name": "The Links at Fancourt",
+   "country": "South Africa",
+   "where": "George",
+   "place": "southafrica",
+   "note": "Gary Player’s hand-shaped dunes, opened in 2000",
+   "holes": "18",
+   "par": "73"
+  },
+  {
+   "id": "pinnacle",
+   "o": 6,
+   "name": "Pinnacle Point",
+   "country": "South Africa",
+   "where": "Mossel Bay",
+   "place": "southafrica",
+   "note": "Clifftop holes above the Indian Ocean. Bring spare balls",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "pearlvalley",
+   "o": 7,
+   "name": "Pearl Valley",
+   "country": "South Africa",
+   "where": "Cape Winelands",
+   "place": "southafrica",
+   "note": "Jack Nicklaus between vineyards and mountains",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "garyplayer",
+   "o": 8,
+   "name": "Gary Player Country Club",
+   "country": "South Africa",
+   "where": "Sun City",
+   "place": "southafrica",
+   "note": "Long-time home of the Nedbank Golf Challenge",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "dunes",
+   "o": 9,
+   "name": "Navarino, Dunes Course",
+   "country": "Greece",
+   "where": "Messinia",
+   "place": "greece",
+   "note": "Bernhard Langer, 2010. Big greens, deep bunkers and sea views",
+   "holes": "18",
+   "par": "71"
+  },
+  {
+   "id": "olympic",
+   "o": 10,
+   "name": "Navarino, Olympic Academy Course",
+   "country": "Greece",
+   "where": "Messinia",
+   "place": "greece",
+   "note": "José María Olazábal’s hilltop test above the Bay of Navarino",
+   "holes": "18",
+   "par": ""
+  },
+  {
+   "id": "cerfs",
+   "o": 11,
+   "name": "Ile aux Cerfs",
+   "country": "Mauritius",
+   "where": "Trou d’Eau Douce",
+   "place": "mauritius",
+   "note": "Bernhard Langer on a private island. You arrive by boat",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "reserve",
+   "o": 12,
+   "name": "La Réserve Golf Links",
+   "country": "Mauritius",
+   "where": "Bel Ombre",
+   "place": "mauritius",
+   "note": "Open links golf in the tropics, for guests of the Heritage resorts",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "assoufid",
+   "o": 13,
+   "name": "Assoufid",
+   "country": "Morocco",
+   "where": "Marrakech",
+   "place": "morocco",
+   "note": "Natural desert with the Atlas Mountains behind every shot",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "kigali",
+   "o": 14,
+   "name": "Kigali Golf Resort",
+   "country": "Rwanda",
+   "where": "Kigali",
+   "place": "rwanda",
+   "note": "Gary Player in the middle of the capital, opened in 2021",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "colombo",
+   "o": 15,
+   "name": "Royal Colombo Golf Club",
+   "country": "Sri Lanka",
+   "where": "Colombo",
+   "place": "srilanka",
+   "note": "Founded in 1879. A railway runs beside the 6th fairway",
+   "holes": "18",
+   "par": ""
+  },
+  {
+   "id": "nuwara",
+   "o": 16,
+   "name": "Nuwara Eliya Golf Club",
+   "country": "Sri Lanka",
+   "where": "Nuwara Eliya",
+   "place": "srilanka",
+   "note": "Hill-town golf at about 6,000 feet since 1889",
+   "holes": "18",
+   "par": ""
+  },
+  {
+   "id": "vipingo",
+   "o": 17,
+   "name": "Vipingo Ridge, PGA Baobab",
+   "country": "Kenya",
+   "where": "Kilifi coast",
+   "place": "vipingo",
+   "note": "Africa’s only PGA-accredited course, with views to the ocean",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "karen",
+   "o": 18,
+   "name": "Karen Country Club",
+   "country": "Kenya",
+   "where": "Nairobi",
+   "place": "nairobi",
+   "note": "Founded in 1937 on old coffee land. Tall trees, fast greens",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "muthaiga",
+   "o": 19,
+   "name": "Muthaiga Golf Club",
+   "country": "Kenya",
+   "where": "Nairobi",
+   "place": "nairobi",
+   "note": "Opened in 1913 beside Karura Forest. Often called the home of Kenyan golf",
+   "holes": "18",
+   "par": "71"
+  },
+  {
+   "id": "riftvalley",
+   "o": 20,
+   "name": "Great Rift Valley Lodge",
+   "country": "Kenya",
+   "where": "Naivasha",
+   "place": "naivasha",
+   "note": "About 7,000 feet up, with a very long par-5 17th",
+   "holes": "18",
+   "par": "71"
+  },
+  {
+   "id": "windsor",
+   "o": 21,
+   "name": "Windsor Golf Hotel",
+   "country": "Kenya",
+   "where": "Nairobi",
+   "place": "nairobi",
+   "note": "A championship course with a hotel beside it",
+   "holes": "18",
+   "par": ""
+  },
+  {
+   "id": "limuru",
+   "o": 22,
+   "name": "Limuru Country Club",
+   "country": "Kenya",
+   "where": "Limuru",
+   "place": "nairobi",
+   "note": "Highland golf among the tea fields",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "leisure",
+   "o": 23,
+   "name": "Leisure Lodge",
+   "country": "Kenya",
+   "where": "Diani Beach",
+   "place": "diani",
+   "note": "Shaded by indigenous trees, close to the beach",
+   "holes": "18",
+   "par": "72"
+  },
+  {
+   "id": "nyali",
+   "o": 24,
+   "name": "Nyali Golf and Country Club",
+   "country": "Kenya",
+   "where": "Mombasa",
+   "place": "vipingo",
+   "note": "An established coastal course at sea level",
+   "holes": "18",
+   "par": "71"
+  },
+  {
+   "id": "mountkenya",
+   "o": 25,
+   "name": "Mount Kenya Safari Club",
+   "country": "Kenya",
+   "where": "Nanyuki",
+   "place": "mountkenya",
+   "note": "A relaxed nine on the equator",
+   "holes": "9",
+   "par": "Par-3"
+  }
+ ],
+ "posts": [
+  {
+   "id": "vietnam-golf-coast-guide",
+   "o": 1,
+   "title": "Why golfers keep whispering about Central Vietnam",
+   "lead": "Four serious courses, one long beach and a lantern-lit old town, all within a short drive. Here is how to do it well.",
+   "cat": "Golf",
+   "date": "2026-12-18",
+   "img": "vn_bridge",
+   "body": "<p>Ask a well-travelled golfer about Vietnam and watch what happens. They lean in. They lower their voice. They are worried that if too many people find out, the tee sheets will fill up.</p><p>They are a little late. Vietnam was named Asia’s best golf destination at the World Golf Awards back in 2018, and new courses are being built all over the country. But the central coast, between Hue and Hoi An, still feels like a find, especially if you are flying from Nairobi and your friends are all going to Dubai.</p><h2>The short version</h2><p>Fly into Da Nang. Stay by the beach for the first half and in Hoi An for the second. Play four rounds in seven days, never on consecutive mornings unless you want to. Everything is within about an hour and a half of everything else.</p><h2>The four courses worth the flight</h2><h3>Hoiana Shores</h3><p>Robert Trent Jones Jr. laid this one through real sand dunes just south of Hoi An, and it opened in 2019. The wind is the main hazard. The 16th runs along the shore with the Cham Islands in the distance, and it is the hole that ends up as everyone’s phone wallpaper.</p><h3>Ba Na Hills</h3><p>Former world number one Luke Donald chose this site for his first attempt at designing a course. It sits inland, in the foothills, so it is greener, cooler and hillier than the seaside courses. Good players love it. High handicappers love the clubhouse.</p><h3>BRG Da Nang, the Norman course</h3><p>Sandy waste areas, firm turf and an out-of-town feel, though you are minutes from the city. The long tenth plays straight towards the Marble Mountains, which is the sort of target you do not get at home.</p><h3>Laguna Lang Co</h3><p>An hour north, over or under the Hai Van Pass. The course crosses jungle, rice paddies and beach, and a family of water buffalo helps to look after the paddies. Please let them play through.</p><figure><img src=\"/img/vn_rice.webp\" alt=\"Terraced rice in the far north, for those who can stay a few days longer\"><figcaption>Terraced rice in the far north, for those who can stay a few days longer</figcaption></figure><h2>What the caddies know</h2><p>Caddies are part of golf here. They are quick, funny and extremely accurate about how far you actually hit your seven iron. Trust the read. Tip in cash at the end, and ask us for the current going rate before you travel.</p><h2>For the people who are not playing</h2><p>Hoi An is the reason this trip works for mixed groups. The old trading port is a UNESCO World Heritage Site, closed to cars for much of the day, and full of tailors, cooking schools and cafés. By the time the golfers have finished arguing about the 18th, everyone else has a new jacket and knows how to roll a spring roll.</p><figure><img src=\"/img/vn_street.webp\" alt=\"Early morning in Hoi An, before the day visitors arrive\"><figcaption>Early morning in Hoi An, before the day visitors arrive</figcaption></figure><h2>When to go</h2><p>February to May is the sweet spot: dry, bright and not yet fierce. June to August is hot, so book the earliest tee times. From October to December the central coast gets its heaviest rain, and some years it floods. We would send you somewhere else then.</p><h2>Getting there from Nairobi</h2><p>There is no direct flight, so plan on one stop, usually in the Gulf, and then a short domestic hop. We like to give people a full rest day before the first round. A tee time eight hours after landing sounds efficient. It is not.</p><blockquote>Bring half the clothes you planned to. You will be coming home with a suit.</blockquote><h3>Sources and further reading</h3><ul><li><a href=\"https://vietnam.travel/things-to-do/golf-courses-central-vietnam\">Vietnam Tourism: must-play courses in Central Vietnam</a></li><li><a href=\"https://www.golfmonthly.com/travel/is-this-the-most-exotic-coastline-in-golf\">Golf Monthly: is this the most exotic coastline in golf?</a></li><li><a href=\"https://www.golfbreaks.com/en-gb/inspiration/articles/best-golf-courses-vietnam/\">Golfbreaks: best golf courses in Vietnam</a></li></ul>"
+  },
+  {
+   "id": "kenya-beyond-the-mara",
+   "o": 2,
+   "title": "Kenya beyond the Mara: four places worth the detour",
+   "lead": "A rainforest, a lost city, a lava cave and the largest desert lake on Earth. None of them has a queue.",
+   "cat": "Kenya",
+   "date": "2026-12-11",
+   "img": "green_hills",
+   "body": "<p>We love the Maasai Mara. We send people there every season. But if you have already been, or if you live here and keep saying that you will explore your own country one day, this is for you.</p><h2>1. Gedi and Watamu, for a mystery with a swim afterwards</h2><p>Deep in the trees near Watamu stand the remains of a town. There is a palace, a great mosque, houses of coral stone and a clever system for managing water. From roughly the 10th to the 17th century, Gedi was one of the important Swahili towns on this coast and traded across the Indian Ocean. Then its people left. There are several theories and no final answer.</p><p>In July 2024 it became Kenya’s eighth UNESCO World Heritage Site. Go at opening time, when the only other visitors are monkeys. By eleven you can be snorkelling in Watamu’s marine park, which the Kenya Wildlife Service calls a haven of the green turtle.</p><figure><img src=\"/img/watamu_boat.webp\" alt=\"Heading out with a Watamu skipper, with dolphins off the bow\"><figcaption>Heading out with a Watamu skipper, with dolphins off the bow</figcaption></figure><h2>2. Kakamega Forest, for the dawn chorus of your life</h2><p>Kakamega is Kenya’s only tropical rainforest and the last fragment on our side of a forest that once stretched across Central Africa. That is why so many of its birds, butterflies and snakes live nowhere else in the country.</p><p>The classic outing is the walk up Lirhanda Hill in the dark, to be on top as the sun comes up. Your guide will hear things long before you see them. When a great blue turaco finally sails across the canopy, all colour and no grace, you will understand why people fly in from other continents with very large lenses.</p><figure><img src=\"/img/forest_walk.webp\" alt=\"Forest walking, best done slowly and with a guide who listens\"><figcaption>Forest walking, best done slowly and with a guide who listens</figcaption></figure><h2>3. The Chyulu Hills, for space</h2><p>These smooth green volcanoes lie between Amboseli and Tsavo. They get a small share of the visitors that either park receives, which is strange, because the view of Kilimanjaro is superb. Below the grass is Leviathan, a lava tube believed to be one of the longest in Africa. You can walk part of it with a specialist guide.</p><p>Up top, there are ridge walks, horse rides and evenings when yours is the only fire for miles.</p><h2>4. Lake Turkana, for the truly committed</h2><p>In the far north lies the largest permanent desert lake in the world. The water shifts between green and blue, so people call it the Jade Sea. Its shores have given us some of the most important human fossils ever found, including Turkana Boy, a nearly complete skeleton about 1.6 million years old.</p><p>It is hot, windy and a long way from anywhere. We only recommend it to people who read that sentence and smiled. It needs good planning, a reliable vehicle or a small aircraft, and a proper check on current conditions.</p><h2>How to fit them together</h2><ul><li><strong>Long weekend:</strong> Watamu and Gedi, flying to Malindi.</li><li><strong>Five days:</strong> Kakamega with the tea hills of Kericho or Nandi.</li><li><strong>A week:</strong> Amboseli, Chyulu and the coast.</li><li><strong>Nine days:</strong> our <a href=\"/trips/kenya-less-travelled\">Kenya You Haven’t Met</a> trip, which joins three of the four.</li></ul><blockquote>The best souvenir from any of these places is being able to say “you should really go” before everybody else does.</blockquote><h3>Sources and further reading</h3><ul><li><a href=\"https://whc.unesco.org/en/decisions/8601\">UNESCO: decision to inscribe Gedi, 2024</a></li><li><a href=\"https://www.kws.go.ke/content/watamu-marine-national-park-reserve\">Kenya Wildlife Service: Watamu Marine National Park</a></li><li><a href=\"https://kws.go.ke/park/kakamega-forest-national-reserve/\">Kenya Wildlife Service: Kakamega Forest National Reserve</a></li><li><a href=\"https://www.chinadaily.com.cn/a/202305/02/WS64508305a310b6054fad0b94.html\">China Daily: Kenya’s lesser-known attractions, including Chyulu and Turkana</a></li></ul>"
+  },
+  {
+   "id": "garden-route-for-golfers",
+   "o": 3,
+   "title": "A golfer’s guide to the Garden Route",
+   "lead": "Where to play, where to stop and why you should never schedule a round the day after Franschhoek.",
+   "cat": "Golf",
+   "date": "2026-12-04",
+   "img": "za_knysna",
+   "body": "<p>The Garden Route is a stretch of South Africa’s southern coast that starts around Mossel Bay, some 390 kilometres east of Cape Town. Forest on one side, ocean on the other, and more than a dozen golf courses in between. It could have been designed by a committee of golfers and their more sensible partners.</p><h2>Start with the Winelands</h2><p>About 50 minutes from Cape Town, Pearl Valley sits among vineyards with mountains rising behind it. The course is by Jack Nicklaus and rewards straight hitting. Franschhoek, just up the road, rewards long lunches. Do them in that order.</p><h2>Pinnacle Point: hold on to your hat</h2><p>Near Mossel Bay, this course runs along the top of cliffs with the Indian Ocean far below. Several holes ask you to hit across thin air. On a windy day you will lose golf balls, so buy a dozen cheap ones and call it scenery tax.</p><p>The caves underneath are a big deal too. Archaeologists have found signs there of people living, cooking shellfish and using pigment more than 160,000 years ago.</p><h2>Fancourt: the main event</h2><p>Outside George, Fancourt has three courses, all designed by Gary Player. The Links, opened in 2000, is the famous one. The land was completely flat. Player’s team moved a remarkable amount of earth to build dunes that look as if they came from the Irish coast.</p><p>It hosted the 2003 Presidents Cup, which ended in a tie after Tiger Woods and Ernie Els could not be separated in the fading light. Take a caddie, accept your score, and keep the card.</p><figure><img src=\"/img/za_cape.webp\" alt=\"Table Mountain and Cape Town, where most Garden Route trips begin\"><figcaption>Table Mountain and Cape Town, where most Garden Route trips begin</figcaption></figure><h2>Knysna and Plett, for recovering</h2><p>By now somebody has a sore back. Knysna has oysters, a calm lagoon and forest walks. Plettenberg Bay has wide beaches and, from around July to November, whales. If the hands start itching again, there are good courses in both towns.</p><h2>A route that works</h2><ol><li>Two nights in Cape Town. Table Mountain, penguins, no golf.</li><li>One night in Franschhoek, with a round at Pearl Valley.</li><li>One night in Mossel Bay, then Pinnacle Point in the morning.</li><li>Two nights at Fancourt for The Links and a spa day.</li><li>Two nights in Knysna. Optional last round.</li><li>Two nights on safari near Kruger, flying from George.</li></ol><figure><img src=\"/img/za_penguins.webp\" alt=\"The welcoming committee at Boulders Beach\"><figcaption>The welcoming committee at Boulders Beach</figcaption></figure><h2>The practical bits</h2><p>October to April has the best weather on the coast. Kenyan passport holders can currently visit South Africa without a visa for up to 90 days a year. Drive on the left, as we do, and do not drive the passes after dark if you can help it. You would miss the view, for one thing.</p><p>If this sounds like your kind of trouble, have a look at <a href=\"/trips/garden-route-golf\">Clifftops, Vines and Lions</a>.</p><h3>Sources and further reading</h3><ul><li><a href=\"https://southafrica.net/gl/en/travel/article/golf-along-the-garden-route-turn-your-western-cape-road-trip-into-the-ultimate-links-tour\">South African Tourism: golf along the Garden Route</a></li><li><a href=\"https://golfmonthly.com/travel/rest-of-the-world/south-africa-the-garden-route-26345\">Golf Monthly: South Africa, the Garden Route</a></li><li><a href=\"https://golf.com/resorts/fancourt-top-100-golf-resorts-in-the-world/\">Golf.com: Fancourt</a></li></ul>"
+  },
+  {
+   "id": "visas-for-kenyan-travellers",
+   "o": 4,
+   "title": "Where a Kenyan passport takes you, and how early to apply",
+   "lead": "Seven of our favourite countries, sorted by paperwork. Keep this one bookmarked.",
+   "cat": "Planning",
+   "date": "2026-11-27",
+   "img": "plane_wing",
+   "body": "<p>Nothing drains the joy from a holiday like a visa surprise. So here is the calm version, for ordinary Kenyan passports and short tourist visits, as we understand it at the end of 2026.</p><blockquote>Rules change, sometimes overnight. Use this to plan, then confirm with the embassy or official website before you pay for flights. We check again for every client.</blockquote><h2>Pack and go</h2><ul><li><strong>Rwanda:</strong> no visa needed. It is part of the East African Community.</li><li><strong>South Africa:</strong> visa-free for up to 90 days a year.</li><li><strong>Mauritius:</strong> visa-free, with stays of up to 90 days listed. Expect to show a return ticket and where you are staying.</li></ul><p>These are our favourites for a spontaneous group, because the slowest person can still catch up.</p><figure><img src=\"/img/mu_church.webp\" alt=\"Cap Malheureux, Mauritius. No visa, no excuse\"><figcaption>Cap Malheureux, Mauritius. No visa, no excuse</figcaption></figure><h2>Apply online first</h2><ul><li><strong>Vietnam:</strong> an e-visa from the government portal. Look-alike sites charge more for the same thing, so type the address carefully.</li><li><strong>Sri Lanka:</strong> an electronic travel authorisation before you fly.</li></ul><p>Allow at least two weeks. Most approvals come faster. The one that does not will belong to the person who was already late with the deposit.</p><h2>Start early</h2><ul><li><strong>Greece:</strong> a Schengen visa, with an appointment, fingerprints, bank statements, insurance and a clear itinerary. You can normally apply up to six months ahead. For summer, begin at least three months before.</li><li><strong>Morocco:</strong> Kenyan passport holders are listed as needing a visa. Check the current process with the embassy.</li></ul><h2>Seven habits that save trips</h2><ol><li>Check that your passport is valid for six months after you return, with at least two empty pages.</li><li>Make sure that your name is spelled the same way on the passport, ticket and visa.</li><li>Carry your yellow fever certificate. Several countries ask for it when you arrive from Kenya.</li><li>For children, carry birth certificates, and a consent letter if one parent is staying home.</li><li>Do not buy non-refundable flights until a Schengen visa is in your hand.</li><li>Check transit rules as well. The stopover can have its own.</li><li>Save everything offline. Airport Wi-Fi has a sense of humour.</li></ol><h2>What we do for you</h2><p>Passport and visa support is part of how we plan. We tell you what is needed, check your forms, write the itinerary letter and keep an eye on the dates. The final decision always belongs to the embassy, but a tidy application gives you the best chance.</p><h3>Sources and further reading</h3><ul><li><a href=\"https://www.passportindex.org/passport/kenya/\">Passport Index: Kenya</a></li><li><a href=\"https://en.wikipedia.org/wiki/Visa_requirements_for_Kenyan_citizens\">Wikipedia: visa requirements for Kenyan citizens</a></li><li><a href=\"https://etakenya.go.ke\">Kenya eTA, for visitors coming here</a></li></ul>"
+  },
+  {
+   "id": "one-hour-with-gorillas",
+   "o": 5,
+   "title": "One hour with the gorillas",
+   "lead": "What really happens on a trek in Rwanda, from the seven o’clock briefing to the quiet drive back.",
+   "cat": "Wildlife",
+   "date": "2026-11-19",
+   "img": "rw_gorilla",
+   "body": "<p>Mountain gorillas live in only three countries: Rwanda, Uganda and the Democratic Republic of the Congo. Rwanda’s are in Volcanoes National Park, about two and a half to three hours by road from Kigali. From Nairobi, you can be there by teatime.</p><h2>The morning</h2><p>You gather at the park headquarters at about seven. Rangers put you into groups of up to eight, and match people to families by how far they feel like walking. Be honest. This is not the time to be brave about your knees.</p><p>Hire a porter at the start, even if your bag is tiny. It is a steady income for people who live beside the park, and when you are on a muddy slope, holding a strong hand is worth more than any hiking pole.</p><figure><img src=\"/img/rw_fields.webp\" alt=\"The walk begins between farms, right up to the wall of the forest\"><figcaption>The walk begins between farms, right up to the wall of the forest</figcaption></figure><h2>The walk</h2><p>First comes farmland, then a low stone wall, then a different world. Bamboo, wet leaves, enthusiastic nettles. Trackers went out before dawn to find where the family slept, and your guide talks to them by radio. It might take an hour. It might take four.</p><p>Then the guide stops, asks you to leave your bags, and lowers his voice.</p><h2>The hour</h2><p>Nobody is really ready. A youngster tumbles out of a bush. A mother looks at you, decides you are dull and goes back to her celery. Somewhere behind the leaves is a silverback, and when he moves, the whole hillside seems to move with him.</p><p>You keep several metres away, wear a mask and stay quiet, because gorillas can catch our colds. Put the camera down for at least ten minutes. You will be glad you did.</p><h2>The permit</h2><p>The standard permit has been US$1,500 per person for visitors from outside the continent, with other rates available at times, including for some African residents. Prices and offers do change, so we check with the Rwanda Development Board when we plan your dates. Numbers are limited each day, so for June to September book several months ahead.</p><p>It is a lot of money. It is also the reason that gorilla numbers have been going up. Permits pay for rangers and vets, and a share goes to the communities around the park.</p><h2>What to bring</h2><ul><li>Proper boots, already worn in</li><li>Gardening gloves, for the nettles</li><li>Long sleeves, long trousers and socks to tuck them into</li><li>A light waterproof, whatever the forecast says</li><li>Cash for your porter and tips</li></ul><figure><img src=\"/img/rw_dawn.webp\" alt=\"Early light and mist in the Rwandan lowlands\"><figcaption>Early light and mist in the Rwandan lowlands</figcaption></figure><h2>Afterwards</h2><p>People go quiet on the way down. Leave that afternoon empty. The next day, swing a club at Kigali Golf Resort, or go east to Akagera for lions. Our <a href=\"/trips/gorillas-and-greens\">Gorillas and Greens</a> trip leaves room for all of it.</p><h3>Sources and further reading</h3><ul><li><a href=\"https://www.safaribookings.com/blog/gorilla-permit-rwanda-everything-you-need-to-know\">SafariBookings: Rwanda gorilla permits explained</a></li><li><a href=\"https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking\">Rwanda Development Board: gorilla tracking bookings</a></li></ul>"
+  },
+  {
+   "id": "greece-without-the-crowds",
+   "o": 6,
+   "title": "Greece without the crowds, or the white plastic donkeys",
+   "lead": "Swap one night in Santorini for a week in Messinia and the Mani. Your camera, your wallet and your marriage will thank you.",
+   "cat": "Destinations",
+   "date": "2026-11-12",
+   "img": "gr_chapel",
+   "body": "<p>Santorini is beautiful. It is also shared, on a busy summer day, with several cruise ships and everyone you have ever met. If you have one week in Greece, here is where we would rather put you.</p><h2>Messinia: olives, a perfect beach and four golf courses</h2><p>Messinia fills the south-western corner of the Peloponnese. Kalamata is the main city, and yes, that is where the olives come from. The coast is low and green, with long sandy bays and hardly any high buildings.</p><p>Voidokilia is the beach on the postcards. It curves round in an almost complete circle, with clear shallow water in the middle. Climb to the ruined castle above it and you see why Homer placed a king near here.</p><p>Golfers have an extra reason. Costa Navarino has four 18-hole courses within 13 kilometres. Bernhard Langer designed the first, which opened in 2010. José María Olazábal’s two courses in the hills opened in 2022.</p><figure><img src=\"/img/gr_tables.webp\" alt=\"Dinner tables by the water. Arrive at nine and you are early\"><figcaption>Dinner tables by the water. Arrive at nine and you are early</figcaption></figure><h2>The Mani: towers, coves and stubborn people</h2><p>South of Kalamata, the land narrows into a rocky finger. This is the Mani, where families built stone towers so that they could defend themselves from other families. Feuds went on for generations. The people are famously proud, and will feed you until you surrender.</p><p>Base yourself around Limeni or Areopoli. Swim off the rocks before breakfast, take a boat into the caves at Diros, and drive down to Cape Tainaro, which ancient Greeks believed was one of the entrances to the underworld. The coffee there is quite good, considering.</p><h2>Olympia: race your friends</h2><p>From Messinia, ancient Olympia makes an easy day out. Walk through the stone arch into the original stadium and you will find the starting line still in the ground. Somebody in your group will crouch down. Somebody else will film it.</p><figure><img src=\"/img/gr_village.webp\" alt=\"A mountain village on Karpathos, for anyone who still wants an island\"><figcaption>A mountain village on Karpathos, for anyone who still wants an island</figcaption></figure><h2>If you must have an island</h2><p>Try Karpathos for villages and hiking, or Rhodes in May or October, when Lindos is warm and calm. Or take a cruise and let the islands come to you. We help choose sailings that skip the busiest days.</p><h2>When to go, and how</h2><p>May, June, September and early October are lovely. In July and August it is hot, and half of Europe has the same idea. From Nairobi, fly to Athens with one stop and drive down in about three to four hours, or connect to Kalamata. Kenyan passport holders need a Schengen visa, so start the paperwork early.</p><h3>Sources and further reading</h3><ul><li><a href=\"https://www.pga.com/story/why-costa-navarino-is-greeces-premier-golf-destination\">PGA: why Costa Navarino is Greece’s premier golf destination</a></li><li><a href=\"https://www.golfdigest.com/story/costa-navarino-greece-golf-resort\">Golf Digest: Costa Navarino</a></li><li><a href=\"https://golfmonthly.com/features/how-costa-navarino-has-become-one-of-europes-hottest-golf-destinations\">Golf Monthly: Costa Navarino’s four courses</a></li></ul>"
+  },
+  {
+   "id": "tea-two-ways",
+   "o": 7,
+   "title": "Tea, two ways: Kericho and Nuwara Eliya",
+   "lead": "Kenya and Sri Lanka grow the same plant on opposite sides of the Indian Ocean, and get two very different afternoons out of it.",
+   "cat": "Food and farms",
+   "date": "2026-11-03",
+   "img": "lk_tea",
+   "body": "<p>Every cup of black tea begins the same way. Somebody bends over a waist-high bush and picks two leaves and a bud. It looks easy until you try to keep up.</p><p>Two of the great tea countries face each other across the Indian Ocean, and they make a wonderful pair of trips. Or one very indulgent one.</p><h2>Kericho: big, green and in a hurry</h2><p>Kenya is the world’s largest exporter of black tea, and Kericho is its best-known tea town. The hills look as if someone has run a comb through them. It rains on most afternoons, the soil is red and rich, and the bushes hardly ever stop growing.</p><p>Most Kenyan tea is made by a process called cut, tear and curl. The leaf becomes small, even granules that give a strong, bright cup in a couple of minutes. It is the backbone of tea bags all over the world. Even if you have never thought about Kenyan tea, you have almost certainly drunk it.</p><figure><img src=\"/img/tea_hills.webp\" alt=\"Combed hills in Kenya’s tea country\"><figcaption>Combed hills in Kenya’s tea country</figcaption></figure><h2>Nuwara Eliya: small, steep and in no hurry at all</h2><p>A Scottish planter, James Taylor, started Sri Lanka’s first commercial tea estate in 1867. At the top of the hill country sits Nuwara Eliya, close to 1,900 metres up, with cool mist, rose gardens and a golf club from 1889 that weaves through the middle of town.</p><p>Here, more of the leaf is rolled whole in what is called the orthodox method. The result is lighter and more fragrant. High-grown tea from these hills is sometimes compared to champagne, mostly by people who sell it. They have a point.</p><figure><img src=\"/img/lk_train.webp\" alt=\"The blue train on the Nine Arches Bridge. Best with a window seat and a flask\"><figcaption>The blue train on the Nine Arches Bridge. Best with a window seat and a flask</figcaption></figure><h2>So, which is better?</h2><p>That depends on the time of day. Kericho for breakfast, with milk, and possibly a mandazi. Nuwara Eliya at four in the afternoon, without milk, pretending to be a colonial aunt.</p><h2>How to taste like someone who knows</h2><ol><li>Look at the dry leaf. Even pieces mean careful sorting.</li><li>Smell the wet leaf after brewing. This is where most of the information is.</li><li>Slurp. Loudly. Air carries flavour, and it is professionally acceptable.</li><li>Notice where you feel it. “Brisk” is a compliment.</li></ol><h2>Do it yourself</h2><p>In Kenya, our <a href=\"/trips/leaf-to-cup\">From Leaf to Cup</a> trip spends two nights with growers. In Sri Lanka, <a href=\"/trips/ceylon-slow-train\">The Slow Train to Tea Country</a> takes you up by rail and puts you in a planter’s bungalow. Buy tea at the source in both places. It is fresher, and more of your money stays on the hill.</p><h3>Sources and further reading</h3><ul><li><a href=\"https://en.wikipedia.org/wiki/Nuwara_Eliya_Golf_Club\">Wikipedia: Nuwara Eliya Golf Club</a></li><li><a href=\"https://www.reddottours.com/sri-lanka-activities/royal-colombo-golf-club\">Red Dot Tours: Nuwara Eliya and Royal Colombo golf</a></li></ul>"
+  },
+  {
+   "id": "pack-for-golf-and-safari",
+   "o": 8,
+   "title": "One bag, two trips: packing for golf and safari",
+   "lead": "Small aircraft have small holds. Here is how to bring your clubs and still have room for a jumper.",
+   "cat": "Planning",
+   "date": "2026-10-24",
+   "img": "golf_ball",
+   "body": "<p>The biggest surprise for most golfing guests is not the lions. It is the luggage limit. The light aircraft that fly to Kenya’s parks usually ask for soft bags and allow around 15 kilograms each, hand luggage included. A hard golf case does not stand a chance.</p><h2>Send the clubs ahead</h2><p>This is the trick. When a trip mixes golf and bush, we move the clubs by road between lodges while you fly. They arrive before you do, rested and ready. You travel with one soft duffel, like somebody who has done this before.</p><h2>Or leave them at home</h2><p>Many good courses hire out decent sets. If you only plan to play once or twice, hiring saves a lot of lifting. Tell us your height, whether you play left-handed and which clubs you cannot live without. Some people bring only a putter and a pair of shoes, which we respect.</p><figure><img src=\"/img/golf_friends.webp\" alt=\"Travel light, play better. Mostly\"><figcaption>Travel light, play better. Mostly</figcaption></figure><h2>What earns its place</h2><ul><li>Soft-spike shoes that can handle dew</li><li>One warm layer. Mornings in Nairobi and Naivasha are cooler than people expect</li><li>Neutral colours for game drives. Avoid dark blue and black, which attract tsetse flies in some areas</li><li>A hat with a proper brim, and a buff for dust</li><li>Binoculars, one pair per person if you want to stay friends</li><li>A small bag for the vehicle, with sunscreen, lip balm and a power bank</li></ul><h2>What does not</h2><ul><li>Plastic bags. Kenya and Rwanda both ban many of them, so pack with cloth or zip pouches</li><li>Camouflage clothing, which is not allowed for civilians in some African countries</li><li>More than two pairs of shoes that are not for golf</li><li>A hairdryer. The lodge has one</li></ul><h2>Flying abroad with clubs</h2><p>Every airline has its own rules. Some count a golf bag as normal luggage, others charge for sports equipment, and a few need notice. We add it to your booking and get it in writing.</p><p>Put a towel around the club heads. Take the driver head off if it is adjustable. Keep your rangefinder and one full golf outfit in your hand luggage. If the bag goes on its own holiday, you can still make the first tee.</p><blockquote>Lay out everything you think you need. Put back a third. Then add one more pair of socks, because it will rain on the 14th.</blockquote><h2>The night before</h2><ol><li>Weigh the bag with everything in it, including the shoes.</li><li>Photograph the clubs and the open bag, for insurance.</li><li>Label the outside and the inside with your phone number.</li><li>Charge things. All the things.</li></ol><p>Still not sure? Send Jazzy a photo of your pile. We enjoy this more than we should.</p>"
+  }
+ ]
+}
