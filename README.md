@@ -13,7 +13,7 @@ Do these in order. Each step gives you a value for the next one.
 5. **The domain.** Vercel, Settings, Domains, add the domain and set the DNS records it shows. Keep the existing MX records, or company email stops working. Set `NEXT_PUBLIC_SITE_URL` to the final address and deploy again.
 6. **Resend webhook.** Webhooks, Add: `https://YOUR-DOMAIN/api/webhooks/resend`. Tick delivered, opened, clicked, bounced and complained. Put the signing secret in `RESEND_WEBHOOK_SECRET` and deploy again. For open and click numbers, turn on tracking for the domain in Resend.
 7. **Sign in** at `/admin` with an email from `ADMIN_EMAILS`.
-8. **Google.** In Search Console add the domain, then submit `https://YOUR-DOMAIN/sitemap.xml`. Do the same in Bing Webmaster Tools, and create a Google Business Profile for the office.
+8. **Google.** In Search Console add the domain, put the verification token in `GOOGLE_SITE_VERIFICATION`, and submit `https://YOUR-DOMAIN/sitemap.xml`. Do the same in Bing Webmaster Tools, and create a Google Business Profile for the office.
 
 | Name | Needed | Where it comes from |
 | --- | --- | --- |
@@ -28,9 +28,15 @@ Do these in order. Each step gives you a value for the next one.
 | `RESEND_WEBHOOK_SECRET` | for newsletter numbers | Resend, Webhooks |
 | `CRON_SECRET` | for planned newsletters | `openssl rand -base64 32` |
 | `ANTHROPIC_API_KEY` | for Ask Jazzy and AI replies | console.anthropic.com |
-| `JAZZY_MODEL`, `CHAT_DAILY_LIMIT`, `GOOGLE_SITE_VERIFICATION` | no | see `.env.example` |
+| `GOOGLE_SITE_VERIFICATION` | no | Search Console HTML tag verification token |
+| `NEXT_PUBLIC_GA4_ID` or `NEXT_PUBLIC_GTM_ID` | no | Google Analytics 4 or Tag Manager |
+| `JAZZY_MODEL`, `CHAT_DAILY_LIMIT` | no | see `.env.example` |
 
 Changing `AUTH_SECRET` later breaks unsubscribe links in letters already sent, so keep it.
+
+Google Analytics and Tag Manager are optional. The site loads configured Google tags only after a visitor allows **Analytics and reader counts** in the cookie choices. Configure either the GA4 ID directly or use a Tag Manager container; if using both, do not send the same GA4 page view twice. Tag Manager receives internal navigation events named `jazzy_page_view`.
+
+Google chooses sitelinks automatically; there is no supported setting that guarantees them. Clear page titles, crawlable navigation, internal links and the submitted sitemap help Google understand the site.
 
 ## Run it on your computer
 

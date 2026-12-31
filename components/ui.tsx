@@ -18,10 +18,11 @@ const FOCUS: Record<string, string> = { mara_balloon: "50% 0", nairobi_giraffe: 
 
 /** A photo is a library name, or "media:<id>" for one uploaded in the admin. */
 export const photoUrl = (k: string) => (k.startsWith("media:") ? `/media/${k.slice(6)}` : `/img/${LIBRARY[k] ? k : "safari_sunset"}.webp`);
-export const photoAlt = (k: string) => LIBRARY[k]?.alt ?? "";
+export const photoAlt = (k: string, context = "Travel photo from Jazzy Trips N’ Tours") =>
+  LIBRARY[k]?.alt ?? (k.startsWith("media:") ? context : LIBRARY.safari_sunset.alt);
 
 type PicProps = Omit<ImageProps, "src" | "alt" | "width" | "height"> & { k: string; alt?: string; sizes?: string };
-export function Pic({ k, alt = "", sizes = "100vw", style, ...x }: PicProps) {
+export function Pic({ k, alt = photoAlt(k), sizes = "100vw", style, ...x }: PicProps) {
   const p = LIBRARY[k];
   return (
     <Image src={photoUrl(k)} alt={alt} width={p?.w ?? 1600} height={p?.h ?? 1067} sizes={sizes}
@@ -67,7 +68,7 @@ const CARD = "(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px";
 export const TripCard = ({ t, morph }: { t: Trip; morph?: boolean }) => (
   <article className="trip" data-id={t.id}>
     <Link href={`/trips/${t.id}`}>
-      <ViewTransition name={morph ? `trip-${t.id}` : undefined} share="morph" default="none"><Pic k={t.img} alt={photoAlt(t.img)} sizes={CARD} /></ViewTransition>
+      <ViewTransition name={morph ? `trip-${t.id}` : undefined} share="morph" default="none"><Pic k={t.img} alt={photoAlt(t.img, `${t.title} in ${t.where}`)} sizes={CARD} /></ViewTransition>
       <div className="tags"><span><Icon n="clock" />{plural(t.days, "day")}</span><span>{t.rounds ? <><Icon n="flag" />{plural(t.rounds, "round")}</> : <><Icon n="gauge" />{t.pace}</>}</span></div>
       <div className="cap"><span><Icon n="pin" />{t.where}</span><h3>{t.title}</h3><div className="foot1"><span>{price(t)}</span><span>View trip<Icon n="arrow" /></span></div></div>
     </Link>
@@ -77,7 +78,7 @@ export const TripCard = ({ t, morph }: { t: Trip; morph?: boolean }) => (
 export const PlaceCard = ({ d, morph, twin }: { d: Place; morph?: boolean; twin?: boolean }) => (
   <article className="place" data-id={d.id} aria-hidden={twin || undefined}>
     <Link href={`/destinations/${d.id}`} tabIndex={twin ? -1 : undefined} draggable={false} prefetch={twin ? false : undefined}>
-      <ViewTransition name={morph ? `place-${d.id}` : undefined} share="morph" default="none"><Pic k={d.img} alt={twin ? "" : photoAlt(d.img)} sizes="(max-width: 700px) 80vw, 330px" draggable={false} /></ViewTransition>
+      <ViewTransition name={morph ? `place-${d.id}` : undefined} share="morph" default="none"><Pic k={d.img} alt={twin ? "" : photoAlt(d.img, `${d.name}, ${d.region}`)} sizes="(max-width: 700px) 80vw, 330px" draggable={false} /></ViewTransition>
       <span className="go"><Icon n="upright" /></span>
       <div className="cap"><span><Icon n="pin" />{d.region}</span><h3>{d.name}</h3><p><span><i>{d.lead}</i></span></p></div>
     </Link>
@@ -86,7 +87,7 @@ export const PlaceCard = ({ d, morph, twin }: { d: Place; morph?: boolean; twin?
 );
 export const PostCard = ({ p, mins, morph }: { p: Post; mins: number; morph?: boolean }) => (
   <Link className="post" data-id={p.id} href={`/journal/${p.id}`}>
-    <div className="ph"><ViewTransition name={morph ? `post-${p.id}` : undefined} share="morph" default="none"><Pic k={p.img} alt={photoAlt(p.img)} sizes={CARD} /></ViewTransition><span className="read">Read story<Icon n="arrow" /></span></div>
+    <div className="ph"><ViewTransition name={morph ? `post-${p.id}` : undefined} share="morph" default="none"><Pic k={p.img} alt={photoAlt(p.img, p.title)} sizes={CARD} /></ViewTransition><span className="read">Read story<Icon n="arrow" /></span></div>
     <div className="meta"><span><Icon n="tag" />{p.cat}</span><span><Icon n="clock" />{mins} min read</span><ReaderBadge id={p.id} /></div>
     <h3>{p.title}</h3><p>{p.lead}</p>
   </Link>

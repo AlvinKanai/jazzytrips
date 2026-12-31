@@ -5,7 +5,7 @@ import { getPlaces, getSite, getTrips } from "@/lib/content";
 import { formOptions, names, placeOptions } from "@/lib/options";
 import { Facts, meta, trail } from "@/lib/seo";
 
-export const metadata: Metadata = meta({ title: "Plan a trip", text: "Tell Jazzy Trips N’ Tours where you want to go, when and with whom. Five quick steps, nothing to pay, and a real person in Nairobi replies with a plan and a price.", path: "/plan", img: "plane_wing" });
+export const metadata: Metadata = meta({ title: "Plan a trip from Nairobi", text: "Tell our Nairobi travel team where you want to go, when and with whom. Get a personal itinerary and clear quote for your Kenya safari, holiday or golf tour.", path: "/plan", img: "plane_wing" });
 
 export default async function Plan() {
   const [s, trips, places] = await Promise.all([getSite(), getTrips(), getPlaces()]);

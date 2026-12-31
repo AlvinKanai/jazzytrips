@@ -8,7 +8,7 @@ import { slug } from "@/lib/format";
 import { tripFilters, tripItems } from "@/lib/items";
 import { Facts, listing, meta, trail } from "@/lib/seo";
 
-export const metadata: Metadata = meta({ title: "Tailor-made trips and golf tours", text: "Browse tailor-made trips from Nairobi: golf tours in Vietnam, South Africa and Greece, gorillas in Rwanda, tea trains in Sri Lanka, beaches, culture and Kenya’s quieter corners.", path: "/trips", img: "za_sunset" });
+export const metadata: Metadata = meta({ title: "Tailor-made holidays and golf tours from Nairobi", text: "Browse tailor-made holidays, Kenya safari trips and golf tours planned from Nairobi. Explore sample itineraries and ask Jazzy to make one for you.", path: "/trips", img: "za_sunset" });
 
 export default async function Trips() {
   const [trips, places] = await Promise.all([getTrips(), getPlaces()]);

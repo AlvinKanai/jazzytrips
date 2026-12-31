@@ -120,7 +120,7 @@ export function Planner({ trip, places, options, savedNames, intro, contacts }: 
   };
   const bad = (id: string) => (err?.on === id ? { "aria-invalid": true, "aria-describedby": "w-err" } : {});
   const note = (ph: string) => <div className="fin"><Icon n="pen" /><textarea id="w-note" value={p.note} maxLength={4000} placeholder={ph} onChange={(e) => up({ note: e.target.value })} /></div>;
-  const tile = (d: PlaceOption) => <button key={d.id} type="button" className="opt pc" aria-pressed={p.places.includes(d.id)} onClick={() => flip("places", d.id)}><Pic k={d.img} sizes="200px" /><Icon n="check" /><span>{d.name}</span></button>;
+  const tile = (d: PlaceOption) => <button key={d.id} type="button" className="opt pc" aria-pressed={p.places.includes(d.id)} onClick={() => flip("places", d.id)}><Pic k={d.img} alt="" sizes="200px" /><Icon n="check" /><span>{d.name}</span></button>;
   const listed = [...v.trips, ...v.places].map((i) => savedNames[i]).filter(Boolean);
   const hint = mailHint(p.email);
 
@@ -158,7 +158,7 @@ export function Planner({ trip, places, options, savedNames, intro, contacts }: 
   );
   if (trip) return form;
 
-  const pill = (id: string, label: string, icon: string, off: () => void, img?: string) => <button key={id} type="button" className={`pill bump ${img ? "ph" : ""}`} aria-label={`Remove ${label}`} onClick={off}>{img ? <Pic k={img} sizes="28px" /> : <Icon n={icon} />}<span>{label}</span><Icon n="x" /></button>;
+  const pill = (id: string, label: string, icon: string, off: () => void, img?: string) => <button key={id} type="button" className={`pill bump ${img ? "ph" : ""}`} aria-label={`Remove ${label}`} onClick={off}>{img ? <Pic k={img} alt="" sizes="28px" /> : <Icon n={icon} />}<span>{label}</span><Icon n="x" /></button>;
   const fixed = (icon: string, t: string) => <span className="pill set" key={t}><Icon n={icon} /><span>{t}</span></span>;
   const open = (t: string) => <span className="pill open">{t}</span>;
   const extras = ([["gift", "occasion", p.occasion], ["bed", "stay", p.stay], ["wallet", "budget", p.budget], ["takeoff", "city", p.city && `From ${p.city}`]] as const).filter((x) => x[2]);

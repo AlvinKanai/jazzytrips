@@ -93,10 +93,10 @@ export function Cookies() {
     setMore(false);
     choose(c);
   };
-  const rows: [keyof typeof pick | "", string, string][] = [["", "Needed", "Your forms, your list and this choice"], ["stats", "Counting readers", "Which stories people read"], ["prefs", "Remembering your likes", "Lets our team see your bookmarks and, if you write to us, connect them to your name"]];
+  const rows: [keyof typeof pick | "", string, string][] = [["", "Needed", "Your forms, your list and this choice"], ["stats", "Analytics and reader counts", "Measure visits and which stories people read"], ["prefs", "Remembering your likes", "Lets our team see your bookmarks and, if you write to us, connect them to your name"]];
   return (
     <section id="cookies" ref={box} role="dialog" aria-label="Cookie choices" className={more ? "more1" : ""}>
-      <div className="ckh"><span className="ico"><Icon n="cookie" /></span><div><b>{more ? "Your cookie choices" : "A few cookies with your chai?"}</b><p>We need some to run the site. The others help us learn what you like. <Link href="/privacy">Read more</Link></p></div></div>
+      <div className="ckh"><span className="ico"><Icon n="cookie" /></span><div><b>{more ? "Your cookie choices" : "A few cookies with your chai?"}</b><p>We need some to run the site. Optional analytics help us understand visits and story readership. <Link href="/privacy">Read more</Link></p></div></div>
       <div className="cko">{rows.map(([k, t, x]) => <label className="tick" key={t}><input type="checkbox" checked={k ? pick[k] : true} disabled={!k} onChange={(e) => k && setPick({ ...pick, [k]: e.target.checked })} /><u /><span>{t}<small>{x}</small></span></label>)}</div>
       <div className="ckb1"><button type="button" className="btn sm ink" onClick={() => done({ stats: false, prefs: false })}>Only what’s needed</button><button type="button" className="btn sm ink" onClick={() => done({ stats: true, prefs: true })}>Accept all</button>
         {more ? <button type="button" className="btn sm line" onClick={() => done(pick)}>Save my choices</button> : <button type="button" className="ckm" onClick={() => setMore(true)}>Choose</button>}</div>

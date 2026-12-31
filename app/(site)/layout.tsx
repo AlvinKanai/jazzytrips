@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ViewTransition } from "react";
+import { Analytics } from "@/components/analytics";
 import { Chat } from "@/components/chat";
 import { Motion } from "@/components/motion";
 import { NewsForm } from "@/components/news";
@@ -44,11 +45,11 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
             <div><h4>Company</h4><FLink href="/about" n="heart">About us</FLink><FLink href="/plan" n="plane">Plan a trip</FLink>{social.map(([t, u, i]) => <FLink key={t} href={u} n={i}>{t}</FLink>)}<a href="/admin" rel="nofollow"><Icon n="user" /><span>Team sign in</span></a></div>
             <div><h4>Talk to us</h4><FLink href={`tel:${s.phone.replace(/[^+\d]/g, "")}`} n="phone">{s.phone}</FLink><FLink href={`mailto:${s.email}`} n="mail">{s.email}</FLink><span className="r"><Icon n="pin" /><span>{s.address}</span></span></div>
           </div>
-          <div className="fbot"><button type="button" className="kenya" data-love=""><FlagHeart /><span>Made in Kenya</span></button><span>© {new Date().getFullYear()} Jazzy Trips N’ Tours</span><span className="flinks"><Link href="/privacy">Privacy</Link><Link href="/preferences">Email preferences</Link><CookieButton>Cookie settings</CookieButton></span><span className="fnote">Photos set the scene and do not show the named courses or hotels.</span></div>
+          <div className="fbot"><button type="button" className="kenya" data-love=""><FlagHeart /><span>Made in Kenya</span></button><span>© {new Date().getFullYear()} Jazzy Trips N’ Tours</span><span className="flinks"><Link href="/privacy">Privacy</Link><Link href="/preferences">Email preferences</Link><CookieButton>Cookie settings</CookieButton></span></div>
         </div><div className="word script" aria-hidden="true">Jazzy</div><Bead /></div>
       </footer>
       {s.chatOn && <Chat greeting={s.chatGreeting} prompts={s.chatPrompts} cards={cards} contact={{ phone: s.phone, email: s.email }} newsAsk={s.newsAsk} />}
-      <Cookies /><Toast /><Motion />
+      <Cookies /><Analytics /><Toast /><Motion />
     </div>
   );
 }

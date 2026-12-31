@@ -6,7 +6,7 @@ import { courseItems } from "@/lib/items";
 import { SITE_URL } from "@/lib/env";
 import { AGENCY, Facts, meta, trail } from "@/lib/seo";
 
-export const metadata: Metadata = meta({ title: "Golf tours in Vietnam, South Africa, Greece and Kenya", text: "Golf tours from Nairobi with tee times, caddies, club transport and a real plan for non-golfers. Courses in Vietnam, South Africa, Greece, Mauritius, Morocco, Rwanda, Sri Lanka and Kenya.", path: "/golf", img: "golf_cart" });
+export const metadata: Metadata = meta({ title: "Golf tours from Nairobi: Kenya and beyond", text: "Plan golf tours from Nairobi to Vietnam, South Africa, Greece and beyond, with tee times, caddies, club transport and carefully planned options for non-golfers.", path: "/golf", img: "golf_cart" });
 
 const RUN: [string, string, string][] = [["clock", "Tee times that make sense", "Early where it is hot, late where the light is good, and never eight hours after a long flight."], ["user", "Caddies and coaches", "Booked by name where we can. A local caddie is worth three shots and at least one good story."], ["briefcase", "Clubs handled", "Airline sports baggage added, weight limits checked, and road transfers when the aircraft is small."], ["users", "Mixed abilities welcome", "Formats, tees and pairings that keep a scratch player and a beginner on the same trip."], ["heart", "A plan for non-golfers", "Cooking, snorkelling, spas and markets, timed so that everyone meets for lunch."], ["star", "A bit of ceremony", "Scorecards, a nearest-the-pin prize and a final dinner. Trophy optional, speech encouraged."]];
 

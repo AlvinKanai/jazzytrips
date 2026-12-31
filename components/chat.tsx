@@ -149,7 +149,7 @@ export function Chat({ greeting, prompts, cards, contact, newsAsk }: { greeting:
             if (m.role === "user") return <div key={i} className="m me">{m.files?.map((f) => f.video ? <video key={f.url} src={f.url} controls playsInline muted /> : /* eslint-disable-next-line @next/next/no-img-element */ <img key={f.url} src={f.url} alt="Photo you sent" />)}{m.text && <p>{m.text}</p>}</div>;
             const end = i === msgs.length - 1, on = end && busy, s = split(m.text, !on);
             return <div key={i} className={`m bot ${/Days? \d/.test(m.text) ? "wide" : ""} ${on ? "live" : ""}`}><Answer text={s.t} />{on && <i className="caret" />}
-              {s.cards.map((c) => cards[c] && <Link key={c} className="mini" href={cards[c].href} onClick={() => innerWidth < 700 && setOpen(false)}><Pic k={cards[c].img} sizes="78px" /><span><b>{cards[c].title}</b>{cards[c].text}</span></Link>)}
+              {s.cards.map((c) => cards[c] && <Link key={c} className="mini" href={cards[c].href} onClick={() => innerWidth < 700 && setOpen(false)}><Pic k={cards[c].img} alt="" sizes="78px" /><span><b>{cards[c].title}</b>{cards[c].text}</span></Link>)}
               {m.sources && m.sources.length > 0 && <div className="srcs"><b>Looked up on the web</b>{m.sources.map((x) => <a key={x.url} href={x.url} target="_blank" rel="noopener"><Icon n="globe" />{x.title}</a>)}</div>}
               {s.request && !on && form !== "sent" && <button type="button" className="btn sm" onClick={() => setForm("open")}>Send this to the team</button>}
               {end && !on && s.asks.length > 0 && <div className="sugg">{s.asks.map((a) => <button key={a} type="button" className="chip" onClick={() => send(a)}>{a}</button>)}</div>}</div>;

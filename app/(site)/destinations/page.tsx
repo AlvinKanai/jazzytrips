@@ -5,7 +5,7 @@ import { getPlaces, getSite } from "@/lib/content";
 import { placeFilters, placeItems } from "@/lib/items";
 import { Facts, listing, meta, trail } from "@/lib/seo";
 
-export const metadata: Metadata = meta({ title: "Destinations for golf, safari and beach holidays", text: "Travel guides from Jazzy Trips N’ Tours: Vietnam, South Africa, Greece, Morocco, Mauritius, Rwanda, Sri Lanka and thirteen places in Kenya, with best months, golf, food and how to get there.", path: "/destinations", img: "vn_karst" });
+export const metadata: Metadata = meta({ title: "Travel destinations and Kenya safaris from Nairobi", text: "Explore Kenya safari destinations and travel guides for golf, culture, food and beaches in Kenya and beyond. Find the best time to go and plan your trip with our Nairobi team.", path: "/destinations", img: "vn_karst" });
 
 export default async function Destinations() {
   const [places, s] = await Promise.all([getPlaces(), getSite()]);
